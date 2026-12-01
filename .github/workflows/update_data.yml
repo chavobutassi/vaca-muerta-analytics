@@ -23,8 +23,13 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    # La fuente oficial (datos.energia.gob.ar) no responde desde los runners de
+    # GitHub; se corre en un runner propio con IP argentina (etiqueta "argentina").
+    runs-on: [self-hosted, argentina]
     timeout-minutes: 40
+    defaults:
+      run:
+        shell: bash
 
     steps:
 
