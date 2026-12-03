@@ -59,10 +59,29 @@ jobs:
           fi
 
       - name: Configurar Python
-        if: steps.fresh.outputs.fresh != 'true'
+        if: steps.fresh.outputs.fresh != 'true' && runner.os != 'Windows'
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+
+      # setup-python no puede instalar con la cuenta del servicio: en Windows
+      # se usa un Python instalado "para todos los usuarios", en un venv.
+      - name: Usar el Python instalado (runner Windows)
+        if: steps.fresh.outputs.fresh != 'true' && runner.os == 'Windows'
+        run: |
+          PY=""
+          for v in 311 312 313; do
+            c="/c/Program Files/Python$v/python.exe"
+            if [ -x "$c" ]; then PY="$c"; break; fi
+          done
+          if [ -z "$PY" ]; then
+            echo "::error::No hay Python 3.11-3.13 instalado para todos los usuarios en C:\\Program Files"
+            exit 1
+          fi
+          VENV="$(cygpath -u "$RUNNER_TEMP")/venv"
+          "$PY" -m venv "$VENV"
+          cygpath -w "$VENV/Scripts" >> "$GITHUB_PATH"
+          echo "PYTHONUTF8=1" >> "$GITHUB_ENV"
 
       - name: Instalar dependencias
         if: steps.fresh.outputs.fresh != 'true'
