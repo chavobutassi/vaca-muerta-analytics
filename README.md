@@ -27,6 +27,17 @@ A GitHub Action downloads the source every Monday, runs the pipeline and the val
 
 ---
 
+## Other views of the same project
+
+- **[3D data diorama](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/):** an interactive Three.js scene where operators, monthly series and validation rules are clickable objects. It reads the CSV files in `docs/data/`.
+- **[Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZDQ4MGY4YzctNGJiMC00NDA3LWE1MWItZGNlMWFhODc0MDQ2IiwidCI6ImZjNGRkMGNlLTkxZGEtNDcwYy05MWVkLWFjNTgxMTIzZjAxNyIsImMiOjR9):** a Power BI version built on the CSV files this repository publishes, also embedded in the dashboard's *Power BI* tab. It reflects the last refresh in Power BI Service.
+
+[![3D data diorama](docs/img/diorama.jpg)](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/)
+
+The dashboard header shows the date of the last pipeline run and flags it when it is more than 10 days old.
+
+---
+
 ## Data validation: the asset register
 
 Every month, operators report each well's attributes to the Secretaría de Energía along with its production: identifier, status, well type, lift system, depth, field, formation and coordinates. Together, those attributes form the sector's **asset register**, an asset information model without 3D geometry.

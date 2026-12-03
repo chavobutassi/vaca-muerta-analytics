@@ -103,6 +103,8 @@ code,.mono,td[style*="monospace"]{font-family:'IBM Plex Mono',ui-monospace,monos
 .source{font-size:11.5px;color:var(--ink-3);margin-top:24px;text-align:center;padding:16px 0 24px;border-top:1px solid var(--line);max-width:1200px;margin-left:auto;margin-right:auto}
 @media(max-width:768px){.chart-grid,.chart-grid.tri{grid-template-columns:1fr}.kpi-value{font-size:20px}.header{padding:12px 16px}.page{padding:16px}}
 canvas{display:block;max-width:100%}
+.pbi-frame{width:100%;height:calc(100vh - 230px);min-height:520px;border:1px solid var(--line);border-radius:8px;display:block}
+@media(max-width:768px){.pbi-frame{height:auto;min-height:0;aspect-ratio:600/373.5}}
 .leaflet-container canvas{max-width:none}
 .leaflet-container{font-family:inherit}
 .leaflet-control-layers{font-size:12px;border-radius:2px}
@@ -120,6 +122,7 @@ canvas{display:block;max-width:100%}
   <div class="badges">
     <span class="badge"><b>Fuente</b>Secretaría de Energía</span>
     <span class="badge" id="badge-periodo">Cargando…</span>
+    <span class="badge" id="badge-actualizado" hidden></span>
     <span class="badge" id="badge-estado">Iniciando</span>
   </div>
 </div>
@@ -153,7 +156,7 @@ canvas{display:block;max-width:100%}
 
 <!-- ═══ PAGE 12 — POWER BI ═══ -->
 <div class="page" id="p12" style="max-width:none">
-  <div style="font-size:13px;color:#586474;margin-bottom:12px">Versión Power BI de Vaca Muerta Analytics, construida sobre los CSV que publica este repositorio.</div>
+  <div style="font-size:13px;color:#586474;margin-bottom:12px">Versión Power BI de Vaca Muerta Analytics, construida sobre los CSV que publica este repositorio. <a id="pbi-full" target="_blank" rel="noopener" style="color:#14202e;white-space:nowrap" hidden>Abrir en pantalla completa ↗</a></div>
   <div id="pbi-wrap"></div>
 </div>
 
@@ -854,7 +857,9 @@ function initPowerBI() {
   const w = document.getElementById('pbi-wrap');
   if (w.dataset.done) return; w.dataset.done = '1';
   if (POWERBI_URL) {
-    w.innerHTML = '<iframe title="Vaca Muerta Analytics — Power BI" src="' + POWERBI_URL + '" style="width:100%;height:calc(100vh - 230px);min-height:520px;border:1px solid #d3d8df;border-radius:8px;display:block" allowfullscreen></iframe>';
+    w.innerHTML = '<iframe class="pbi-frame" title="Vaca Muerta Analytics — Power BI" src="' + POWERBI_URL + '" allowfullscreen></iframe>';
+    const full = document.getElementById('pbi-full');
+    full.href = POWERBI_URL; full.hidden = false;
   } else {
     w.innerHTML = '<div style="background:#fff;border:1px solid #d3d8df;border-radius:8px;padding:28px;font-size:14px;color:#586474;line-height:1.6">El informe de Power BI se va a mostrar acá en cuanto esté publicado en la web.</div>';
   }
@@ -1793,6 +1798,7 @@ function renderMetadata(meta) {
   // Actualizar badge de período en el header
   const bp = document.getElementById('badge-periodo');
   if (bp && meta.periodo_hasta) bp.textContent = 'Hasta ' + meta.periodo_hasta;
+  renderActualizado(meta.ejecutado_utc);
 }
 
 
@@ -2212,6 +2218,20 @@ function renderMapa(ajustar) {
 // ════════════════════════════════════════════
 // INIT
 // ════════════════════════════════════════════
+// Fecha de la última corrida del pipeline; avisa si supera DIAS_DATOS_VIEJOS.
+const DIAS_DATOS_VIEJOS = 10;
+function renderActualizado(iso) {
+  const b = document.getElementById('badge-actualizado');
+  const f = new Date(iso);
+  if (!iso || isNaN(f)) return;
+  const dias = Math.max(0, Math.floor((Date.now() - f.getTime()) / 864e5));
+  const viejo = dias > DIAS_DATOS_VIEJOS;
+  const fecha = f.toLocaleDateString('es-AR', { day:'2-digit', month:'2-digit', year:'numeric', timeZone:'America/Argentina/Buenos_Aires' });
+  b.innerHTML = '<b>Actualizado</b>' + fecha + (viejo ? ' · sin actualizar hace ' + dias + ' días' : '');
+  b.className = 'badge ' + (viejo ? 'warn' : 'ok');
+  b.hidden = false;
+}
+
 function setEstado(txt, tipo='') {
   const b = document.getElementById('badge-estado');
   b.textContent = txt;
