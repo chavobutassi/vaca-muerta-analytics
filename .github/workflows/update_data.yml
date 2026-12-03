@@ -33,6 +33,12 @@ jobs:
 
     steps:
 
+      # En Windows el runner como servicio no tiene el bash de Git en el PATH.
+      - name: Ubicar bash de Git (runner Windows)
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+
       - name: Clonar repo
         uses: actions/checkout@v5
         with:
