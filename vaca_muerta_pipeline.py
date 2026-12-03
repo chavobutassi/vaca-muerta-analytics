@@ -75,13 +75,16 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
-BASE = "http://datos.energia.gob.ar/dataset/c846e79c-026c-4040-897f-1ad3543b407c/resource"
+# La Secretaría de Energía republicó el dataset (dic 2026) con nuevos
+# identificadores: las direcciones anteriores devuelven 404.
+BASE = "http://datos.energia.gob.ar/dataset/e348442a-ba5d-4b02-a0fe-c37d72e7af1a/resource"
+PPGP = "produccion_de_pozos_de_gas_y_petroleo"
 
 FUENTES: dict[str, str] = {
-    "no_conv_historico": f"{BASE}/b5b58cdc-9e07-41f9-b392-fb9ec68b0725/download/produccin-de-pozos-de-gas-y-petrleo-no-convencional.csv",
-    "prod_2024":         f"{BASE}/43a09dce-1742-44d0-bc13-f193deaab563/download/produccin-de-pozos-de-gas-y-petrleo-2024.csv",
-    "prod_2025":         f"{BASE}/d774b5d7-0756-48fe-88f2-8729b57b22da/download/produccin-de-pozos-de-gas-y-petrleo-2025.csv",
-    "prod_2026":         f"{BASE}/fb7a47a0-cba9-4667-a004-6f6c1c346c23/download/produccin-de-pozos-de-gas-y-petrleo-2026.csv",
+    "no_conv_historico": f"{BASE}/68d98b0c-052a-4739-b957-5e515863f9fb/download/{PPGP}_no_convencional_213.csv",
+    "prod_2024":         f"{BASE}/bef492cd-3ecf-4c38-aad1-47bd45daf22a/download/{PPGP}_2024_203.csv",
+    "prod_2025":         f"{BASE}/c296c6ab-5e43-4edb-9b11-70f2611a1702/download/{PPGP}_2025_247.csv",
+    "prod_2026":         f"{BASE}/15d02fdf-4399-4409-9b77-b9cc3a02bce2/download/{PPGP}_2026_184.csv",
 }
 
 CARPETA_CACHE  = Path("cache_csv")
