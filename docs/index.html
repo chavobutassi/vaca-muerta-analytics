@@ -699,6 +699,28 @@ canvas{display:block;max-width:100%}
       </table></div>
     </div>
 
+    <div class="card" style="margin-top:16px;border:2px solid #b42318;background:#fff5f3">
+      <h3 style="color:#b42318">⚠ Lo de abajo NO es Vaca Muerta</h3>
+      <div style="font-size:13px;line-height:1.7;color:#586474">
+        <p style="margin-bottom:8px">
+          Todo lo anterior en esta página es un modelo <strong>sintético</strong> inventado para este proyecto.
+          Para probar que el mismo motor de validación funciona sobre un archivo IFC <strong style="color:#14202e">real</strong>
+          —exportado de verdad por un software de BIM, con sus irregularidades reales y no con errores sembrados—
+          se corrió también sobre un modelo público de <strong>otra industria</strong> (un edificio de estructura
+          metálica/hormigón, sin ninguna relación con oil &amp; gas ni con Vaca Muerta).
+        </p>
+        <p style="color:#8792a2;font-size:12px">
+          Fuente del modelo: <a href="https://github.com/viktor-platform/ifc-sample-models" target="_blank" rel="noopener">viktor-platform/ifc-sample-models</a> (GitHub, público).
+          Reglas adaptadas a property sets estándar de IFC, no a <code>Pset_Activo_VM</code>. Detalle: <a href="https://github.com/chavobutassi/vaca-muerta-analytics/tree/main/validacion_modelo_real" target="_blank" rel="noopener">validacion_modelo_real/</a>.
+        </p>
+      </div>
+      <div class="kpi-grid" id="ext-kpis" style="margin-top:12px"></div>
+      <div style="overflow-x:auto;margin-top:12px"><table>
+        <thead><tr><th>Regla</th><th>Severidad</th><th>Fallas</th><th>Cumple</th></tr></thead>
+        <tbody id="tb-ext-reglas"></tbody>
+      </table></div>
+    </div>
+
   </div>
 </div>
 
@@ -806,6 +828,9 @@ const DATA = {
   bimInv:   './data/10_bim_inventario.csv',
   bimHall:  './data/10_bim_hallazgos.csv',
   bimRes:   './data/10_bim_resumen.csv',
+  extInv:   './data/12_modelo_externo_inventario.csv',
+  extHall:  './data/12_modelo_externo_hallazgos.csv',
+  extRes:   './data/12_modelo_externo_resumen.csv',
   actRes:   './data/11_activos_resumen.csv',
   actHall:  './data/11_activos_hallazgos.csv',
   actMeta:  './data/11_activos_meta.json',
@@ -1948,6 +1973,45 @@ function renderBimHallazgos() {
     : '<tr><td colspan="5" style="color:#067647">Sin hallazgos para este filtro</td></tr>';
 }
 
+let _extInv = [], _extHall = [], _extRes = [];
+
+function renderExterno() {
+  const total  = _extInv.length;
+  const conObs = new Set(_extHall.map(h => h.global_id)).size;
+  document.getElementById('ext-kpis').innerHTML = `
+    <div class="kpi"><div class="kpi-label">Elementos evaluados</div>
+      <div class="kpi-value">${total.toLocaleString('es-AR')}</div>
+      <div class="kpi-sub" style="color:#586474">modelo externo, no VM</div></div>
+    <div class="kpi"><div class="kpi-label">Sin observaciones</div>
+      <div class="kpi-value" style="color:#067647">${(total - conObs).toLocaleString('es-AR')}</div>
+      <div class="kpi-sub">de ${total.toLocaleString('es-AR')}</div></div>
+    <div class="kpi"><div class="kpi-label">Con observaciones</div>
+      <div class="kpi-value" style="color:${conObs ? '#b54708' : '#067647'}">${conObs.toLocaleString('es-AR')}</div>
+      <div class="kpi-sub">${_extHall.length} hallazgos totales</div></div>
+  `;
+  const sevColor = { alta: '#b42318', media: '#b54708', baja: '#067647' };
+  document.getElementById('tb-ext-reglas').innerHTML = _extRes.map(r => {
+    const n = +r.fallas;
+    return `<tr><td>${r.regla_id} · ${r.regla}</td>
+      <td style="color:${sevColor[r.severidad] || '#586474'};text-transform:capitalize">${r.severidad}</td>
+      <td style="color:${n ? (sevColor[r.severidad] || '#586474') : '#067647'}">${n} / ${r.evaluados}</td>
+      <td>${r.cumplimiento_pct}%</td></tr>`;
+  }).join('');
+}
+
+async function initExterno() {
+  try {
+    [_extInv, _extHall, _extRes] = await Promise.all([
+      fetchCSVQuoted(DATA.extInv), fetchCSVQuoted(DATA.extHall), fetchCSVQuoted(DATA.extRes),
+    ]);
+    renderExterno();
+  } catch (err) {
+    console.error(err);
+    const el = document.getElementById('ext-kpis');
+    if (el) el.innerHTML = `<span style="color:#b42318">No se pudo cargar el modelo externo.<br><small>${err.message}</small></span>`;
+  }
+}
+
 async function initBIM() {
   try {
     [_bimInv, _bimHall, _bimRes] = await Promise.all([
@@ -1956,6 +2020,7 @@ async function initBIM() {
     renderBIM();
     document.getElementById('p9-loading').style.display = 'none';
     document.getElementById('p9-content').style.display = 'block';
+    initExterno();
   } catch (err) {
     console.error(err);
     document.getElementById('p9-loading').innerHTML =

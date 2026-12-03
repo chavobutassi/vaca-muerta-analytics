@@ -1,0 +1,7 @@
+﻿regla_id,regla,severidad,evaluados,fallas,cumplimiento_pct
+R01,Tag obligatorio,alta,1221,0,100.0
+R02,GlobalId único,alta,1221,0,100.0
+R03,Tag único por tipo,alta,1221,0,100.0
+R04,Propiedad clave presente,media,1221,86,93.0
+R05,Cantidad > 0,media,1221,13,98.9
+R06,Ubicación espacial (piso),baja,1221,0,100.0
