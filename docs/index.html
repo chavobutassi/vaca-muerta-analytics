@@ -1012,7 +1012,9 @@ function renderP1() {
 
   // Gráfico producción mensual — top 5, últimos 36m
   const m36  = meses.slice(-36);
-  const top5 = empresas.slice(0,5);
+  const petM36 = {};
+  prod.forEach(r=>{ if (m36.includes(r.anio_mes)) petM36[r.empresa_grupo] = (petM36[r.empresa_grupo]||0) + (+r.petroleo_m3||0); });
+  const top5 = Object.keys(petM36).filter(e=>!/^otr/i.test(e)).sort((x,y)=>petM36[y]-petM36[x]).slice(0,5);
   const datasets = top5.map(e=>({
     label:e,
     data: m36.map(m=>prod.filter(r=>r.anio_mes===m&&r.empresa_grupo===e).reduce((s,r)=>s+(+r.petroleo_m3||0),0)),
