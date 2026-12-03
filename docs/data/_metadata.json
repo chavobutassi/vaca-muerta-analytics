@@ -1,23 +1,22 @@
 {
-  "ejecutado_utc": "2026-11-14T22:40:48+00:00",
+  "ejecutado_utc": "2026-12-03T22:17:42+00:00",
   "periodo_desde": "2006-01",
-  "periodo_hasta": "2026-09",
-  "registros": 231178,
-  "pozos": 3690,
+  "periodo_hasta": "2026-10",
+  "registros": 234585,
+  "pozos": 3740,
   "empresas": 42,
-  "yacimientos": 143,
+  "yacimientos": 144,
   "tablas": {
-    "07_vm_raw_filtrado.csv": 231178,
-    "01_vm_produccion_mensual.csv": 3472,
-    "02_vm_por_yacimiento.csv": 1432,
+    "07_vm_raw_filtrado.csv": 234585,
+    "01_vm_produccion_mensual.csv": 3494,
+    "02_vm_por_yacimiento.csv": 1433,
     "03_vm_top_pozos.csv": 200,
-    "04_vm_eficiencia_pozos.csv": 3445,
+    "04_vm_eficiencia_pozos.csv": 3482,
     "05_vm_market_share.csv": 323,
-    "06_vm_nuevos_pozos.csv": 641,
-    "08_vm_declinacion.csv": 3091,
-    "08_vm_declinacion_cohortes.csv": 1521,
+    "06_vm_nuevos_pozos.csv": 648,
+    "08_vm_declinacion.csv": 3138,
+    "08_vm_declinacion_cohortes.csv": 1529,
     "09_vm_data_quality.csv": 7
   },
-  "fuente": "Secretaría de Energía — datos.energia.gob.ar",
-  "nota": "Meses con carga parcial en la fuente se descartan (ultimo mes completo)."
+  "fuente": "Secretaría de Energía — datos.energia.gob.ar"
 }
