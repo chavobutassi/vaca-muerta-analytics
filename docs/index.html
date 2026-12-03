@@ -136,7 +136,26 @@ canvas{display:block;max-width:100%}
   <button onclick="showPage('p10',this)">Registro de activos</button>
   <button onclick="showPage('p8',this)">Calidad del pipeline</button>
   <button onclick="showPage('p9',this)">Validación IFC (modelo de prueba)</button>
+  <span class="nav-sep" aria-hidden="true"></span>
+  <button onclick="showPage('p11',this)">Diorama 3D</button>
+  <button onclick="showPage('p12',this)">Power BI</button>
 </nav>
+
+
+<!-- ═══ PAGE 11 — DIORAMA 3D ═══ -->
+<div class="page" id="p11" style="max-width:none">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+    <div style="font-size:13px;color:#586474">Diorama 3D interactivo con los mismos datos del pipeline: se actualiza solo con cada corrida. Girá con el mouse o el dedo y tocá cualquier objeto para ver su dato.</div>
+    <a href="diorama/" target="_blank" rel="noopener" style="font-size:13px;color:#14202e">Abrir en pantalla completa ↗</a>
+  </div>
+  <iframe id="diorama-frame" title="Diorama 3D de Vaca Muerta Analytics" data-src="diorama/" style="width:100%;height:calc(100vh - 230px);min-height:480px;border:1px solid #d3d8df;border-radius:8px;background:#0a1020;display:block" loading="lazy" allowfullscreen></iframe>
+</div>
+
+<!-- ═══ PAGE 12 — POWER BI ═══ -->
+<div class="page" id="p12" style="max-width:none">
+  <div style="font-size:13px;color:#586474;margin-bottom:12px">Versión Power BI de Vaca Muerta Analytics, construida sobre los CSV que publica este repositorio.</div>
+  <div id="pbi-wrap"></div>
+</div>
 
 <!-- ═══ PAGE 1 — VISIÓN GENERAL ═══ -->
 <div class="page active" id="p1">
@@ -823,6 +842,22 @@ function showPage(id, btn) {
   document.getElementById(id).classList.add('active');
   btn.classList.add('active');
   if (id === 'p2') initMapa();
+  if (id === 'p11') { const f = document.getElementById('diorama-frame'); if (!f.src) f.src = f.dataset.src; }
+  if (id === 'p12') initPowerBI();
+}
+
+// ─── Power BI ───────────────────────────────────────────────────────────────
+// Pegá acá el link de Power BI Service → Archivo → Insertar informe →
+// "Publicar en la web (público)". Mientras esté vacío se muestra un aviso.
+const POWERBI_URL = '';
+function initPowerBI() {
+  const w = document.getElementById('pbi-wrap');
+  if (w.dataset.done) return; w.dataset.done = '1';
+  if (POWERBI_URL) {
+    w.innerHTML = '<iframe title="Vaca Muerta Analytics — Power BI" src="' + POWERBI_URL + '" style="width:100%;height:calc(100vh - 230px);min-height:520px;border:1px solid #d3d8df;border-radius:8px;display:block" allowfullscreen></iframe>';
+  } else {
+    w.innerHTML = '<div style="background:#fff;border:1px solid #d3d8df;border-radius:8px;padding:28px;font-size:14px;color:#586474;line-height:1.6">El informe de Power BI se va a mostrar acá en cuanto esté publicado en la web.</div>';
+  }
 }
 
 function parseCSV(text) {
