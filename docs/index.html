@@ -847,9 +847,9 @@ function showPage(id, btn) {
 }
 
 // ─── Power BI ───────────────────────────────────────────────────────────────
-// Pegá acá el link de Power BI Service → Archivo → Insertar informe →
-// "Publicar en la web (público)". Mientras esté vacío se muestra un aviso.
-const POWERBI_URL = '';
+// Link de Power BI Service → Archivo → Insertar informe →
+// "Publicar en la web (público)". Si queda vacío se muestra un aviso.
+const POWERBI_URL = 'https://app.powerbi.com/view?r=eyJrIjoiZDQ4MGY4YzctNGJiMC00NDA3LWE1MWItZGNlMWFhODc0MDQ2IiwidCI6ImZjNGRkMGNlLTkxZGEtNDcwYy05MWVkLWFjNTgxMTIzZjAxNyIsImMiOjR9';
 function initPowerBI() {
   const w = document.getElementById('pbi-wrap');
   if (w.dataset.done) return; w.dataset.done = '1';
