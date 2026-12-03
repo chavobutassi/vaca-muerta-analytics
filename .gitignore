@@ -3,3 +3,4 @@ output/
 docs/data/07_vm_raw_filtrado.csv
 __pycache__/
 *.pyc
+validacion_modelo_real/output/

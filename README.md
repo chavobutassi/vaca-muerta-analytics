@@ -110,6 +110,8 @@ docs/data/ → GitHub Pages → dashboard
 
 No public BIM models of Vaca Muerta facilities exist. The module therefore generates a **synthetic well pad with deliberately seeded errors** (8 seeded, 8 detected). Any real `.ifc` file can be validated without code changes. Details: [guias/validacion_ifc.md](guias/validacion_ifc.md).
 
+As a separate check (not Vaca Muerta data), [`validacion_modelo_real/`](validacion_modelo_real/) runs the same validation logic, adapted to standard IFC property sets, on a real public building model (not oil & gas) exported from commercial BIM software — confirming the rules hold up against the irregularities of a real `.ifc` file, not only the seeded demo.
+
 ---
 
 ## Run it locally
