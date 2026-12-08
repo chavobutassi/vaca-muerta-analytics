@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12 — v2.4
+- **3D diorama evolved into a schematic Digital Twin** (`docs/diorama/`): detailed terrain, a satellite well field (vertical/horizontal completions), a drilling rig, a tank battery, a gas flare, and operator color coding — on top of the existing pumpjacks, series towers and validation buildings.
+- Pumpjacks: richer geometry (horsehead, counterweight, pulleys, bolts) and a procedural roughness texture simulating worn metal, with zero new asset dependencies.
+- Fake "bloom" via additive-blended sprites (no `EffectComposer`/post-processing added) for beacons and the flare flame.
+- Performance: hand-written geometry merging (no `BufferGeometryUtils`) cut draw calls by ~20% on decorative meshes (hills, bushes, pumpjack details) with no visual or picking regression.
+- **New real-data layer:** the terrain now shows the top 10 real fields (`02_vm_por_yacimiento.csv`) by BOE, each a clickable peak with operator, BOE, oil and well count — every schematic object still discloses, in its own tooltip, that its position isn't georeferenced.
+- Guide added: [guias/diorama_3d.md](guias/diorama_3d.md).
+
 ## 2026-09 — v2.3
 - **Asset-register validation** (`validacion_activos.py`): 9 rules on real Capítulo IV data, a verdict on each delivery (IRAM-ISO 19650 approach), 6 quality dimensions, a quality index, a ranking by operator, and a weekly history.
 - Detection of source-wide gaps (e.g. September 2024) and of the actual coordinate orientation.

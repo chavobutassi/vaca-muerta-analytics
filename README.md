@@ -29,12 +29,24 @@ A GitHub Action downloads the source every Monday, runs the pipeline and the val
 
 ## Other views of the same project
 
-- **[3D data diorama](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/):** an interactive Three.js scene where operators, monthly series and validation rules are clickable objects. It reads the CSV files in `docs/data/`.
+- **[3D data diorama](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/):** an interactive Three.js/WebGL scene — a schematic Digital Twin — where operators, monthly series, validation rules and real fields are clickable 3D objects. It reads the same CSV files in `docs/data/`, with zero extra dependencies (pure Three.js, no build step, GitHub Pages compatible).
 - **[Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZDQ4MGY4YzctNGJiMC00NDA3LWE1MWItZGNlMWFhODc0MDQ2IiwidCI6ImZjNGRkMGNlLTkxZGEtNDcwYy05MWVkLWFjNTgxMTIzZjAxNyIsImMiOjR9):** a Power BI version built on the CSV files this repository publishes, also embedded in the dashboard's *Power BI* tab. It reflects the last refresh in Power BI Service.
 
 [![3D data diorama](docs/img/diorama.jpg)](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/)
 
 The dashboard header shows the date of the last pipeline run and flags it when it is more than 10 days old.
+
+### Inside the diorama
+
+| Object | Real data behind it | Position/shape |
+|---|---|---|
+| Pumpjacks | Each operator's share of accumulated BOE | Schematic row, sized by the real share |
+| Tanks & towers | Monthly oil production and water cut, last 13 months | Schematic, level driven by the real value |
+| Buildings | The 9 asset-register rules (A01–A09) and their compliance % | Schematic, height driven by the real value |
+| **Terrain peaks** | Top 10 real fields by BOE in the latest available year (`02_vm_por_yacimiento.csv`): operator, BOE, oil, wells with reported production | **Real data** — position/height on the terrain is illustrative (no per-field coordinates in the delivery) |
+| Satellite well field, rig, battery, flare | Real basin-wide active-well count and monthly variation | Schematic — no public per-well coordinates exist, so every tooltip says so explicitly |
+
+The rule behind every object is the same one the pipeline follows: **a number shown as a KPI is always traceable to a column in `docs/data/`; a position or shape that isn't backed by public per-asset data is always labeled as schematic in its own info panel.** Full write-up (architecture, what changed each round, how to run it locally): [guias/diorama_3d.md](guias/diorama_3d.md).
 
 ---
 
@@ -134,7 +146,9 @@ vaca-muerta-analytics/
 ├── bim_validacion.py           IFC validation (test model)
 ├── modelos_bim/                synthetic IFC model
 ├── docs/                       dashboard (GitHub Pages) + published data
+│   └── diorama/                 3D data diorama (Three.js, single file)
 ├── guias/                      code walkthrough and module guides (Spanish)
+│   └── diorama_3d.md            diorama architecture, data layers, how to run it
 ├── .github/workflows/          weekly refresh
 ├── CHANGELOG.md
 └── requirements.txt
