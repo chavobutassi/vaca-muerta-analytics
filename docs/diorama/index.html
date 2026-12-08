@@ -33,6 +33,11 @@ nav button.on{background:#F97316;color:#fff}
 #panel .x{position:absolute;right:10px;top:8px;background:none;border:0;color:#9FB0CC;font-size:20px;cursor:pointer;line-height:1;padding:4px 8px}
 #panel .x:hover{color:#fff}
 footer{position:fixed;left:20px;bottom:70px;z-index:2;font-size:11px;color:#6f819f;max-width:360px;pointer-events:none;line-height:1.45}
+#legend{position:fixed;left:20px;bottom:186px;z-index:2;display:flex;flex-direction:column;gap:4px;background:rgba(11,18,38,.72);border:1px solid #24314F;border-radius:10px;padding:8px 10px;backdrop-filter:blur(6px);font-size:11px;max-width:200px}
+#legend .lt{color:#6f819f;font:600 10px/1 "DejaVu Sans Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+#legend .li{display:flex;align-items:center;gap:6px;color:#DCE6F5}
+#legend .dot{width:8px;height:8px;border-radius:50%;flex:none}
+@media (max-width:720px){#legend{display:none}}
 #loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:5;font-size:14px;color:#9FB0CC;background:#0a1020}
 @media (max-width:720px){
  #panel{right:10px;left:10px;top:auto;bottom:68px;width:auto;max-height:46vh;overflow:auto}
@@ -56,9 +61,11 @@ footer{position:fixed;left:20px;bottom:70px;z-index:2;font-size:11px;color:#6f81
   <button data-v="ops">Operadoras</button>
   <button data-v="series">Series</button>
   <button data-v="bim">Validación</button>
+  <button data-v="pozos">Pozos</button>
   <button id="rot">Girar: sí</button>
 </nav>
 <footer id="foot"></footer>
+<div id="legend"></div>
 <script src="three.min.js"></script>
 <script src="OrbitControls.js"></script>
 <script>
@@ -117,7 +124,7 @@ var NM=MONTHS.length,LASTI=NM-1;
 var yoyTxt=sgn(D.yoy,1,' %'),pozTxt=fmt(POZ[LASTI]),cagTxt=fmt(CAG[LASTI]*100,1)+' %';
 var top3=OPS[0].sh+OPS[1].sh+OPS[2].sh;
 document.getElementById('chips').innerHTML='<div class="chip"><b>'+yoyTxt+'</b>petróleo vs año anterior</div><div class="chip"><b>'+pozTxt+'</b>pozos activos ('+MONTHS[LASTI]+')</div><div class="chip"><b>'+RULES.length+'</b>reglas · '+fmt(D.conHallazgo)+' pozos con hallazgo</div>';
-document.getElementById('foot').textContent='Datos del pipeline Vaca Muerta Analytics (Secretaría de Energía, Capítulo IV)'+(D.run?', última corrida '+D.run:'')+'. Se actualiza solo con cada corrida. Tamaños y niveles son relativos; tocá un objeto para ver el valor exacto.';
+document.getElementById('foot').textContent='Datos del pipeline Vaca Muerta Analytics (Secretaría de Energía, Capítulo IV)'+(D.run?', última corrida '+D.run:'')+'. Se actualiza solo con cada corrida. Tamaños y niveles son relativos; tocá un objeto para ver el valor exacto. El campo de pozos, el equipo de perforación y la batería son esquemáticos: no hay coordenadas públicas por pozo.';
 
 var canvas=document.getElementById('c');
 var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});
@@ -268,12 +275,124 @@ RULES.forEach(function(R,i){
   var s=0.25+rnd()*0.4;var b=new THREE.Mesh(new THREE.IcosahedronGeometry(s,0),rnd()>0.35?m1:m2);b.position.set(x,s*0.7,z);b.scale.y=0.7;b.castShadow=true;b.receiveShadow=true;scene.add(b);}
 })();
 
+/* ---------- relieve exterior y atmosfera ---------- */
+var flowMats=[];
+(function(){
+ var hseed=91;function hr(){hseed=(hseed*48271)%2147483647;return hseed/2147483647;}
+ var hillMat=[mat(0x3c4a3a,{r:1}),mat(0x4a4330,{r:1}),mat(0x33405c,{r:1})];
+ var placed=0,tries=0;
+ while(placed<52&&tries<400){
+  tries++;
+  var ang=hr()*Math.PI*2,rad=26+hr()*34;
+  var hx=Math.cos(ang)*rad,hz=Math.sin(ang)*rad;
+  if(Math.hypot(hx,hz)<26)continue;
+  if(Math.hypot(hx-(-24),hz-4)<27)continue;
+  var hh=1.1+hr()*3.6,hrad=2.1+hr()*3.8;
+  var hill=new THREE.Mesh(new THREE.ConeGeometry(hrad,hh,6+Math.floor(hr()*3)),hillMat[placed%3]);
+  hill.position.set(hx,hh/2-0.35,hz);hill.rotation.y=hr()*Math.PI;hill.castShadow=true;hill.receiveShadow=true;
+  scene.add(hill);placed++;
+ }
+ var starN=240,starPos=new Float32Array(starN*3);
+ for(var j=0;j<starN;j++){var a=hr()*Math.PI*2,r2=55+hr()*75,hgt=16+hr()*36;
+  starPos[j*3]=Math.cos(a)*r2;starPos[j*3+1]=hgt;starPos[j*3+2]=Math.sin(a)*r2;}
+ var starGeo=new THREE.BufferGeometry();starGeo.setAttribute('position',new THREE.BufferAttribute(starPos,3));
+ scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xbfd4ff,size:0.55,transparent:true,opacity:0.5,sizeAttenuation:true})));
+})();
+var rimLight=new THREE.DirectionalLight(0x5f8fe0,0.32);rimLight.position.set(-22,15,-16);scene.add(rimLight);
+
+/* ---------- ducto principal (ilustrativo) ---------- */
+function pipeline(a,b,sag,color){
+ var mid=new THREE.Vector3((a[0]+b[0])/2,Math.max(a[1],b[1])+ (sag||1.1),(a[2]+b[2])/2);
+ var curve=new THREE.CatmullRomCurve3([new THREE.Vector3(a[0],a[1],a[2]),mid,new THREE.Vector3(b[0],b[1],b[2])]);
+ var c=document.createElement('canvas');c.width=64;c.height=16;var x=c.getContext('2d');
+ x.fillStyle='#223049';x.fillRect(0,0,64,16);x.fillStyle='#3a4e74';x.fillRect(0,6,64,4);
+ var tex=new THREE.CanvasTexture(c);tex.wrapS=THREE.RepeatWrapping;tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(10,1);
+ var m=new THREE.MeshStandardMaterial({map:tex,roughness:0.55,metalness:0.35,emissive:color||0x1f5fa6,emissiveIntensity:0.12});
+ var tube=new THREE.Mesh(new THREE.TubeGeometry(curve,48,0.14,8,false),m);tube.castShadow=true;tube.receiveShadow=true;
+ scene.add(tube);flowMats.push(m);
+ return tube;
+}
+
+/* ---------- campo de pozos (esquemático — ver aclaración) ---------- */
+var WX=-24,WZ=4;
+var wpad=new THREE.Group();wpad.position.set(WX,0,WZ);scene.add(wpad);
+wpad.add(box(17,0.42,17,mat(0x161f30,{r:0.92}),0,-0.21,0));
+var wgrid=new THREE.GridHelper(17,8,0x2c3f5c,0x24344d);wgrid.position.y=0.014;wgrid.material.transparent=true;wgrid.material.opacity=0.5;wpad.add(wgrid);
+var wy=-0.42,wShaleY=0;
+var wLayers=[{h:0.5,c:0x4a3b32},{h:0.42,c:0x5a4636},{h:0.6,c:0x3a3f4d},{h:0.42,c:0xF97316,e:true},{h:0.7,c:0x2b3140}];
+wLayers.forEach(function(L,i){var w=17-i*0.3;wpad.add(box(w,L.h,w,mat(L.c,{r:0.9,e:L.e?0xF97316:0,ei:L.e?0.5:0}),0,wy-L.h/2,0));if(L.e)wShaleY=wy-L.h/2;wy-=L.h;});
+var wShadow=new THREE.Mesh(new THREE.PlaneGeometry(26,26),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sh),transparent:true,depthWrite:false}));wShadow.rotation.x=-Math.PI/2;wShadow.position.y=wy-1;wpad.add(wShadow);
+
+var WN=4,WSP=2.9,W0=-(WN-1)*WSP/2;
+var pozosReal=fmt(POZ[LASTI]),pozosMes=MONTHS[LASTI];
+for(var wi=0;wi<WN;wi++){for(var wj=0;wj<WN;wj++){(function(wi,wj){
+ var lx=W0+wi*WSP,lz=W0+wj*WSP,idx=wi*WN+wj+1;
+ var hasLateral=(wi+wj)%2===0;
+ var g=new THREE.Group();g.position.set(WX+lx,0,WZ+lz);
+ g.add(cyl(0.17,0.21,0.5,mat(0x8896ad,{r:0.5,m:0.3}),0,0.25,0,10));
+ g.add(box(0.52,0.1,0.52,mat(0x2c3547,{r:0.9}),0,0.03,0));
+ g.add(cyl(0.05,0.05,0.32,mat(0xF97316,{r:0.4,e:0xF97316,ei:0.3}),0,0.66,0,8));
+ var dir=(wi<WN/2)?-1:1;
+ var pts=[new THREE.Vector3(0,0.06,0),new THREE.Vector3(0,wShaleY+0.35,0),new THREE.Vector3(0,wShaleY,0)];
+ if(hasLateral)pts.push(new THREE.Vector3(dir*(2.4+1.3*(idx%3)),wShaleY,0));
+ var curve=new THREE.CatmullRomCurve3(pts);
+ var tcol=hasLateral?0xF97316:0x38BDF8;
+ var tube=new THREE.Mesh(new THREE.TubeGeometry(curve,hasLateral?28:12,0.062,8,false),mat(tcol,{r:0.45,e:tcol,ei:0.42}));
+ g.add(tube);
+ register(g,{z:'Pozo esquemático · campo satélite',t:'P-'+(idx<10?'0'+idx:idx)+' · '+(hasLateral?'terminación horizontal':'terminación vertical'),
+  big:pozosReal,bl:'pozos activos en toda la cuenca ('+pozosMes+', dato real)',
+  rows:[['Terminación representada',hasLateral?'Vertical + rama horizontal':'Vertical'],['Tipo de yacimiento','No convencional (shale)'],['Posición y trayectoria','Esquemáticas — no públicas por pozo']],
+  note:'No existen coordenadas ni trayectorias públicas por pozo: este objeto es representativo del patrón típico de perforación en Vaca Muerta, no una ubicación real. El KPI mostrado (pozos activos) sí es el dato real agregado del mes.'},0.85);
+})(wi,wj);}}
+(function(){var l=label('CAMPO DE POZOS · ESQUEMÁTICO',{size:58,scale:0.68,color:'#F97316'});l.position.set(WX,5.6,WZ-9.4);scene.add(l);
+ var l2=label(pozosReal+' activos en la cuenca ('+pozosMes+')',{size:40,scale:0.4,color:'#9FB0CC'});l2.position.set(WX,4.7,WZ-9.4);scene.add(l2);})();
+
+/* ---------- equipo de perforación (generico) ---------- */
+(function(){
+ var g=new THREE.Group();var steel=mat(0x8896ad,{r:0.5,m:0.35});
+ var legOff=[[-0.9,-0.9],[0.9,-0.9],[-0.9,0.9],[0.9,0.9]];
+ legOff.forEach(function(o){var leg=new THREE.Mesh(new THREE.CylinderGeometry(0.07,0.1,6.4,6),steel);
+  leg.position.set(o[0]*0.55,3.2,o[1]*0.55);leg.rotation.z=o[0]*0.07;leg.rotation.x=-o[1]*0.07;leg.castShadow=true;g.add(leg);});
+ for(var s=0;s<5;s++){var ring=new THREE.Mesh(new THREE.TorusGeometry(0.72-s*0.09,0.035,6,16),steel);ring.rotation.x=Math.PI/2;ring.position.y=1.1+s*1.15;g.add(ring);}
+ g.add(box(1.3,0.5,1.3,mat(0x2c3547,{r:0.85}),0,0.25,0));
+ g.add(box(1.6,0.3,1.6,steel,0,6.5,0));
+ g.add(cyl(0.06,0.06,2.6,mat(0xF97316,{r:0.4,e:0xF97316,ei:0.25}),0,8,0,8));
+ g.position.set(WX+7.2,0,WZ+6.4);g.scale.setScalar(1.05);
+ wpad.add(g);
+ var variacion=POZ[LASTI]-(LASTI?POZ[LASTI-1]:POZ_PREV);
+ register(g,{z:'Equipo de perforación (genérico)',t:'Torre de perforación',big:sgn(variacion,0),bl:'variación de pozos activos vs mes anterior (dato real)',
+  rows:[['Mes',pozosMes],['Pozos activos',pozosReal]],
+  note:'Modelo genérico de torre de perforación, no una unidad real identificada. El indicador de variación mensual de pozos activos sí es un dato real del pipeline.'},1.1);
+})();
+
+/* ---------- bateria de tanques (superficie, ilustrativa) ---------- */
+(function(){
+ var g=new THREE.Group();
+ var oilShare=norm(OIL,OIL[LASTI]),waterShare=CAG[LASTI];
+ var spots=[[-1.7,0,0xF97316,0.3+0.5*oilShare],[0,0,0x38BDF8,0.25+0.5*waterShare],[1.7,0,0xF97316,0.3+0.5*oilShare]];
+ spots.forEach(function(s){var t=tank(s[2],s[3],1.7,0.46);t.position.set(s[0],0,s[1]);g.add(t);});
+ g.position.set(WX-7.4,0,WZ+6.2);wpad.add(g);
+ register(g,{z:'Batería de superficie (ilustrativa)',t:'Tanques de almacenamiento',big:fmt(OIL[LASTI]/1e6,2)+' M m³',bl:'petróleo producido este mes (dato real, '+pozosMes+')',
+  rows:[['Corte de agua',fmt(CAG[LASTI]*100,1)+' %'],['Nivel de los tanques','Ilustrativo, no volumen real de batería']],
+  note:'La posición y cantidad de tanques es ilustrativa; el nivel de llenado solo referencia, en forma relativa, la producción real del mes.'},0.9);
+})();
+
+pipeline([WX+8.5,0.25,WZ-1],[-7,0.25,-6.2],2.2,0x1f5fa6);
+
+/* ---------- leyenda de operadoras ---------- */
+(function(){
+ var html='<div class="lt">Operadoras · % BOE</div>'+OPS.map(function(o){
+  return '<div class="li"><span class="dot" style="background:#'+o.c.toString(16).padStart(6,'0')+'"></span>'+esc(o.n)+' · '+fmt(o.sh*100,1)+'%</div>';
+ }).join('');
+ document.getElementById('legend').innerHTML=html;
+})();
+
 /* ---------- interaccion ---------- */
 var ray=new THREE.Raycaster(),mouse=new THREE.Vector2(),hov=null,sel=null,tip=document.getElementById('tip'),panel=document.getElementById('panel');
 var ring=new THREE.Mesh(new THREE.RingGeometry(0.92,1.08,56),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:0.9,depthWrite:false,side:THREE.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.visible=false;scene.add(ring);
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function setPanel(info){
- if(!info){panel.className='hint';panel.innerHTML='<div class="z">Diorama de datos</div><h2>Tocá cualquier objeto</h2><div class="note" style="margin-top:6px">Pumpjacks: operadoras. Tanques y torres: series mensuales. Edificios: reglas de validación. El monolito resume el reporte.</div>';return;}
+ if(!info){panel.className='hint';panel.innerHTML='<div class="z">Diorama de datos</div><h2>Tocá cualquier objeto</h2><div class="note" style="margin-top:6px">Pumpjacks: operadoras. Tanques y torres: series mensuales. Edificios: reglas de validación. El monolito resume el reporte. Campo de pozos y equipo de perforación: representación esquemática (ver aclaración al tocarlos).</div>';return;}
  panel.className='';
  var rows=info.rows.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
  panel.innerHTML='<button class="x" aria-label="Cerrar">×</button><div class="z">'+esc(info.z)+'</div><h2>'+esc(info.t)+'</h2><div class="big">'+esc(info.big)+'</div><div class="bl">'+esc(info.bl)+'</div><dl>'+rows+'</dl><div class="note">'+esc(info.note)+'</div>';
@@ -288,7 +407,7 @@ canvas.addEventListener('pointermove',function(e){if(e.pointerType==='touch')ret
 canvas.addEventListener('pointerleave',function(){hov=null;tip.style.opacity=0;});
 window.addEventListener('keydown',function(e){if(e.key==='Escape')select(null);});
 
-var VIEWS={general:{p:[31,24,36],t:[0,1,0]},ops:{p:[-30,13,9],t:[-11,1.5,-3]},series:{p:[4,16,16],t:[3.4,1.2,-8]},bim:{p:[18,15,30],t:[5,2,9]}};
+var VIEWS={general:{p:[31,24,36],t:[0,1,0]},ops:{p:[-30,13,9],t:[-11,1.5,-3]},series:{p:[4,16,16],t:[3.4,1.2,-8]},bim:{p:[18,15,30],t:[5,2,9]},pozos:{p:[-24,21,32],t:[-24,0.8,4]}};
 var tween=null;
 function goView(k){var v=VIEWS[k];tween={t0:performance.now(),d:1300,p0:camera.position.clone(),t0v:controls.target.clone(),p1:new THREE.Vector3().fromArray(v.p),t1:new THREE.Vector3().fromArray(v.t)};controls.autoRotate=false;rotBtn.textContent='Girar: no';}
 var btns=document.querySelectorAll('#cams button[data-v]');
@@ -313,6 +432,7 @@ function loop(){
  for(var i=0;i<items.length;i++){var g=items[i],tg=(g===sel)?0.28:(g===hov?0.16:0);g.userData.lift+=(tg-g.userData.lift)*0.16;g.position.y=g.userData.baseY+g.userData.lift;
   if(g.userData.beam)g.userData.beam.rotation.z=Math.sin(t*1.7+g.userData.ph)*0.2;}
  if(sel){ring.position.set(sel.position.x,0.12,sel.position.z);ring.scale.setScalar(sel.userData.r*(1+0.08*Math.sin(t*4)));}
+ flowMats.forEach(function(m){if(m.map)m.map.offset.x=-t*0.5;});
  controls.update();renderer.render(scene,camera);
 }
 loop();
