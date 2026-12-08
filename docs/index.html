@@ -870,6 +870,8 @@ function showPage(id, btn) {
   document.getElementById(id).classList.add('active');
   btn.classList.add('active');
   if (id === 'p2') initMapa();
+  if (id === 'p9') initBIM();
+  if (id === 'p10') initActivos();
   if (id === 'p11') { const f = document.getElementById('diorama-frame'); if (!f.src) f.src = f.dataset.src; }
   if (id === 'p12') initPowerBI();
 }
@@ -1871,6 +1873,7 @@ const bimSevBadge = sev => {
 const TIPO_LABEL = { CABEZA_POZO:'Cabeza de pozo', SEPARADOR:'Separador', TANQUE:'Tanque', BOMBA:'Bomba', LINEA:'Línea' };
 
 let _bimInv = [], _bimHall = [], _bimRes = [];
+let _bimLoaded = false;
 
 function renderBIM() {
   const total    = _bimInv.length;
@@ -2013,6 +2016,8 @@ async function initExterno() {
 }
 
 async function initBIM() {
+  if (_bimLoaded) return;
+  _bimLoaded = true;
   try {
     [_bimInv, _bimHall, _bimRes] = await Promise.all([
       fetchCSVQuoted(DATA.bimInv), fetchCSVQuoted(DATA.bimHall), fetchCSVQuoted(DATA.bimRes),
@@ -2033,6 +2038,7 @@ async function initBIM() {
 // PÁGINA 10 — REGISTRO DE ACTIVOS (DATOS REALES)
 // ════════════════════════════════════════════
 let _actRes = [], _actHall = [], _actMeta = null;
+let _actLoaded = false;
 
 let _actOps = [], _actHist = [];
 function renderActKpis(m) {
@@ -2178,6 +2184,8 @@ function renderActHallazgos(masFilas) {
 }
 
 async function initActivos() {
+  if (_actLoaded) return;
+  _actLoaded = true;
   try {
     const [res, hall, metaResp] = await Promise.all([
       fetchCSVQuoted(DATA.actRes), fetchCSVQuoted(DATA.actHall), fetch(DATA.actMeta)
@@ -2587,8 +2595,6 @@ function renderSITREP() {
 
 
 init();
-initBIM();
-initActivos();
 </script>
 
 <p class="source">
