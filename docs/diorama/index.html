@@ -91,11 +91,11 @@ function parseCSV(text){
 }
 function get(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.text();});}
 
-Promise.all([get('../data/01_vm_produccion_mensual.csv'),get('../data/11_activos_resumen.csv'),get('../data/11_activos_meta.json'),get('../data/_metadata.json').catch(function(){return '{}';})])
-.then(function(t){build(prepare(parseCSV(t[0]),parseCSV(t[1]),JSON.parse(t[2]),JSON.parse(t[3])));})
+Promise.all([get('../data/01_vm_produccion_mensual.csv'),get('../data/11_activos_resumen.csv'),get('../data/11_activos_meta.json'),get('../data/_metadata.json').catch(function(){return '{}';}),get('../data/02_vm_por_yacimiento.csv').catch(function(){return '';})])
+.then(function(t){build(prepare(parseCSV(t[0]),parseCSV(t[1]),JSON.parse(t[2]),JSON.parse(t[3]),t[4]?parseCSV(t[4]):[]));})
 .catch(function(e){console.error('DIORAMA_ERROR',e.stack||e.message);var ld=document.getElementById('loading');if(ld)ld.textContent='No se pudieron leer los datos ('+e.message+'). Abrí el diorama desde el sitio publicado.';});
 
-function prepare(prod,rules,meta,run){
+function prepare(prod,rules,meta,run,yac){
   var byM={},byE={};
   prod.forEach(function(r){var k=r.anio_mes;var o=byM[k]||(byM[k]={oil:0,agua:0,poz:0,y:+r.anio,m:+r.mes});
     o.oil+=+r.petroleo_m3||0;o.agua+=+r.agua_m3||0;o.poz+=+r.pozos_activos||0;
@@ -114,6 +114,21 @@ function prepare(prod,rules,meta,run){
   D.rules=rules.map(function(r){return {id:r.regla_id,r:r.regla,s:SEV[r.severidad]||r.severidad,ev:+r.evaluados,h:+r.pozos_con_hallazgo,cum:+r.cumplimiento_pct,nota:r.nota||''};});
   D.pozosEval=meta.pozos;D.conHallazgo=meta.pozos_con_algun_hallazgo;D.veredicto=(meta.veredicto||{}).estado||'';
   D.run=run.ejecutado_utc?run.ejecutado_utc.slice(0,10):'';
+  // Top yacimientos reales (02_vm_por_yacimiento.csv), año más reciente disponible en la entrega
+  if(yac&&yac.length){
+    var yY=0;yac.forEach(function(r){var a=+r.anio;if(a>yY)yY=a;});
+    var yAgg={};
+    yac.forEach(function(r){if(+r.anio!==yY)return;var k=r.yacimiento;var o=yAgg[k]||(yAgg[k]={boe:0,oil:0,gas:0,pozos:0,ops:{}});
+      o.boe+=+r.boe||0;o.oil+=+r.petroleo_m3||0;o.gas+=+r.gas_mm3||0;o.pozos+=+r.pozos||0;
+      o.ops[r.empresa_grupo]=(o.ops[r.empresa_grupo]||0)+(+r.boe||0);});
+    var yList=Object.keys(yAgg).map(function(k){
+      var o=yAgg[k],opTop=Object.keys(o.ops).sort(function(a,b){return o.ops[b]-o.ops[a];})[0];
+      return {n:k,boe:o.boe,oil:o.oil,gas:o.gas,pozos:o.pozos,op:opTop};
+    }).sort(function(a,b){return b.boe-a.boe;}).slice(0,10);
+    var yTot=0;yList.forEach(function(y){yTot+=y.boe;});
+    D.yacAnio=yY;D.yacParcial=(run.periodo_hasta||'').indexOf(''+yY)===0&&(run.periodo_hasta||'').slice(5,7)!=='12';
+    D.yacimientos=yList.map(function(y,i){return {n:y.n,boe:y.boe,sh:yTot?y.boe/yTot:0,pozos:y.pozos,op:y.op,oil:y.oil,gas:y.gas};});
+  }else{D.yacimientos=[];}
   return D;
 }
 
@@ -165,6 +180,27 @@ function noiseTex(size,lo,hi){
  var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(3,3);return t;
 }
 var steelRough=noiseTex(48,170,235);
+function mergeMeshes(meshes,mat2){
+ if(!meshes.length)return null;
+ var pos=[],norm=[],uv=[];
+ var v=new THREE.Vector3(),n=new THREE.Vector3(),nm=new THREE.Matrix3();
+ meshes.forEach(function(m){
+  m.updateMatrix();nm.getNormalMatrix(m.matrix);
+  var g=m.geometry.index?m.geometry.toNonIndexed():m.geometry;
+  var p=g.attributes.position,nr=g.attributes.normal,u=g.attributes.uv;
+  for(var i=0;i<p.count;i++){
+   v.fromBufferAttribute(p,i).applyMatrix4(m.matrix);pos.push(v.x,v.y,v.z);
+   if(nr){n.fromBufferAttribute(nr,i).applyMatrix3(nm).normalize();norm.push(n.x,n.y,n.z);}else norm.push(0,1,0);
+   if(u)uv.push(u.getX(i),u.getY(i));else uv.push(0,0);
+  }
+ });
+ var mg=new THREE.BufferGeometry();
+ mg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+ mg.setAttribute('normal',new THREE.Float32BufferAttribute(norm,3));
+ mg.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+ return new THREE.Mesh(mg,mat2||meshes[0].material);
+}
+
 var pulseGlows=[],flares=[];
 function glowSprite(color,size,x,y,z){
  var c=document.createElement('canvas');c.width=c.height=128;var g2=c.getContext('2d');
@@ -208,9 +244,10 @@ function pumpjack(op,i){
  var dark=new THREE.MeshStandardMaterial({color:0x2c3547,roughness:0.6,roughnessMap:steelRough,metalness:0.4,flatShading:true});
  var acc=mat(op.c,{r:0.55,e:op.c,ei:0.2});
  g.add(box(2.7,0.16,1.3,mat(0x3a4559,{r:0.9}),0,0.08,0));
- [[-1.2,-0.55],[1.2,-0.55],[-1.2,0.55],[1.2,0.55]].forEach(function(b){g.add(cyl(0.07,0.07,0.2,dark,b[0],0.17,b[1],8));});
+ var darkParts=[];
+ [[-1.2,-0.55],[1.2,-0.55],[-1.2,0.55],[1.2,0.55]].forEach(function(b){darkParts.push(cyl(0.07,0.07,0.2,dark,b[0],0.17,b[1],8));});
  g.add(box(0.16,1.55,0.16,steel,0,0.93,0.34));g.add(box(0.16,1.55,0.16,steel,0,0.93,-0.34));
- g.add(box(0.22,0.22,0.9,dark,0,1.05,0));
+ darkParts.push(box(0.22,0.22,0.9,dark,0,1.05,0));
  var beam=new THREE.Group();beam.position.set(0,1.7,0);
  beam.add(box(2.8,0.14,0.18,steel,0,0,0));
  beam.add(box(0.14,0.62,0.36,acc,-1.4,-0.2,0));
@@ -219,9 +256,10 @@ function pumpjack(op,i){
  beam.add(box(0.5,0.3,0.3,dark,1.08,-0.1,0));
  g.add(beam);g.userData.beam=beam;g.userData.ph=i*0.8;
  g.add(cyl(0.12,0.12,0.7,acc,-1.4,0.4,0,12));
- for(var ring=0;ring<2;ring++){var tor=new THREE.Mesh(new THREE.TorusGeometry(0.34-ring*0.08,0.035,6,16),dark);tor.position.set(1.15,0.31,0);tor.rotation.x=Math.PI/2;tor.rotation.z=ring*0.6;g.add(tor);}
- g.add(box(0.5,0.3,0.5,dark,1.15,0.31,0));
- g.add(cyl(0.05,0.05,0.5,dark,0.55,0.4,0.28,6));
+ for(var ring=0;ring<2;ring++){var tor=new THREE.Mesh(new THREE.TorusGeometry(0.34-ring*0.08,0.035,6,16),dark);tor.position.set(1.15,0.31,0);tor.rotation.x=Math.PI/2;tor.rotation.z=ring*0.6;tor.updateMatrix();darkParts.push(tor);}
+ darkParts.push(box(0.5,0.3,0.5,dark,1.15,0.31,0));
+ darkParts.push(cyl(0.05,0.05,0.5,dark,0.55,0.4,0.28,6));
+ var darkMerged=mergeMeshes(darkParts,dark);darkMerged.castShadow=true;darkMerged.receiveShadow=true;g.add(darkMerged);
  var beacon=glowSprite(op.c,0.5,0,1.72,0.34);beacon.userData.base=0.5;g.add(beacon);
  g.scale.setScalar(s);g.position.set(-12,0,-11+i*2);g.rotation.y=Math.PI/2;
  g.userData.beacon=beacon;
@@ -301,9 +339,11 @@ RULES.forEach(function(R,i){
 /* ---------- arbustos ---------- */
 (function(){var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647;}
  function inside(x,z){if(x>-15&&x<-9&&z>-14&&z<5)return true;if(x>-14&&x<-8&&z>8&&z<14.5)return true;if(x>-7.4&&x<13.6&&z>-14&&z<-2.6)return true;if(x>-1.2&&x<11.4&&z>2.4&&z<15.6)return true;return false;}
- var m1=mat(0x5b6b4f,{r:1}),m2=mat(0x7a6a50,{r:1}),n=0;
+ var m1=mat(0x5b6b4f,{r:1}),m2=mat(0x7a6a50,{r:1}),n=0,g1=[],g2=[];
  while(n<34){var x=-15+rnd()*30,z=-15+rnd()*30;if(inside(x,z))continue;n++;
-  var s=0.25+rnd()*0.4;var b=new THREE.Mesh(new THREE.IcosahedronGeometry(s,0),rnd()>0.35?m1:m2);b.position.set(x,s*0.7,z);b.scale.y=0.7;b.castShadow=true;b.receiveShadow=true;scene.add(b);}
+  var s=0.25+rnd()*0.4;var isM1=rnd()>0.35;var b=new THREE.Mesh(new THREE.IcosahedronGeometry(s,0),isM1?m1:m2);b.position.set(x,s*0.7,z);b.scale.y=0.7;b.updateMatrix();(isM1?g1:g2).push(b);}
+ if(g1.length){var bm1=mergeMeshes(g1,m1);bm1.castShadow=true;bm1.receiveShadow=true;scene.add(bm1);}
+ if(g2.length){var bm2=mergeMeshes(g2,m2);bm2.castShadow=true;bm2.receiveShadow=true;scene.add(bm2);}
 })();
 
 /* ---------- relieve exterior y atmosfera ---------- */
@@ -311,7 +351,7 @@ var flowMats=[];
 (function(){
  var hseed=91;function hr(){hseed=(hseed*48271)%2147483647;return hseed/2147483647;}
  var hillMat=[mat(0x3c4a3a,{r:1}),mat(0x4a4330,{r:1}),mat(0x33405c,{r:1})];
- var placed=0,tries=0;
+ var placed=0,tries=0,hillGroups=[[],[],[]];
  while(placed<52&&tries<400){
   tries++;
   var ang=hr()*Math.PI*2,rad=26+hr()*34;
@@ -319,10 +359,12 @@ var flowMats=[];
   if(Math.hypot(hx,hz)<26)continue;
   if(Math.hypot(hx-(-24),hz-4)<27)continue;
   var hh=1.1+hr()*3.6,hrad=2.1+hr()*3.8;
-  var hill=new THREE.Mesh(new THREE.ConeGeometry(hrad,hh,6+Math.floor(hr()*3)),hillMat[placed%3]);
-  hill.position.set(hx,hh/2-0.35,hz);hill.rotation.y=hr()*Math.PI;hill.castShadow=true;hill.receiveShadow=true;
-  scene.add(hill);placed++;
+  var hmi=placed%3;
+  var hill=new THREE.Mesh(new THREE.ConeGeometry(hrad,hh,6+Math.floor(hr()*3)),hillMat[hmi]);
+  hill.position.set(hx,hh/2-0.35,hz);hill.rotation.y=hr()*Math.PI;hill.updateMatrix();
+  hillGroups[hmi].push(hill);placed++;
  }
+ hillGroups.forEach(function(grp,gi){if(!grp.length)return;var hm=mergeMeshes(grp,hillMat[gi]);hm.castShadow=true;hm.receiveShadow=true;scene.add(hm);});
  var starN=240,starPos=new Float32Array(starN*3);
  for(var j=0;j<starN;j++){var a=hr()*Math.PI*2,r2=55+hr()*75,hgt=16+hr()*36;
   starPos[j*3]=Math.cos(a)*r2;starPos[j*3+1]=hgt;starPos[j*3+2]=Math.sin(a)*r2;}
@@ -330,6 +372,31 @@ var flowMats=[];
  scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xbfd4ff,size:0.55,transparent:true,opacity:0.5,sizeAttenuation:true})));
 })();
 var rimLight=new THREE.DirectionalLight(0x5f8fe0,0.32);rimLight.position.set(-22,15,-16);scene.add(rimLight);
+
+/* ---------- yacimientos reales (picos del terreno) ---------- */
+(function(){
+ if(!D.yacimientos||!D.yacimientos.length)return;
+ var N=D.yacimientos.length;
+ var yearTxt=D.yacAnio+(D.yacParcial?' (parcial)':'');
+ D.yacimientos.forEach(function(y,i){
+  var ang=(i/N)*Math.PI*2+0.3;
+  var rad=37+((i%3)*6.5);
+  var yx=Math.cos(ang)*rad,yz=Math.sin(ang)*rad;
+  var hBase=1.6,hMax=6.2,h=hBase+(hMax-hBase)*Math.sqrt(y.sh*N/1.6>1?1:y.sh*N/1.6);
+  var topR=0.55+0.9*y.sh*N/1.6;if(topR>1.6)topR=1.6;
+  var g=new THREE.Group();g.position.set(yx,0,yz);
+  var yCol=i<3?0xF59E0B:0xC97B2E;
+  var mesa=new THREE.Mesh(new THREE.CylinderGeometry(topR*0.55,topR*1.5,h,7),mat(yCol,{r:0.85,e:yCol,ei:0.06}));
+  mesa.position.y=h/2;mesa.castShadow=true;mesa.receiveShadow=true;g.add(mesa);
+  var ring=new THREE.Mesh(new THREE.TorusGeometry(topR*1.55,0.07,6,20),mat(0xFFFFFF,{r:0.6,e:0xF59E0B,ei:0.25}));
+  ring.rotation.x=Math.PI/2;ring.position.y=0.04;g.add(ring);
+  var beacon=glowSprite(0xFDBA74,0.9+0.6*(y.sh*N/1.6),0,h+0.5,0);g.add(beacon);
+  var lb=label((i+1)+'. '+y.n,{size:46,scale:0.46,color:'#FDE4C7'});lb.position.set(0,h+1.15,0);g.add(lb);
+  register(g,{z:'Yacimiento real · '+yearTxt,t:y.n,big:fmt(y.sh*100,1)+' %',bl:'del BOE de los yacimientos listados ('+yearTxt+')',
+   rows:[['Operador principal',y.op],['BOE del año',fmt(y.boe/1e6,2)+' M'],['Petróleo del año',fmt(y.oil/1e3,1)+' mil m³'],['Pozos con producción',fmt(y.pozos)],['Ranking',(i+1)+'.º de '+N+' (top por BOE)']],
+   note:'Dato real del pipeline (Secretaría de Energía, por yacimiento). La posición y altura en el terreno son esquemáticas para la visualización: no representan coordenadas geográficas reales del yacimiento dentro de la cuenca.'},1.3);
+ });
+})();
 
 /* ---------- ducto principal (ilustrativo) ---------- */
 function pipeline(a,b,sag,color){
@@ -431,7 +498,7 @@ var ray=new THREE.Raycaster(),mouse=new THREE.Vector2(),hov=null,sel=null,tip=do
 var ring=new THREE.Mesh(new THREE.RingGeometry(0.92,1.08,56),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:0.9,depthWrite:false,side:THREE.DoubleSide}));ring.rotation.x=-Math.PI/2;ring.visible=false;scene.add(ring);
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function setPanel(info){
- if(!info){panel.className='hint';panel.innerHTML='<div class="z">Diorama de datos</div><h2>Tocá cualquier objeto</h2><div class="note" style="margin-top:6px">Pumpjacks: operadoras. Tanques y torres: series mensuales. Edificios: reglas de validación. El monolito resume el reporte. Campo de pozos y equipo de perforación: representación esquemática (ver aclaración al tocarlos).</div>';return;}
+ if(!info){panel.className='hint';panel.innerHTML='<div class="z">Diorama de datos</div><h2>Tocá cualquier objeto</h2><div class="note" style="margin-top:6px">Pumpjacks: operadoras. Tanques y torres: series mensuales. Edificios: reglas de validación. El monolito resume el reporte. Picos del terreno: los yacimientos reales con mayor producción. Campo de pozos y equipo de perforación: representación esquemática (ver aclaración al tocarlos).</div>';return;}
  panel.className='';
  var rows=info.rows.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd>';}).join('');
  panel.innerHTML='<button class="x" aria-label="Cerrar">×</button><div class="z">'+esc(info.z)+'</div><h2>'+esc(info.t)+'</h2><div class="big">'+esc(info.big)+'</div><div class="bl">'+esc(info.bl)+'</div><dl>'+rows+'</dl><div class="note">'+esc(info.note)+'</div>';
