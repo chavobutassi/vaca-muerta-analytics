@@ -30,7 +30,7 @@ A GitHub Action downloads the source every Monday, runs the pipeline and the val
 ## Other views of the same project
 
 - **[3D data diorama](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/):** an interactive Three.js/WebGL scene — a schematic Digital Twin — where operators, monthly series, validation rules and real fields are clickable 3D objects. It reads the same CSV files in `docs/data/`, with zero extra dependencies (pure Three.js, no build step, GitHub Pages compatible).
-- **[Power BI report](https://app.powerbi.com/view?r=eyJrIjoiZDQ4MGY4YzctNGJiMC00NDA3LWE1MWItZGNlMWFhODc0MDQ2IiwidCI6ImZjNGRkMGNlLTkxZGEtNDcwYy05MWVkLWFjNTgxMTIzZjAxNyIsImMiOjR9):** a Power BI version built on the CSV files this repository publishes, also embedded in the dashboard's *Power BI* tab. It reflects the last refresh in Power BI Service.
+- **[Power BI report](https://app.powerbi.com/view?r=eyJrIjoiN2VmNmYyYjYtM2JiZS00ODBlLThlZmUtNTM5NzBlNjU3YjE0IiwidCI6ImZjNGRkMGNlLTkxZGEtNDcwYy05MWVkLWFjNTgxMTIzZjAxNyIsImMiOjR9):** a Power BI version built on the CSV files this repository publishes, also embedded in the dashboard's *Power BI* tab. It reflects the last refresh in Power BI Service.
 
 [![3D data diorama](docs/img/diorama.jpg)](https://chavobutassi.github.io/vaca-muerta-analytics/diorama/)
 
