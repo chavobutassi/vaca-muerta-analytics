@@ -2426,7 +2426,10 @@ function renderSITREP() {
 
   const totalPetRef = byEmp.reduce((s,e)=>s+e.petRef,0);
   const totalPetAnt = byEmp.reduce((s,e)=>s+e.petAnt,0);
-  const crecTotal   = totalPetAnt>0?(totalPetRef-totalPetAnt)/totalPetAnt*100:0;
+  // Crecimiento de la cuenca: todas las operadoras, incluidas las que ya no producen este año
+  const sumaAnio = a => prod.filter(r=>+r.anio===a&&+r.mes<=mesTope).reduce((s,r)=>s+(+r.petroleo_m3||0),0);
+  const cuencaAnt = sumaAnio(anioRef-1);
+  const crecTotal   = cuencaAnt>0?(sumaAnio(anioRef)-cuencaAnt)/cuencaAnt*100:0;
   const wcTotal     = byEmp.reduce((s,e)=>s+e.wcProm,0)/byEmp.length;
   const nCriticos   = efic.filter(r=>+r.water_cut_prom>60).length;
   const nTotal      = efic.length;
@@ -2487,7 +2490,7 @@ function renderSITREP() {
 
   const lider=byEmp[0];
   const eficiente=[...byEmp].sort((a,b)=>a.wcProm-b.wcProm)[0];
-  const creciente=[...byEmp].sort((a,b)=>b.crecYoY-a.crecYoY)[0];
+  const creciente=[...byEmp].filter(e=>e.share>=1).sort((a,b)=>b.crecYoY-a.crecYoY)[0]||byEmp[0];  // sin operadoras marginales
   const riesgosa=[...byEmp].sort((a,b)=>b.wcProm-a.wcProm)[0];
 
   document.getElementById('sitrep-recomendacion').innerHTML=`
@@ -2503,7 +2506,7 @@ function renderSITREP() {
         <div style="font-size:12px;color:#586474;margin-top:2px">Water cut ${eficiente.wcProm.toFixed(1)}% — mejor calidad de fluido</div>
       </div>
       <div style="padding:12px;background:#b5470810;border:1px solid #b5470830;border-radius:6px">
-        <div style="font-size:11px;color:#b54708;margin-bottom:4px">Mayor crecimiento</div>
+        <div style="font-size:11px;color:#b54708;margin-bottom:4px">Mayor crecimiento (operadoras con 1% o más)</div>
         <div style="font-size:13px;color:#14202e;font-weight:500">${creciente.e}</div>
         <div style="font-size:12px;color:#586474;margin-top:2px">${creciente.crecYoY>=0?'+':''}${creciente.crecYoY.toFixed(1)}% vs igual período año anterior</div>
       </div>
