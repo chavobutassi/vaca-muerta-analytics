@@ -223,6 +223,30 @@ canvas{display:block;max-width:100%}
 <div class="page" id="p2">
   <div id="p2-loading" class="loading"><span class="spinner"></span>Cargando datos...</div>
   <div id="p2-content" style="display:none">
+    <div class="card" style="margin-bottom:16px">
+      <h3>Mapa de pozos por operadora
+        <span style="font-weight:400;color:#8792a2;font-size:11px">— ubicación declarada en el Capítulo IV · último estado informado</span>
+      </h3>
+      <div class="filter-bar">
+        <label>Operadora:</label>
+        <select id="mapa-emp" onchange="renderMapa()"><option value="">Todas</option></select>
+        <label>Estado:</label>
+        <select id="mapa-estado" onchange="renderMapa()">
+          <option value="">Todos</option>
+          <option value="Extracción Efectiva">En extracción efectiva</option>
+          <option value="__otro">Todos los demás estados</option>
+          <option value="__inactivo">Solo inactivos / abandonados</option>
+        </select>
+        <span id="mapa-conteo" style="font-size:12px;color:#586474"></span>
+      </div>
+      <div id="mapa-pozos" style="height:520px;border:1px solid #d3d8df;background:#eef1f4"></div>
+      <div class="legend" id="mapa-leyenda" style="margin-top:12px;margin-bottom:6px"></div>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#586474;align-items:center">
+        <span style="display:flex;align-items:center;gap:6px"><span style="width:11px;height:11px;border-radius:50%;background:#586474;display:inline-block"></span>Relleno = extracción efectiva</span>
+        <span style="display:flex;align-items:center;gap:6px"><span style="width:9px;height:9px;border-radius:50%;border:2px solid #586474;display:inline-block"></span>Anillo = inactivo, abandonado u otro estado</span>
+        <span>Color = operadora</span>
+      </div>
+    </div>
     <div class="filter-bar">
       <label>Año:</label>
       <select id="sel-anio" onchange="renderP2()"><option value="all">Todos</option></select>
@@ -267,31 +291,6 @@ canvas{display:block;max-width:100%}
         </thead>
         <tbody id="tb-empresas"></tbody>
       </table>
-    </div>
-
-    <div class="card" style="margin-top:16px">
-      <h3>Mapa de pozos por operadora
-        <span style="font-weight:400;color:#8792a2;font-size:11px">— ubicación declarada en el Capítulo IV · último estado informado</span>
-      </h3>
-      <div class="filter-bar">
-        <label>Operadora:</label>
-        <select id="mapa-emp" onchange="renderMapa()"><option value="">Todas</option></select>
-        <label>Estado:</label>
-        <select id="mapa-estado" onchange="renderMapa()">
-          <option value="">Todos</option>
-          <option value="Extracción Efectiva">En extracción efectiva</option>
-          <option value="__otro">Todos los demás estados</option>
-          <option value="__inactivo">Solo inactivos / abandonados</option>
-        </select>
-        <span id="mapa-conteo" style="font-size:12px;color:#586474"></span>
-      </div>
-      <div id="mapa-pozos" style="height:520px;border:1px solid #d3d8df;background:#eef1f4"></div>
-      <div class="legend" id="mapa-leyenda" style="margin-top:12px;margin-bottom:6px"></div>
-      <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#586474;align-items:center">
-        <span style="display:flex;align-items:center;gap:6px"><span style="width:11px;height:11px;border-radius:50%;background:#586474;display:inline-block"></span>Relleno = extracción efectiva</span>
-        <span style="display:flex;align-items:center;gap:6px"><span style="width:9px;height:9px;border-radius:50%;border:2px solid #586474;display:inline-block"></span>Anillo = inactivo, abandonado u otro estado</span>
-        <span>Color = operadora</span>
-      </div>
     </div>
   </div>
 </div>
