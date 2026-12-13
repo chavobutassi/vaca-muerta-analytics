@@ -130,6 +130,12 @@ jobs:
             exit 1
           }
 
+      # Si el último mes no coincide con ninguna fuente de control, este paso
+      # falla y no se publica nada: quedan los datos anteriores.
+      - name: Control cruzado de fuentes
+        if: steps.fresh.outputs.fresh != 'true'
+        run: python control_fuentes.py
+
       - name: Commit y push de datos actualizados
         if: steps.fresh.outputs.fresh != 'true'
         run: |
