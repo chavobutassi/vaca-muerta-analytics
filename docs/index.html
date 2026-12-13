@@ -344,11 +344,12 @@ canvas{display:block;max-width:100%}
 <div class="page" id="p4">
   <div id="p4-loading" class="loading"><span class="spinner"></span>Cargando datos...</div>
   <div id="p4-content" style="display:none">
+    <p id="efic-nota" style="font-size:13px;color:#586474;margin:0 0 14px"></p>
     <div class="kpi-grid">
       <div class="kpi"><div class="kpi-label">Water cut promedio</div><div class="kpi-value" id="k-wc">—</div><div class="kpi-sub">% agua en producción</div></div>
-      <div class="kpi"><div class="kpi-label">Pozos maduros >60%</div><div class="kpi-value" id="k-maduros">—</div><div class="kpi-sub neg">candidatos a intervención</div></div>
+      <div class="kpi"><div class="kpi-label">Petróleo con agua >60%</div><div class="kpi-value" id="k-maduros">—</div><div class="kpi-sub neg">candidatos a revisar</div></div>
       <div class="kpi"><div class="kpi-label">Pozos tempranos <30%</div><div class="kpi-value" id="k-tempranos">—</div><div class="kpi-sub">alta eficiencia</div></div>
-      <div class="kpi"><div class="kpi-label">GOR promedio</div><div class="kpi-value" id="k-gor">—</div><div class="kpi-sub">m³gas / m³pet</div></div>
+      <div class="kpi"><div class="kpi-label">GOR mediano</div><div class="kpi-value" id="k-gor">—</div><div class="kpi-sub">m³ gas / m³ petróleo</div></div>
     </div>
     <div class="chart-grid tri">
       <div class="card">
@@ -393,7 +394,7 @@ canvas{display:block;max-width:100%}
   <div id="p5-loading" class="loading"><span class="spinner"></span>Cargando datos...</div>
   <div id="p5-content" style="display:none">
     <div style="background:#ffffff;border:1px solid #d3d8df;border-radius:8px;padding:14px 20px;margin-bottom:20px;font-size:13px;color:#586474;line-height:1.6">
-      La <strong style="color:#14202e">curva de declinación</strong> muestra cómo cae la producción de un pozo desde su pico máximo. En Vaca Muerta el patrón típico es declinación exponencial del 60-80% en el primer año. Usamos los datos reales de cada pozo para calcular la tasa de declinación mensual promedio.
+      La <strong style="color:#14202e">curva de declinación</strong> muestra cómo cae la producción de un pozo de petróleo desde su mes pico. Cada pozo con 12 meses o más después del pico se ajusta con una curva de Arps sobre su producción mensual real, y acá se ve el pozo mediano y el rango del 50% central. No es comparable con Cohortes, que promedia por mes de vida pozos que alcanzan el pico en momentos distintos.
     </div>
     <div class="filter-bar">
       <label>Empresa:</label>
@@ -402,14 +403,14 @@ canvas{display:block;max-width:100%}
       <select id="sel-dec-yac" onchange="renderDeclinacion()"><option value="all">Todos</option></select>
     </div>
     <div class="kpi-grid">
-      <div class="kpi"><div class="kpi-label">Tasa declinación mes 1→2</div><div class="kpi-value" id="k-dec-m1">—</div><div class="kpi-sub neg">caída primer mes</div></div>
-      <div class="kpi"><div class="kpi-label">Producción mes 1 promedio</div><div class="kpi-value" id="k-dec-p1">—</div><div class="kpi-sub">m³ pico inicial</div></div>
-      <div class="kpi"><div class="kpi-label">Retención a 12 meses</div><div class="kpi-value" id="k-dec-r12">—</div><div class="kpi-sub">% del pico original</div></div>
-      <div class="kpi"><div class="kpi-label">Pozos con datos</div><div class="kpi-value" id="k-dec-n">—</div></div>
+      <div class="kpi"><div class="kpi-label">Caída en el primer mes</div><div class="kpi-value" id="k-dec-m1">—</div><div class="kpi-sub neg">desde el pico · pozo mediano</div></div>
+      <div class="kpi"><div class="kpi-label">Caudal pico típico</div><div class="kpi-value" id="k-dec-p1">—</div><div class="kpi-sub">m³ de petróleo en el mes pico</div></div>
+      <div class="kpi"><div class="kpi-label">Retención a 12 meses</div><div class="kpi-value" id="k-dec-r12">—</div><div class="kpi-sub">% del caudal pico</div></div>
+      <div class="kpi"><div class="kpi-label">Pozos con ajuste</div><div class="kpi-value" id="k-dec-n">—</div></div>
     </div>
     <div class="chart-grid full">
       <div class="card">
-        <h3>Curva de declinación promedio — producción normalizada por mes desde inicio (mes 1 = 100%)</h3>
+        <h3>Curva de declinación — % del caudal pico según meses transcurridos</h3>
         <div class="chart-wrap" style="height:300px">
           <canvas id="chart-declinacion" role="img" aria-label="Curva de declinación de producción"></canvas>
         </div>
@@ -417,13 +418,13 @@ canvas{display:block;max-width:100%}
     </div>
     <div class="chart-grid">
       <div class="card">
-        <h3>Declinación por empresa — retención a 6 meses (%)</h3>
+        <h3>Retención a 6 meses por empresa (%) — con 10 pozos o más</h3>
         <div class="chart-wrap" style="height:260px">
           <canvas id="chart-dec-emp" role="img" aria-label="Declinación por empresa"></canvas>
         </div>
       </div>
       <div class="card">
-        <h3>Distribución de tasa de declinación mensual (mes 1→2)</h3>
+        <h3>Distribución de la retención a 12 meses</h3>
         <div class="chart-wrap" style="height:260px">
           <canvas id="chart-dec-hist" role="img" aria-label="Histograma de tasas de declinación"></canvas>
         </div>
@@ -821,6 +822,7 @@ const DATA = {
   ms:       './data/05_vm_market_share.csv',
   nuevos:   './data/06_vm_nuevos_pozos.csv',
   raw:      './data/07_vm_raw_filtrado.csv',
+  declin:   './data/08_vm_declinacion.csv',
   cohortes: './data/08_vm_declinacion_cohortes.csv',
   quality:  './data/09_vm_data_quality.csv',
   metadata: './data/_metadata.json',
@@ -1306,17 +1308,26 @@ function renderScatter() {
 // ════════════════════════════════════════════
 // PÁGINA 4
 // ════════════════════════════════════════════
+// En un pozo de gas casi no hay petróleo y el corte de agua da ~100% sin que haya
+// problema; en los primeros meses todavía se recupera el agua de fractura.
+const AGUA_MIN_MESES = 6;
+const eficPetroleo = () => _efic.filter(r => r.tipo_fluido === 'Petrolífero' &&
+  +r.meses >= AGUA_MIN_MESES && r.water_cut_prom != null && r.water_cut_prom !== '');
+const mediana = v => cuantil(v, 0.5);
+
 function renderP4() {
-  const efic = _efic;
-  const wcs  = efic.filter(r=>r.water_cut_prom!=null&&r.water_cut_prom!=='');
+  const wcs = eficPetroleo();
   const wcProm    = wcs.reduce((s,r)=>s+(+r.water_cut_prom||0),0)/(wcs.length||1);
-  const gorProm   = wcs.reduce((s,r)=>s+(+r.gor_prom||0),0)/(wcs.length||1);
+  const gorMed    = mediana(wcs.map(r=>+r.gor_prom||0));
   const maduros   = wcs.filter(r=>+r.water_cut_prom>60).length;
   const tempranos = wcs.filter(r=>+r.water_cut_prom<30).length;
   document.getElementById('k-wc').textContent        = wcProm.toFixed(1)+'%';
-  document.getElementById('k-maduros').textContent   = maduros.toLocaleString();
-  document.getElementById('k-tempranos').textContent = tempranos.toLocaleString();
-  document.getElementById('k-gor').textContent       = gorProm.toFixed(0);
+  document.getElementById('k-maduros').textContent   = maduros.toLocaleString('es-AR');
+  document.getElementById('k-tempranos').textContent = tempranos.toLocaleString('es-AR');
+  document.getElementById('k-gor').textContent       = gorMed.toFixed(0);
+  document.getElementById('efic-nota').textContent   = 'Solo pozos de petróleo con ' + AGUA_MIN_MESES +
+    ' meses o más de producción (' + wcs.length.toLocaleString('es-AR') + ' de ' + _efic.length.toLocaleString('es-AR') +
+    '). Los de gas y los recién conectados quedan afuera: su corte de agua no indica un problema.';
 
   // Donut etapas
   const etapas={'Temprano (<30%)':0,'Intermedio (30-60%)':0,'Maduro (>60%)':0};
@@ -1343,7 +1354,7 @@ function renderP4() {
   });
 
   // GOR por empresa
-  const gorByEmp = emps.map(e=>({e,gor:wcs.filter(r=>r.empresa_grupo===e).reduce((s,r,_,a)=>s+(+r.gor_prom||0)/a.length,0)})).sort((a,b)=>b.gor-a.gor);
+  const gorByEmp = emps.map(e=>({e,gor:mediana(wcs.filter(r=>r.empresa_grupo===e).map(r=>+r.gor_prom||0))})).sort((a,b)=>b.gor-a.gor);
   makeChart('chart-gor-emp',{
     type:'bar',
     data:{labels:gorByEmp.map(r=>r.e),datasets:[{data:gorByEmp.map(r=>+r.gor.toFixed(0)),
@@ -1354,11 +1365,12 @@ function renderP4() {
   });
 
   // Scatter WC vs GOR
+  const todos = _efic.filter(r=>r.water_cut_prom!=null&&r.water_cut_prom!=='');
   const scGrupo = e => (COLORS[e] && e!=='Otra') ? e : 'Otras';
-  const scEmps = [...new Set(wcs.map(r=>scGrupo(r.empresa_grupo)))].sort((a,b)=>a==='Otras'?1:b==='Otras'?-1:0);
+  const scEmps = [...new Set(todos.map(r=>scGrupo(r.empresa_grupo)))].sort((a,b)=>a==='Otras'?1:b==='Otras'?-1:0);
   const scDatasets = scEmps.map(e=>({
     label:e,
-    data:wcs.filter(r=>scGrupo(r.empresa_grupo)===e&&+r.gor_prom>0&&r.water_cut_prom!=='').map(r=>({x:+r.water_cut_prom,y:+r.gor_prom,r:+r.water_cut_prom>60&&+r.gor_prom<=3000?5:3,pozo:r.pozo_id})),
+    data:todos.filter(r=>scGrupo(r.empresa_grupo)===e&&+r.gor_prom>0&&r.water_cut_prom!=='').map(r=>({x:+r.water_cut_prom,y:+r.gor_prom,r:+r.water_cut_prom>60&&r.tipo_fluido==='Petrolífero'&&+r.meses>=AGUA_MIN_MESES?5:3,pozo:r.pozo_id})),
     backgroundColor:col(e)+'66', borderColor:col(e), borderWidth:1,
   }));
   makeChart('chart-wc-gor',{
@@ -1397,142 +1409,111 @@ function renderP4() {
 // ════════════════════════════════════════════
 // PÁGINA 5 — DECLINACIÓN
 // ════════════════════════════════════════════
+// Cada fila de 08_vm_declinacion.csv es el ajuste de Arps de un pozo sobre su
+// producción mensual real, desde el mes pico (lo calcula vaca_muerta_pipeline.py).
+const DEC_MIN_MESES = 12;   // meses posteriores al pico para entrar en la curva
+const DEC_MIN_POZOS = 10;   // pozos mínimos para mostrar una empresa
 let _decData = [];
+
+function prepararDeclinacion(filas) {
+  _decData = filas
+    .filter(r => r.fase_ajustada === 'PETROLEO' && r.calidad_fit !== 'DESCARTADO' && +r.n_meses_ajuste >= DEC_MIN_MESES)
+    .map(r => ({
+      empresa: r.empresa_grupo, yac: r.yacimiento, qi: +r.qi, b: +r.b_factor,
+      di: 1 - Math.pow(1 - +r.di_anual_pct / 100, 1 / 12),   // declinación mensual
+    }))
+    .filter(c => c.qi > 0 && c.b > 0 && c.di > 0);
+}
+// Fracción del caudal pico que queda t meses después
+const retencion = (c, t) => Math.pow(1 + c.b * c.di * t, -1 / c.b);
+function cuantil(valores, q) {
+  if (!valores.length) return 0;
+  const v = [...valores].sort((a,b)=>a-b), i = (v.length - 1) * q, k = Math.floor(i);
+  return v[k] + (v[Math.min(k + 1, v.length - 1)] - v[k]) * (i - k);
+}
 
 function populateFiltrosDec() {
   const selE = document.getElementById('sel-dec-emp');
   const selY = document.getElementById('sel-dec-yac');
-  const emps = [...new Set(_topPozos.map(r=>r.empresa_grupo))].sort();
-  const yacs = [...new Set(_topPozos.map(r=>r.yacimiento).filter(Boolean))].sort();
+  const emps = [...new Set(_decData.map(r=>r.empresa))].sort();
+  const yacs = [...new Set(_decData.map(r=>r.yac).filter(Boolean))].sort();
   emps.forEach(e=>{const o=document.createElement('option');o.value=e;o.textContent=e;selE.appendChild(o);});
   yacs.forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;selY.appendChild(o);});
-}
-
-function calcDeclinacion(tp) {
-  // Para cada pozo calculamos producción normalizada por mes desde inicio
-  // Usamos meses_activo y petroleo_total_m3 para estimar perfil
-  // Aproximación con declinación exponencial basada en datos reales de top pozos
-  const curves = [];
-  tp.forEach(r=>{
-    const meses = +r.meses_activo||0;
-    const pet   = +r.petroleo_total_m3||0;
-    if (meses < 6 || pet < 1000) return;
-    // Estimamos producción inicial y tasa de declinación asumiendo perfil exponencial
-    // pet_total = p0 * (1 - e^(-d*meses)) / d  →  aproximamos con datos disponibles
-    // Usamos modelo simplificado: p0 = petroleo_prom_m3 del primer mes ≈ pet/meses * factor
-    const promMes = pet / meses;
-    // Factor de declinación exponencial típico de shale: pico ≈ 3x promedio en pozos largos
-    const p0 = promMes * Math.min(3.5, 1 + meses * 0.08);
-    const d  = -Math.log(promMes / p0) / meses;
-    if (d > 0 && d < 0.5) curves.push({p0, d, empresa: r.empresa_grupo, yac: r.yacimiento});
-  });
-  return curves;
 }
 
 function renderDeclinacion() {
   const empF = document.getElementById('sel-dec-emp').value;
   const yacF = document.getElementById('sel-dec-yac').value;
-  let tp = _topPozos;
-  if (empF !== 'all') tp = tp.filter(r=>r.empresa_grupo===empF);
-  if (yacF !== 'all') tp = tp.filter(r=>r.yacimiento===yacF);
+  const curves = _decData.filter(c => (empF==='all'||c.empresa===empF) && (yacF==='all'||c.yac===yacF));
+  const hay = curves.length > 0;
+  const pctTxt = v => hay ? v.toFixed(1).replace('.', ',') + '%' : '—';
 
-  const curves = calcDeclinacion(tp);
-  if (!curves.length) return;
+  const MESES = 25;   // pico + 24 meses
+  const porMes = Array.from({length:MESES}, (_,i) => curves.map(c => retencion(c, i) * 100));
+  const serie = q => porMes.map(v => hay ? +cuantil(v, q).toFixed(1) : null);
+  const mediana = serie(0.5);
 
-  const MESES = 24;
-  // Curva promedio normalizada (mes 1 = 100%)
-  const avgCurve = Array.from({length:MESES},(_,i)=>{
-    const vals = curves.map(c=>c.p0*Math.exp(-c.d*(i+1)));
-    return vals.reduce((s,v)=>s+v,0)/vals.length;
-  });
-  const base = avgCurve[0];
-  const normCurve = avgCurve.map(v=>+(v/base*100).toFixed(1));
+  document.getElementById('k-dec-m1').textContent  = hay ? '-' + pctTxt(100 - mediana[1]) : '—';
+  document.getElementById('k-dec-p1').textContent  = hay ? fmt(cuantil(curves.map(c=>c.qi), 0.5)) : '—';
+  document.getElementById('k-dec-r12').textContent = pctTxt(mediana[12]);
+  document.getElementById('k-dec-n').textContent   = curves.length.toLocaleString('es-AR');
 
-  // KPIs
-  const dec1 = +(100 - normCurve[1]).toFixed(1);
-  const ret12 = normCurve[11] || 0;
-  document.getElementById('k-dec-m1').textContent = '-'+dec1+'%';
-  document.getElementById('k-dec-p1').textContent = fmt(curves.reduce((s,c)=>s+c.p0,0)/curves.length);
-  document.getElementById('k-dec-r12').textContent = ret12.toFixed(1)+'%';
-  document.getElementById('k-dec-n').textContent   = curves.length.toLocaleString();
-
-  const labels = Array.from({length:MESES},(_,i)=>'Mes '+(i+1));
-
-  // Banda de confianza (±1 std)
-  const stdCurve = Array.from({length:MESES},(_,i)=>{
-    const vals = curves.map(c=>c.p0*Math.exp(-c.d*(i+1))/base*100);
-    const mean = vals.reduce((s,v)=>s+v,0)/vals.length;
-    const std  = Math.sqrt(vals.reduce((s,v)=>s+(v-mean)**2,0)/vals.length);
-    return {hi:+(mean+std).toFixed(1), lo:+Math.max(0,mean-std).toFixed(1)};
-  });
-
+  const labels = Array.from({length:MESES},(_,i)=> i === 0 ? 'Pico' : '+' + i);
   makeChart('chart-declinacion',{
     type:'line',
     data:{labels, datasets:[
-      {label:'Banda superior',data:stdCurve.map(v=>v.hi),borderColor:'transparent',backgroundColor:'#1f5fa618',fill:'+1',pointRadius:0,tension:0.4},
-      {label:'Declinación promedio',data:normCurve,borderColor:'#1f4e79',backgroundColor:'#1f4e7922',borderWidth:2.5,pointRadius:0,fill:false,tension:0.4},
-      {label:'Banda inferior',data:stdCurve.map(v=>v.lo),borderColor:'transparent',backgroundColor:'#1f5fa618',fill:'-1',pointRadius:0,tension:0.4},
+      {label:'Percentil 75',data:serie(0.75),borderColor:'transparent',backgroundColor:'#1f5fa618',fill:'+2',pointRadius:0,tension:0.3},
+      {label:'Pozo mediano',data:mediana,borderColor:'#1f4e79',borderWidth:2.5,pointRadius:0,fill:false,tension:0.3},
+      {label:'Percentil 25',data:serie(0.25),borderColor:'transparent',pointRadius:0,fill:false,tension:0.3},
       {label:'Referencia 50%',data:labels.map(()=>50),borderColor:'#8792a2',borderWidth:1,borderDash:[4,3],pointRadius:0,fill:false},
     ]},
     options:{responsive:true,maintainAspectRatio:false,
       interaction:{mode:'index',intersect:false},
       plugins:{
         legend:{position:'bottom',labels:{color:'#586474',font:{size:11},boxWidth:10,padding:8,
-          filter:l=>l.text!=='Banda superior'&&l.text!=='Banda inferior'}},
-        tooltip:{callbacks:{
-          label:c=>c.datasetIndex===1?`Producción: ${c.raw}% del pico`:null,
-          filter:i=>i.datasetIndex===1
-        }}
+          filter:l=>!l.text.startsWith('Percentil')}},
+        tooltip:{callbacks:{title:i=>i[0].dataIndex===0?'Mes pico':i[0].dataIndex+' meses después del pico',
+          label:c=>c.datasetIndex===3?null:`${c.dataset.label}: ${c.raw}% del caudal pico`}}
       },
       scales:{
-        x:{ticks:{color:'#586474',font:{size:11}},grid:{color:'#e6e9ee'}},
-        y:{min:0,max:110,ticks:{color:'#586474',callback:v=>v+'%',font:{size:11}},grid:{color:'#e6e9ee'},
-           title:{display:true,text:'% del pico (mes 1 = 100%)',color:'#586474',font:{size:11}}},
+        x:{title:{display:true,text:'Meses desde el pico',color:'#586474',font:{size:11}},ticks:{color:'#586474',font:{size:11}},grid:{color:'#e6e9ee'}},
+        y:{min:0,max:100,ticks:{color:'#586474',callback:v=>v+'%',font:{size:11}},grid:{color:'#e6e9ee'},
+           title:{display:true,text:'% del caudal pico',color:'#586474',font:{size:11}}},
       }
     }
   });
 
-  // Declinación por empresa — retención a 6 meses
   const emps = [...new Set(curves.map(c=>c.empresa))];
   const ret6ByEmp = emps.map(e=>{
     const ec = curves.filter(c=>c.empresa===e);
-    if (!ec.length) return {e,ret:0};
-    const avg6 = ec.map(c=>c.p0*Math.exp(-c.d*6)/c.p0*100).reduce((s,v)=>s+v,0)/ec.length;
-    return {e, ret:+avg6.toFixed(1)};
-  }).sort((a,b)=>b.ret-a.ret);
+    return {e, n:ec.length, ret:+cuantil(ec.map(c=>retencion(c,6)*100), 0.5).toFixed(1)};
+  }).filter(r => r.n >= DEC_MIN_POZOS).sort((a,b)=>b.ret-a.ret);
 
   makeChart('chart-dec-emp',{
     type:'bar',
     data:{labels:ret6ByEmp.map(r=>r.e), datasets:[{
-      label:'Retención a 6m (%)',
-      data:ret6ByEmp.map(r=>r.ret),
-      backgroundColor:ret6ByEmp.map(r=>r.ret>40?'#06764788':r.ret>25?'#b5470888':'#b4231888'),
-      borderColor:ret6ByEmp.map(r=>r.ret>40?'#067647':r.ret>25?'#b54708':'#b42318'),
-      borderWidth:1,
+      label:'Retención a 6 meses (%)', data:ret6ByEmp.map(r=>r.ret),
+      backgroundColor:ret6ByEmp.map(r=>col(r.e)+'88'), borderColor:ret6ByEmp.map(r=>col(r.e)), borderWidth:1,
     }]},
     options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
-      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`Retención 6m: ${c.raw}%`}}},
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`Retención 6 meses: ${c.raw}% · ${ret6ByEmp[c.dataIndex].n} pozos`}}},
       scales:{
         x:{ticks:{color:'#586474',callback:v=>v+'%',font:{size:11}},grid:{color:'#e6e9ee'},min:0,max:100},
-        y:{ticks:{color:'#586474',font:{size:12}},grid:{display:false}},
+        y:{ticks:{color:'#586474',font:{size:11},autoSkip:false},grid:{display:false}},
       }
     }
   });
 
-  // Histograma tasas de declinación
-  const tasas = curves.map(c=>Math.round(c.d*100));
-  const bins  = Array.from({length:10},(_,i)=>({label:`${i*5}-${i*5+5}%`,v:0}));
-  tasas.forEach(t=>{const i=Math.min(9,Math.floor(t/5));if(i>=0)bins[i].v++;});
+  const bins = Array.from({length:10},(_,i)=>({label:`${i*10}-${i*10+10}%`,v:0}));
+  porMes[12].forEach(r=>{bins[Math.min(9,Math.max(0,Math.floor(r/10)))].v++;});
   makeChart('chart-dec-hist',{
     type:'bar',
-    data:{labels:bins.map(b=>b.label), datasets:[{
-      label:'Pozos',data:bins.map(b=>b.v),
-      backgroundColor:'#1f5fa688',borderColor:'#1f5fa6',borderWidth:1,
-    }]},
+    data:{labels:bins.map(b=>b.label), datasets:[{label:'Pozos',data:bins.map(b=>b.v),
+      backgroundColor:'#1f5fa688',borderColor:'#1f5fa6',borderWidth:1}]},
     options:{responsive:true,maintainAspectRatio:false,
       plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`${c.raw} pozos`}}},
       scales:{
-        x:{title:{display:true,text:'Tasa declinación mensual',color:'#586474',font:{size:11}},ticks:{color:'#586474',font:{size:10}},grid:{color:'#e6e9ee'}},
+        x:{title:{display:true,text:'Caudal que queda 12 meses después del pico',color:'#586474',font:{size:11}},ticks:{color:'#586474',font:{size:10}},grid:{color:'#e6e9ee'}},
         y:{title:{display:true,text:'N° de pozos',color:'#586474',font:{size:11}},ticks:{color:'#586474',font:{size:11}},grid:{color:'#e6e9ee'}},
       }
     }
@@ -2324,10 +2305,10 @@ function nuevosPorMes(filas) {
 async function init() {
   setEstado('Cargando datos...');
   try {
-    const [prod, ms, topPozos, efic, nuevos, yac, cohortes, quality] = await Promise.all([
+    const [prod, ms, topPozos, efic, nuevos, yac, cohortes, quality, declin] = await Promise.all([
       fetchCSV(DATA.prod), fetchCSV(DATA.ms), fetchCSV(DATA.topPozos),
       fetchCSV(DATA.efic), fetchCSV(DATA.nuevos), fetchCSV(DATA.yac),
-      fetchCSV(DATA.cohortes), fetchCSV(DATA.quality),
+      fetchCSV(DATA.cohortes), fetchCSV(DATA.quality), fetchCSVQuoted(DATA.declin),
     ]);
     _prod=prod; _ms=ms; _topPozos=topPozos; _efic=efic; _nuevos=nuevosPorMes(nuevos); _yac=yac;
     _cohortes=cohortes; _quality=quality;
@@ -2361,6 +2342,7 @@ async function init() {
     document.getElementById('p4-loading').style.display='none';
     document.getElementById('p4-content').style.display='block';
 
+    prepararDeclinacion(declin);
     populateFiltrosDec();
     renderDeclinacion();
     document.getElementById('p5-loading').style.display='none';
@@ -2393,7 +2375,7 @@ async function init() {
 // PÁGINA 6 — SITREP
 // ════════════════════════════════════════════
 function renderSITREP() {
-  const prod = _prod, efic = _efic, ms = _ms, tp = _topPozos;
+  const prod = _prod, efic = eficPetroleo(), ms = _ms, tp = _topPozos;
   if (!prod.length || !efic.length) return;
 
   const anios = [...new Set(prod.map(r=>+r.anio))].sort();
@@ -2414,14 +2396,14 @@ function renderSITREP() {
     const petAnt = pAnt.reduce((s,r)=>s+(+r.petroleo_m3||0),0);
     const pozRef = Math.max(...pRef.map(r=>+r.pozos_activos||0), 1);
     const eficE  = efic.filter(r=>r.empresa_grupo===e);
-    const wcProm = eficE.length ? eficE.reduce((s,r)=>s+(+r.water_cut_prom||0),0)/eficE.length : 50;
+    const wcProm = eficE.length ? eficE.reduce((s,r)=>s+(+r.water_cut_prom||0),0)/eficE.length : null;
     const crecYoY= petAnt>0 ? (petRef-petAnt)/petAnt*100 : 0;
     const m3Pozo = petRef/pozRef;
     const msRef  = ms.find(r=>r.empresa_grupo===e&&+r.anio===anioRef);
     const share  = msRef ? +(msRef.market_share_pct)||0 : 0;
     const maxPet = Math.max(...empresas.map(x=>prod.filter(r=>r.empresa_grupo===x&&+r.anio===anioRef).reduce((s,r)=>s+(+r.petroleo_m3||0),0)));
     const scoreProd = maxPet>0?(petRef/maxPet)*40:0;
-    const scoreEfic = ((100-wcProm)/100)*30;
+    const scoreEfic = ((100-(wcProm??50))/100)*30;   // sin pozos de petróleo: puntaje neutro
     const scoreCrec = Math.max(0,Math.min(30,(crecYoY+20)/40*30));
     const score = Math.round(scoreProd+scoreEfic+scoreCrec);
     return {e,petRef,petAnt,pozRef,wcProm,crecYoY,m3Pozo,share,score};
@@ -2433,7 +2415,7 @@ function renderSITREP() {
   const sumaAnio = a => prod.filter(r=>+r.anio===a&&+r.mes<=mesTope).reduce((s,r)=>s+(+r.petroleo_m3||0),0);
   const cuencaAnt = sumaAnio(anioRef-1);
   const crecTotal   = cuencaAnt>0?(sumaAnio(anioRef)-cuencaAnt)/cuencaAnt*100:0;
-  const wcTotal     = byEmp.reduce((s,e)=>s+e.wcProm,0)/byEmp.length;
+  const wcTotal     = efic.reduce((s,r)=>s+(+r.water_cut_prom||0),0)/(efic.length||1);
   const nCriticos   = efic.filter(r=>+r.water_cut_prom>60).length;
   const nTotal      = efic.length;
 
@@ -2443,7 +2425,7 @@ function renderSITREP() {
      desc:crecTotal>=5?'Cuenca en expansión':crecTotal>=-5?'Producción estable':'Contracción detectada'},
     {label:'Salud de pozos',valor:((nTotal-nCriticos)/nTotal*100).toFixed(0)+'% sanos',
      estado:nCriticos/nTotal<0.2?'ok':nCriticos/nTotal<0.4?'warn':'danger',
-     desc:nCriticos+' pozos con WC>60% de '+nTotal+' totales'},
+     desc:nCriticos+' pozos de petróleo con WC>60% de '+nTotal},
     {label:'Eficiencia promedio',valor:wcTotal.toFixed(1)+'% WC',
      estado:wcTotal<30?'ok':wcTotal<50?'warn':'danger',
      desc:wcTotal<30?'Water cut controlado':wcTotal<50?'WC moderado':'WC elevado en la cuenca'},
@@ -2486,15 +2468,16 @@ function renderSITREP() {
         <div style="height:4px;width:${Math.round(e.score/maxScore*100)}%;background:${bc};border-radius:2px"></div>
       </div>
       <div style="font-size:11px;color:#8792a2;margin-top:3px">
-        WC ${e.wcProm.toFixed(1)}% · ${(e.crecYoY>=0?'+':'')+e.crecYoY.toFixed(1)}% YoY · ${e.share.toFixed(1)}% mercado
+        WC ${e.wcProm===null?'—':e.wcProm.toFixed(1)+'%'} · ${(e.crecYoY>=0?'+':'')+e.crecYoY.toFixed(1)}% YoY · ${e.share.toFixed(1)}% mercado
       </div>
     </div>`;
   }).join('');
 
   const lider=byEmp[0];
-  const eficiente=[...byEmp].sort((a,b)=>a.wcProm-b.wcProm)[0];
+  const conAgua=byEmp.filter(e=>e.wcProm!==null&&e.share>=1);
+  const eficiente=[...conAgua].sort((a,b)=>a.wcProm-b.wcProm)[0]||byEmp[0];
   const creciente=[...byEmp].filter(e=>e.share>=1).sort((a,b)=>b.crecYoY-a.crecYoY)[0]||byEmp[0];  // sin operadoras marginales
-  const riesgosa=[...byEmp].sort((a,b)=>b.wcProm-a.wcProm)[0];
+  const riesgosa=[...conAgua].sort((a,b)=>b.wcProm-a.wcProm)[0]||byEmp[0];
 
   document.getElementById('sitrep-recomendacion').innerHTML=`
     <div style="display:flex;flex-direction:column;gap:12px">
@@ -2555,13 +2538,14 @@ function renderSITREP() {
               y:{ticks:{color:'#586474',callback:v=>fmt(v),font:{size:10}},grid:{color:'#e6e9ee'}}}}
   });
 
-  const avgWC=bench8.reduce((s,e)=>s+e.wcProm,0)/bench8.length;
+  const benchWC=byEmp.filter(e=>e.wcProm!==null).slice(0,8);
+  const avgWC=benchWC.reduce((s,e)=>s+e.wcProm,0)/benchWC.length;
   makeChart('chart-bench-wc',{type:'bar',
-    data:{labels:bench8.map(e=>e.e),datasets:[
-      {label:'Water cut %',data:bench8.map(e=>+e.wcProm.toFixed(1)),
-       backgroundColor:bench8.map(e=>e.wcProm>60?'#b4231888':e.wcProm>30?'#b5470888':'#06764788'),
-       borderColor:bench8.map(e=>e.wcProm>60?'#b42318':e.wcProm>30?'#b54708':'#067647'),borderWidth:1},
-      {label:'Promedio',data:bench8.map(()=>+avgWC.toFixed(1)),type:'line',
+    data:{labels:benchWC.map(e=>e.e),datasets:[
+      {label:'Water cut %',data:benchWC.map(e=>+e.wcProm.toFixed(1)),
+       backgroundColor:benchWC.map(e=>e.wcProm>60?'#b4231888':e.wcProm>30?'#b5470888':'#06764788'),
+       borderColor:benchWC.map(e=>e.wcProm>60?'#b42318':e.wcProm>30?'#b54708':'#067647'),borderWidth:1},
+      {label:'Promedio',data:benchWC.map(()=>+avgWC.toFixed(1)),type:'line',
        borderColor:'#1f5fa6',borderWidth:1.5,borderDash:[4,3],pointRadius:0,fill:false},
     ]},
     options:{responsive:true,maintainAspectRatio:false,
@@ -2597,7 +2581,7 @@ function renderSITREP() {
       (${eficiente.wcProm.toFixed(1)}%), mientras que el promedio general se ubica en
       <strong style="color:${wcTotal>50?'#b42318':wcTotal>30?'#b54708':'#067647'}">${wcTotal.toFixed(1)}%</strong>.
       Existen <strong style="color:#b42318">${nCriticos} pozos con water cut superior al 60%</strong>
-      que representan candidatos prioritarios para workover o intervención.
+      que representan candidatos a revisar en campo.
     </p>
     <p style="color:#8792a2;font-size:12px">
       Análisis basado en datos abiertos de la Secretaría de Energía Argentina. No constituye asesoramiento de inversión.
