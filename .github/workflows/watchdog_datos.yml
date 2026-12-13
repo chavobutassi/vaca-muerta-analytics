@@ -1,0 +1,56 @@
+name: Controlar antigüedad de los datos
+
+# Avisa cuando los datos publicados envejecen, sin importar la causa: corrida
+# fallida, cancelada o que nunca arrancó (runner apagado). Corre en un runner
+# de GitHub a propósito, para no depender del mismo equipo que se controla.
+on:
+  schedule:
+    - cron: '37 12 * * *'   # todos los días, 09:37 ART
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      OWNER: ${{ github.repository_owner }}
+      MAX_DIAS: '10'        # mismo umbral que marca el tablero
+      TITULO: 'Datos desactualizados en el tablero'
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Comparar la última corrida con el umbral
+        run: |
+          set -euo pipefail
+          ultima=$(jq -er '.ejecutado_utc' docs/data/_metadata.json)
+          segundos=$(( $(date -u +%s) - $(date -u -d "$ultima" +%s) ))
+          dias=$(( segundos / 86400 ))
+          abierto=$(gh issue list --state open --limit 100 --json number,title \
+            --jq "[.[] | select(.title == \"$TITULO\")][0].number // empty")
+          echo "Última corrida: $ultima (hace $dias días)"
+
+          if [ "$segundos" -gt $(( MAX_DIAS * 86400 )) ]; then
+            if [ -n "$abierto" ]; then
+              echo "El aviso #$abierto ya está abierto."
+              exit 0
+            fi
+            printf '%s\n' \
+              "La última actualización es del $ultima (más de $MAX_DIAS días)." \
+              "" \
+              "Qué revisar:" \
+              "1. Que la PC del runner (etiqueta \`argentina\`) esté encendida, conectada y con el servicio activo." \
+              "2. En Actions, ejecutar a mano **Actualizar datos Vaca Muerta** y mirar el resultado." \
+              "" \
+              "Este aviso se cierra solo cuando entren datos nuevos." > cuerpo.md
+            gh issue create --title "$TITULO" --body-file cuerpo.md --assignee "$OWNER"
+          elif [ -n "$abierto" ]; then
+            gh issue close "$abierto" --comment "Datos actualizados el $ultima. Se cierra el aviso."
+          else
+            echo "Datos al día."
+          fi
