@@ -121,6 +121,15 @@ jobs:
             exit 1
           }
 
+      - name: Productividad por diseño de pozo
+        if: steps.fresh.outputs.fresh != 'true'
+        continue-on-error: true
+        run: |
+          python diseno_pozos.py || {
+            echo "::warning::Falló el cálculo de productividad por diseño (diseno_pozos.py)"
+            exit 1
+          }
+
       - name: Commit y push de datos actualizados
         if: steps.fresh.outputs.fresh != 'true'
         run: |
