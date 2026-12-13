@@ -166,13 +166,13 @@ canvas{display:block;max-width:100%}
   <div id="p1-content" style="display:none">
     <div class="kpi-grid">
       <div class="kpi">
-        <div class="kpi-label">Petróleo acumulado</div>
+        <div class="kpi-label" id="k-pet-lbl">Petróleo acumulado</div>
         <div class="kpi-value" id="k-pet">—</div>
         <div class="kpi-sub" id="k-pet-sub"></div>
         <canvas class="kpi-spark" id="spark-pet" aria-hidden="true"></canvas>
       </div>
       <div class="kpi">
-        <div class="kpi-label">Gas acumulado</div>
+        <div class="kpi-label" id="k-gas-lbl">Gas acumulado</div>
         <div class="kpi-value" id="k-gas">—</div>
         <div class="kpi-sub" id="k-gas-sub"></div>
         <canvas class="kpi-spark" id="spark-gas" aria-hidden="true"></canvas>
@@ -204,7 +204,7 @@ canvas{display:block;max-width:100%}
 
     <div class="chart-grid">
       <div class="card">
-        <h3>Market share BOE — último año <span style="font-weight:400;color:#8792a2;font-size:11px">— 8 principales operadoras; el resto agrupado en "Otras"</span></h3>
+        <h3>Market share BOE — <em id="ms-periodo" style="font-style:normal">último año</em> <span style="font-weight:400;color:#8792a2;font-size:11px">— 8 principales operadoras; el resto agrupado en "Otras"</span></h3>
         <div class="chart-wrap" style="height:250px">
           <canvas id="chart-ms" role="img" aria-label="Market share por empresa en BOE"></canvas>
         </div>
@@ -989,14 +989,20 @@ function renderP1() {
   const p0gas = prod.filter(r=>+r.anio===ant && +r.mes<=ultMesNum).reduce((s,r)=>s+(+r.gas_mm3||0),0);
   const yoyGas = p0gas>0?((p1gas-p0gas)/p0gas*100).toFixed(1):0;
 
+  const MES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const tramo = ultMesNum<12 ? 'ene–'+MES[ultMesNum-1]+' ' : '';
+  document.getElementById('k-pet-lbl').textContent = 'Petróleo acumulado '+anios[0]+'–'+ult;
+  document.getElementById('k-gas-lbl').textContent = 'Gas acumulado '+anios[0]+'–'+ult;
+  document.getElementById('ms-periodo').textContent = tramo+ult;
+
   document.getElementById('k-pet').textContent = fmt(totalPet)+' m³';
   const subPet = document.getElementById('k-pet-sub');
-  subPet.textContent = (yoyPet>=0?'▲ +':'▼ ')+yoyPet+'% vs igual período año anterior';
+  subPet.textContent = (yoyPet>=0?'▲ +':'▼ ')+yoyPet+'% · '+tramo+ult+' vs '+tramo+ant;
   subPet.className = 'kpi-sub'+(yoyPet<0?' neg':'');
 
   document.getElementById('k-gas').textContent = fmt(totalGas)+' Mm³';
   const subGas = document.getElementById('k-gas-sub');
-  subGas.textContent = (yoyGas>=0?'▲ +':'▼ ')+yoyGas+'% vs igual período año anterior';
+  subGas.textContent = (yoyGas>=0?'▲ +':'▼ ')+yoyGas+'% · '+tramo+ult+' vs '+tramo+ant;
   subGas.className = 'kpi-sub'+(yoyGas<0?' neg':'');
 
   // KPI producción / pozo activo — último mes disponible
@@ -1042,7 +1048,7 @@ function renderP1() {
   const top5 = Object.keys(petM36).filter(e=>!/^otr/i.test(e)).sort((x,y)=>petM36[y]-petM36[x]).slice(0,5);
   const datasets = top5.map(e=>({
     label:e,
-    data: m36.map(m=>prod.filter(r=>r.anio_mes===m&&r.empresa_grupo===e).reduce((s,r)=>s+(+r.petroleo_m3||0),0)),
+    data: m36.map(m=>{const f=prod.filter(r=>r.anio_mes===m&&r.empresa_grupo===e); return f.length?f.reduce((s,r)=>s+(+r.petroleo_m3||0),0):null;}),
     borderColor:col(e), backgroundColor:col(e)+'22',
     borderWidth:2, pointRadius:0, fill:false, tension:0.3,
   }));
@@ -2305,6 +2311,13 @@ function setEstado(txt, tipo='') {
   b.className   = 'badge'+(tipo?' '+tipo:'');
 }
 
+// El CSV de pozos nuevos trae una fila por mes y empresa: se suma por mes.
+function nuevosPorMes(filas) {
+  const tot = {};
+  filas.forEach(r=>{ const m=r.anio_mes_inicio||r.anio_mes; if(m) tot[m]=(tot[m]||0)+(+r.pozos_nuevos||0); });
+  return Object.keys(tot).sort().map(m=>({anio_mes_inicio:m, pozos_nuevos:tot[m]}));
+}
+
 async function init() {
   setEstado('Cargando datos...');
   try {
@@ -2313,7 +2326,7 @@ async function init() {
       fetchCSV(DATA.efic), fetchCSV(DATA.nuevos), fetchCSV(DATA.yac),
       fetchCSV(DATA.cohortes), fetchCSV(DATA.quality),
     ]);
-    _prod=prod; _ms=ms; _topPozos=topPozos; _efic=efic; _nuevos=nuevos; _yac=yac;
+    _prod=prod; _ms=ms; _topPozos=topPozos; _efic=efic; _nuevos=nuevosPorMes(nuevos); _yac=yac;
     _cohortes=cohortes; _quality=quality;
 
     // Cargar metadata (no bloquea si falla)
@@ -2384,6 +2397,7 @@ function renderSITREP() {
   const ultAnio = anios[anios.length-1];
   const mesesUlt = new Set(prod.filter(r=>+r.anio===ultAnio).map(r=>r.anio_mes)).size;
   const anioRef = mesesUlt < 10 ? anios[anios.length-2] : ultAnio;
+  const mesTope = Math.max(...prod.filter(r=>+r.anio===anioRef).map(r=>+r.mes||0));
 
   document.getElementById('sitrep-fecha').textContent =
     'Referencia: ' + anioRef + ' · Datos a ' + prod.map(r=>r.anio_mes).sort().pop();
@@ -2392,7 +2406,7 @@ function renderSITREP() {
 
   const byEmp = empresas.map(e => {
     const pRef  = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioRef);
-    const pAnt  = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioRef-1);
+    const pAnt  = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioRef-1&&+r.mes<=mesTope);
     const petRef = pRef.reduce((s,r)=>s+(+r.petroleo_m3||0),0);
     const petAnt = pAnt.reduce((s,r)=>s+(+r.petroleo_m3||0),0);
     const pozRef = Math.max(...pRef.map(r=>+r.pozos_activos||0), 1);
@@ -2569,7 +2583,7 @@ function renderSITREP() {
     <p style="margin-bottom:10px">
       Vaca Muerta muestra una tendencia de <strong style="color:#14202e">${tendencia}</strong>
       con una variación interanual de <strong style="color:${crecTotal>=0?'#067647':'#b42318'}">${crecTotal>=0?'+':''}${crecTotal.toFixed(1)}%</strong>
-      en producción de petróleo al cierre de ${anioRef}.
+      en producción de petróleo (${mesTope<12?'primeros '+mesTope+' meses de ':''}${anioRef} contra ${mesTope<12?'igual período de ':''}${anioRef-1}).
       El mercado está concentrado: <strong style="color:#14202e">${lider.e}</strong> lidera con el ${lider.share.toFixed(1)}% del total en BOE.
     </p>
     <p style="margin-bottom:10px">
