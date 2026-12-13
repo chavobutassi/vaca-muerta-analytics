@@ -373,7 +373,7 @@ canvas{display:block;max-width:100%}
     </div>
     <div class="chart-grid full">
       <div class="card">
-        <h3>Water cut vs GOR por pozo <span style="font-weight:400;color:#8792a2;font-size:11px">— GOR en escala logarítmica · arriba de 3.000 m³/m³ el pozo es gasífero · a la derecha de 60% de agua, candidato a intervención (puntos más grandes)</span></h3>
+        <h3>Water cut vs GOR por pozo <span style="font-weight:400;color:#8792a2;font-size:11px">— GOR en escala logarítmica · arriba de 3.000 m³/m³ el pozo es gasífero · a la derecha de 60% de agua, pozo a revisar (puntos más grandes)</span></h3>
         <div class="chart-wrap" style="height:280px">
           <canvas id="chart-wc-gor" role="img" aria-label="Scatter water cut vs GOR por empresa"></canvas>
         </div>
@@ -464,11 +464,11 @@ canvas{display:block;max-width:100%}
     </div>
 
     <div class="card" style="margin-bottom:16px">
-      <h3>Pozos prioritarios para intervención <span style="font-weight:400;text-transform:none;letter-spacing:0;color:#8792a2;font-size:11px">— water cut > 60% ordenados por potencial de recupero</span></h3>
+      <h3>Pozos para revisar en campo <span style="font-weight:400;text-transform:none;letter-spacing:0;color:#8792a2;font-size:11px">— water cut > 60% de petróleo, ordenados por un índice orientativo (agua, gas y antigüedad)</span></h3>
       <table>
         <thead><tr>
           <th>Prioridad</th><th>Pozo</th><th>Empresa</th><th>Yacimiento</th>
-          <th>Water cut %</th><th>GOR</th><th>Meses activo</th><th>Acción sugerida</th>
+          <th>Water cut %</th><th>GOR</th><th>Meses activo</th><th>Sugerencia</th>
         </tr></thead>
         <tbody id="sitrep-intervenciones"></tbody>
       </table>
@@ -2509,7 +2509,7 @@ function renderSITREP() {
   document.getElementById('sitrep-intervenciones').innerHTML=criticos.map((r,i)=>{
     const wc=+r.water_cut_prom, gor=+r.gor_prom||0, meses=+r.meses||0;
     const cls=wc>80?'status-danger':'status-warn';
-    const accion=wc>85?'Workover urgente':wc>70&&gor>500?'Evaluar cierre + reinyección':wc>70?'Workover programado':meses<24?'Tratamiento temprano':'Monitoreo intensivo';
+    const accion=wc>85?'Revisar en campo · prioridad alta':'Revisar en campo';
     return `<tr>
       <td style="font-weight:600;color:${wc>80?'#b42318':'#b54708'}">${i+1}</td>
       <td style="font-family:monospace;font-size:12px">${r.pozo_id}</td>
