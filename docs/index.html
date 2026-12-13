@@ -928,15 +928,19 @@ function sortTable(tbId, col) {
   const tb = document.getElementById(tbId);
   if (!tb) return;
   const rows = Array.from(tb.querySelectorAll('tr'));
+  // data-v lleva el valor sin abreviar: el texto visible ("6.1M", "923K") no sirve para ordenar
+  const valor = r => r.cells[col]?.dataset.v ?? r.cells[col]?.textContent.trim() ?? '';
+  const numero = v => v !== '' && Number.isFinite(Number(v));
+  const esNumerica = rows.some(r => r.cells[col]?.dataset.v !== undefined);
   const key = tbId+'_'+col;
-  _sortState[key] = _sortState[key] === 'asc' ? 'desc' : 'asc';
+  // Primer clic: números de mayor a menor, texto de la A a la Z
+  _sortState[key] = _sortState[key] ? (_sortState[key] === 'asc' ? 'desc' : 'asc') : (esNumerica ? 'desc' : 'asc');
   const asc = _sortState[key] === 'asc';
   rows.sort((a,b) => {
-    const av = a.cells[col]?.textContent.replace(/[^0-9.\-]/g,'') || '';
-    const bv = b.cells[col]?.textContent.replace(/[^0-9.\-]/g,'') || '';
-    const an = parseFloat(av), bn = parseFloat(bv);
-    if (!isNaN(an) && !isNaN(bn)) return asc ? an-bn : bn-an;
-    return asc ? av.localeCompare(bv) : bv.localeCompare(av);
+    const av = valor(a), bv = valor(b);
+    if (esNumerica && numero(av) !== numero(bv)) return numero(av) ? -1 : 1;  // sin dato: al final
+    const d = numero(av) && numero(bv) ? av - bv : av.localeCompare(bv, 'es', { numeric: true });
+    return asc ? d : -d;
   });
   rows.forEach(r => tb.appendChild(r));
   // Actualizar header indicator
@@ -1214,13 +1218,13 @@ function renderP2() {
   // Tabla con m³/pozo
   document.getElementById('tb-empresas').innerHTML = byEmp.map((r,i)=>`
     <tr>
-      <td style="color:#586474;font-size:12px">${i+1}</td>
+      <td data-v="${i+1}" style="color:#586474;font-size:12px">${i+1}</td>
       <td><span class="emp-badge" style="background:#f3f5f8;color:#14202e;border-left:3px solid ${col(r.e)}">${r.e}</span></td>
-      <td>${fmt(r.pet)}</td>
-      <td>${fmt(r.gas)}</td>
-      <td>${fmt(r.boe)}</td>
-      <td>${r.pozos>0?r.pozos.toLocaleString():'—'}</td>
-      <td style="color:${r.pozos>0?'#14202e':'#8792a2'}">${r.pozos>0?fmt(r.pet/r.pozos):'—'}</td>
+      <td data-v="${r.pet}">${fmt(r.pet)}</td>
+      <td data-v="${r.gas}">${fmt(r.gas)}</td>
+      <td data-v="${r.boe}">${fmt(r.boe)}</td>
+      <td data-v="${r.pozos>0?r.pozos:''}">${r.pozos>0?r.pozos.toLocaleString():'—'}</td>
+      <td data-v="${r.pozos>0?r.pet/r.pozos:''}" style="color:${r.pozos>0?'#14202e':'#8792a2'}">${r.pozos>0?fmt(r.pet/r.pozos):'—'}</td>
     </tr>`).join('');
   _allPozosRows = '';
 }
@@ -1258,13 +1262,13 @@ function renderP3() {
   const maxBoe = +(tp[0]?.boe_acumulado)||1;
   document.getElementById('tb-pozos').innerHTML = tp.map(r=>`
     <tr>
-      <td style="color:#586474;font-size:12px">${r.rank}</td>
+      <td data-v="${r.rank}" style="color:#586474;font-size:12px">${r.rank}</td>
       <td style="font-family:monospace;font-size:12px">${r.pozo_id}</td>
       <td><span class="emp-badge" style="background:#f3f5f8;color:#14202e;border-left:3px solid ${col(r.empresa_grupo)}">${r.empresa_grupo}</span></td>
       <td style="font-size:12px;color:#586474">${r.yacimiento||'—'}</td>
-      <td>${fmt(r.boe_acumulado)}<span class="bar-inline" style="width:${Math.round((+r.boe_acumulado/maxBoe)*60)}px;background:${col(r.empresa_grupo)}88"></span></td>
-      <td>${fmt(r.petroleo_total_m3)}</td>
-      <td>${r.meses_activo} m</td>
+      <td data-v="${r.boe_acumulado}">${fmt(r.boe_acumulado)}<span class="bar-inline" style="width:${Math.round((+r.boe_acumulado/maxBoe)*60)}px;background:${col(r.empresa_grupo)}88"></span></td>
+      <td data-v="${r.petroleo_total_m3}">${fmt(r.petroleo_total_m3)}</td>
+      <td data-v="${r.meses_activo}">${r.meses_activo} m</td>
     </tr>`).join('');
   _allPozosRows = document.getElementById('tb-pozos').innerHTML;
 }
@@ -1713,12 +1717,12 @@ function renderCohortes() {
   const rows = _cohortes.filter(r => cohortes.includes(+r.cohorte));
   tbody.innerHTML = rows.map(r => `
     <tr>
-      <td>${r.cohorte}</td>
-      <td>${r.mes_vida}</td>
-      <td>${r.pozos_en_muestra}</td>
-      <td>${fmt(+r.boe_prom)}</td>
-      <td>${fmt(+r.petroleo_prom_m3)}</td>
-      <td>${(+r.gas_prom_mm3).toFixed(3)}</td>
+      <td data-v="${r.cohorte}">${r.cohorte}</td>
+      <td data-v="${r.mes_vida}">${r.mes_vida}</td>
+      <td data-v="${r.pozos_en_muestra}">${r.pozos_en_muestra}</td>
+      <td data-v="${r.boe_prom}">${fmt(+r.boe_prom)}</td>
+      <td data-v="${r.petroleo_prom_m3}">${fmt(+r.petroleo_prom_m3)}</td>
+      <td data-v="${r.gas_prom_mm3}">${(+r.gas_prom_mm3).toFixed(3)}</td>
     </tr>`).join('');
 }
 
