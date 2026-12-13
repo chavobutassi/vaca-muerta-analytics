@@ -953,7 +953,10 @@ async function init() {
 
     const totRef = byEmp.reduce((s,e)=>s+e.pet,0);
     const totAnt = byEmp.reduce((s,e)=>s+e.petA,0);
-    const crecTotal = totAnt>0?(totRef-totAnt)/totAnt*100:0;
+    // Crecimiento de la cuenca: todas las operadoras, incluidas las que ya no producen este año
+    const sumaCuenca = a => prod.filter(r=>+r.anio===a&&+r.mes<=mesTope).reduce((s,r)=>s+(+r.petroleo_m3||0),0);
+    const cuencaAnt = sumaCuenca(anioAnt);
+    const crecTotal = cuencaAnt>0?(sumaCuenca(anioRef)-cuencaAnt)/cuencaAnt*100:0;
     const wcAvg = byEmp.reduce((s,e)=>s+e.wc,0)/byEmp.length;
     const meses = [...new Set(prod.map(r=>r.anio_mes))].sort();
     const ultMes = meses[meses.length-1];
@@ -1050,7 +1053,7 @@ async function init() {
           <td class="rank-num">${i+1}</td>
           <td><span class="emp-chip"><span class="emp-dot" style="background:${col(e.e)}"></span>${e.e}</span></td>
           <td style="font-family:'DM Mono',monospace;font-size:12px">${fmt(e.pet)} m³</td>
-          <td style="font-family:'DM Mono',monospace;font-size:12px;color:${cC}">${e.crec>=0?'+':''}${e.crec.toFixed(1)}%</td>
+          <td style="font-family:'DM Mono',monospace;font-size:12px;color:${cC}">${e.petA>0?(e.crec>=0?'+':'')+e.crec.toFixed(1)+'%':'—'}</td>
           <td style="font-family:'DM Mono',monospace;font-size:12px;color:${wcC}">${e.wc.toFixed(1)}%</td>
           <td><div class="score-bar-wrap">
             <div class="score-bar-bg"><div class="score-bar-fill" style="width:${Math.round(e.score/maxScore*100)}%;background:${sc}"></div></div>
@@ -1201,7 +1204,7 @@ async function init() {
 
     // ── S4: CEO CARDS ─────────────────────────────────────────────────
     const eficiente = [...byEmp].sort((a,b)=>a.wc-b.wc)[0];
-    const creciente = [...byEmp].sort((a,b)=>b.crec-a.crec)[0];
+    const creciente = [...byEmp].filter(e=>e.share>=1).sort((a,b)=>b.crec-a.crec)[0]||byEmp[0];
 
     const ceoData = [
       {
@@ -1213,7 +1216,7 @@ async function init() {
       {
         n:'02',
         titulo:'La cuenca está ${tendencia}',
-        body:`Crecimiento interanual de <strong style="color:${crecTotal>=0?'var(--green)':'var(--red)'}">${crecTotal>=0?'+':''}${crecTotal.toFixed(1)}%</strong>. ${creciente.e} lidera el crecimiento con +${creciente.crec.toFixed(1)}% vs año anterior. La perforación de nuevos pozos sostiene la expansión.`,
+        body:`Crecimiento interanual de <strong style="color:${crecTotal>=0?'var(--green)':'var(--red)'}">${crecTotal>=0?'+':''}${crecTotal.toFixed(1)}%</strong>. Entre las operadoras con 1% o más, ${creciente.e} lidera el crecimiento con +${creciente.crec.toFixed(1)}% vs año anterior. La perforación de nuevos pozos sostiene la expansión.`,
         color:'var(--green)'
       },
       {
