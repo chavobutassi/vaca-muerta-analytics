@@ -1,0 +1,13 @@
+{
+  "tolerancia_pct": 3.0,
+  "ultimo_mes": {
+    "periodo": "2026-10",
+    "principal_bbl_d": 707559,
+    "secretaria_bbl_d": 707559,
+    "secretaria_dif_pct": 0.0,
+    "provincia_bbl_d": 707659,
+    "provincia_dif_pct": -0.01,
+    "estado": "VALIDADO",
+    "fuentes_descartadas": ""
+  }
+}
