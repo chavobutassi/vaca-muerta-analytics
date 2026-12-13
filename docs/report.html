@@ -923,6 +923,11 @@ async function init() {
     const mesesUlt = new Set(prod.filter(r=>+r.anio===ultAnio).map(r=>r.anio_mes)).size;
     const anioRef = mesesUlt < 10 ? anios[anios.length-2] : ultAnio;
     const anioAnt = anioRef - 1;
+    // El año de referencia puede ser parcial: se compara contra los mismos meses.
+    const mesTope = Math.max(...prod.filter(r=>+r.anio===anioRef).map(r=>+r.mes||0));
+    const nuevosTot = {};
+    nuevos.forEach(r=>{ const m=r.anio_mes_inicio; if(m) nuevosTot[m]=(nuevosTot[m]||0)+(+r.pozos_nuevos||0); });
+    const nuevosMes = Object.keys(nuevosTot).sort().map(m=>({anio_mes_inicio:m, pozos_nuevos:nuevosTot[m]}));
 
     document.getElementById('tb-periodo').textContent =
       prod.map(r=>r.anio_mes).sort()[0] + ' — ' + prod.map(r=>r.anio_mes).sort().pop();
@@ -932,7 +937,7 @@ async function init() {
     const emps = [...new Set(prod.map(r=>r.empresa_grupo))];
     const byEmp = emps.map(e=>{
       const pR = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioRef);
-      const pA = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioAnt);
+      const pA = prod.filter(r=>r.empresa_grupo===e&&+r.anio===anioAnt&&+r.mes<=mesTope);
       const pet  = pR.reduce((s,r)=>s+(+r.petroleo_m3||0),0);
       const petA = pA.reduce((s,r)=>s+(+r.petroleo_m3||0),0);
       const poz  = Math.max(...pR.map(r=>+r.pozos_activos||0),1);
@@ -967,10 +972,10 @@ async function init() {
       el.textContent = (up?'▲ +':'▼ ')+Math.abs(val).toFixed(1)+suffix;
       el.className = 'kpi-delta '+(up?'up':'down');
     };
-    setDelta('h-pet-d', crecTotal, '% vs año anterior');
+    setDelta('h-pet-d', crecTotal, mesTope<12?'% vs igual período '+anioAnt:'% vs '+anioAnt);
     document.getElementById('h-emp-d').textContent = 'operadoras en '+anioRef;
     document.getElementById('h-emp-d').className = 'kpi-delta flat';
-    setDelta('h-efic-d', 0, ' · '+ultMes);
+    { const el=document.getElementById('h-efic-d'); el.textContent=ultMes; el.className='kpi-delta flat'; }
 
     // ── S1: DOMINIO ───────────────────────────────────────────────────
     const top8 = byEmp.slice(0,8);
@@ -1056,14 +1061,17 @@ async function init() {
 
     // ── S2: TENDENCIA ─────────────────────────────────────────────────
     const anioProd = anios.slice(-6);
-    const prodByAnio = anioProd.map(a=>({a, v:prod.filter(r=>+r.anio===a).reduce((s,r)=>s+(+r.petroleo_m3||0),0)}));
+    const sumaAnio = (a,tope)=>prod.filter(r=>+r.anio===a&&+r.mes<=tope).reduce((s,r)=>s+(+r.petroleo_m3||0),0);
+    const prodByAnio = anioProd.map(a=>({a, v:sumaAnio(a,12)}));
 
     document.getElementById('trend-strip').innerHTML = prodByAnio.map((p,i)=>{
       const prev = prodByAnio[i-1];
-      const chg  = prev&&prev.v>0?(p.v-prev.v)/prev.v*100:null;
+      const tope = Math.max(...prod.filter(r=>+r.anio===p.a).map(r=>+r.mes||0));
+      const base = prev ? sumaAnio(prev.a,tope) : 0;
+      const chg  = base>0?(p.v-base)/base*100:null;
       const cls  = chg===null?'':chg>=0?'up':'down';
       return `<div class="trend-cell">
-        <div class="trend-year">${p.a}</div>
+        <div class="trend-year">${p.a}${tope<12?' · '+tope+' meses':''}</div>
         <div class="trend-val">${fmt(p.v)}</div>
         ${chg!==null?`<div class="trend-chg ${cls}">${chg>=0?'+':''}${chg.toFixed(1)}%</div>`:'<div class="trend-chg"> </div>'}
       </div>`;
@@ -1088,7 +1096,7 @@ async function init() {
       type:'line',
       data:{labels:m36,datasets:top5.map(e=>({
         label:e.e,
-        data:m36.map(m=>prod.filter(r=>r.anio_mes===m&&r.empresa_grupo===e.e).reduce((s,r)=>s+(+r.petroleo_m3||0),0)),
+        data:m36.map(m=>{const f=prod.filter(r=>r.anio_mes===m&&r.empresa_grupo===e.e); return f.length?f.reduce((s,r)=>s+(+r.petroleo_m3||0),0):null;}),
         borderColor:col(e.e),backgroundColor:'transparent',
         borderWidth:1.5,pointRadius:0,tension:0.3,
       }))},
@@ -1105,7 +1113,7 @@ async function init() {
     });
 
     // Nuevos pozos
-    const np24 = nuevos.slice(-24);
+    const np24 = nuevosMes.slice(-24);
     const npAvg= np24.reduce((s,r)=>s+(+r.pozos_nuevos||0),0)/np24.length;
     mkChart('c-pozos',{
       type:'bar',
