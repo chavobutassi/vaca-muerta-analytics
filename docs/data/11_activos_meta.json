@@ -1,17 +1,17 @@
 {
-  "ejecutado_utc": "2026-12-03T22:18:33+00:00",
+  "ejecutado_utc": "2026-12-13T13:42:15+00:00",
   "pozos": 3740,
-  "registros_pozo_mes": 330131,
+  "registros_pozo_mes": 330359,
   "periodo_desde": "2006-01",
-  "periodo_hasta": "2026-10",
+  "periodo_hasta": "2026-11",
   "entregas": [
     "no_conv_historico",
     "prod_2024",
     "prod_2025",
     "prod_2026"
   ],
-  "pozos_con_algun_hallazgo": 1062,
-  "hallazgos_totales": 1254,
+  "pozos_con_algun_hallazgo": 1066,
+  "hallazgos_totales": 1258,
   "hallazgos_publicados": 724,
   "veredicto": {
     "estado": "ACEPTADA CON OBSERVACIONES",
@@ -70,7 +70,7 @@
     {
       "clave": "actualidad",
       "nombre": "Actualidad",
-      "valor": 2,
+      "valor": 1,
       "unidad": "meses",
       "reglas": [],
       "descripcion": "Meses entre hoy y el último período publicado por la fuente"

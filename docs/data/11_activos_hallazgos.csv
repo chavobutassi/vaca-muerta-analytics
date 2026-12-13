@@ -1,21 +1,21 @@
 ﻿regla_id,regla,severidad,pozo_id,sigla,empresa,yacimiento,tipoestado,detalle
 A02,Atributos obligatorios,MAYOR,114255,YPF.Md.NLCu.x-1,VENOIL S.A.,LIU CULLIN,En Espera de Reparación,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114277,YPF.Md.NLCa-88,YPF S.A.,LOS CAVAOS,Extracción Efectiva,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114293,YPF.Md.NLCa.a-100,YPF S.A.,LOS CAVAOS,A Abandonar,Faltan: clasificacion
-A02,Atributos obligatorios,MAYOR,114320,YPF.Md.NLCa-115,YPF S.A.,LOS CAVAOS,En Reserva de Gas,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114326,YPF.Md.NLCa-118,YPF S.A.,LOS CAVAOS,Abandonado,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114359,YPF.Md.NLCa.a-136(I),YPF S.A.,LOS CAVAOS,Abandonado,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114440,YPF.Md.NLCa-6,YPF S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114455,YPF.Md.NLCa-15,YPF S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114277,YPF.Md.NLCa-88,VENOIL S.A.,LOS CAVAOS,Extracción Efectiva,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114293,YPF.Md.NLCa.a-100,VENOIL S.A.,LOS CAVAOS,A Abandonar,Faltan: clasificacion
+A02,Atributos obligatorios,MAYOR,114320,YPF.Md.NLCa-115,VENOIL S.A.,LOS CAVAOS,En Reserva de Gas,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114326,YPF.Md.NLCa-118,VENOIL S.A.,LOS CAVAOS,Abandonado,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114359,YPF.Md.NLCa.a-136(I),VENOIL S.A.,LOS CAVAOS,Abandonado,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114440,YPF.Md.NLCa-6,VENOIL S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114455,YPF.Md.NLCa-15,VENOIL S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
 A02,Atributos obligatorios,MAYOR,114582,YPF.Md.NALM.x-1,VENOIL S.A.,ARROYO LOS MENUCOS,Abandono Temporario,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114638,YPF.Md.NMDM-37,YPF S.A.,MALAL DEL MEDIO,En Estudio,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114673,YPF.Md.NMDM.a-63,YPF S.A.,MALAL DEL MEDIO,En Reserva para Recup. Sec./Asist.,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114691,YPF.Md.NMDM-76,YPF S.A.,MALAL DEL MEDIO,Extracción Efectiva,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,114724,YPF.Md.NPP.a-11,YPF S.A.,PAMPA PALAUCO,Abandonado,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114638,YPF.Md.NMDM-37,VENOIL S.A.,MALAL DEL MEDIO,En Estudio,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114673,YPF.Md.NMDM.a-63,VENOIL S.A.,MALAL DEL MEDIO,En Reserva para Recup. Sec./Asist.,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114691,YPF.Md.NMDM-76,VENOIL S.A.,MALAL DEL MEDIO,Extracción Efectiva,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,114724,YPF.Md.NPP.a-11,VENOIL S.A.,PAMPA PALAUCO,Abandonado,Faltan: profundidad
 A02,Atributos obligatorios,MAYOR,119912,YPF.Nq.F.x-2,BENTIA ENERGY S.A.,VOLCAN AUCA MAHUIDA,A Abandonar,Faltan: clasificacion
-A02,Atributos obligatorios,MAYOR,128021,YPF.Md.NLCa-69,YPF S.A.,LOS CAVAOS,En Espera de Reparación,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,145244,YPF.Md.NLCa-68,YPF S.A.,LOS CAVAOS,Extracción Efectiva,Faltan: profundidad
-A02,Atributos obligatorios,MAYOR,146470,YPF.Md.NLCa-97,YPF S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,128021,YPF.Md.NLCa-69,VENOIL S.A.,LOS CAVAOS,En Espera de Reparación,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,145244,YPF.Md.NLCa-68,VENOIL S.A.,LOS CAVAOS,Extracción Efectiva,Faltan: profundidad
+A02,Atributos obligatorios,MAYOR,146470,YPF.Md.NLCa-97,VENOIL S.A.,LOS CAVAOS,En Estudio,Faltan: profundidad
 A02,Atributos obligatorios,MAYOR,155821,YPF.Nq.BAñ.x-8(d),SHELL ARGENTINA S.A.,BAJADA DE AÑELO,En Reserva de Gas,Faltan: profundidad
 A02,Atributos obligatorios,MAYOR,162230,PAE.Nq.APO-204(h),PAN AMERICAN ENERGY SL,AGUADA PICHANA OESTE,Parado Transitoriamente,Faltan: profundidad
 A02,Atributos obligatorios,MAYOR,162231,PAE.Nq.APO-203(h),PAN AMERICAN ENERGY SL,AGUADA PICHANA OESTE,Parado Transitoriamente,Faltan: profundidad
@@ -424,6 +424,7 @@ A08,Continuidad de reporte,MENOR,165631,PLU.Nq.LCa-3092(h),PLUSPETROL S.A.,LA CA
 A08,Continuidad de reporte,MENOR,165634,PLU.Nq.LCa-3206(h),PLUSPETROL S.A.,LA CALERA,Extracción Efectiva,7 mes(es) sin informar entre su primer y último reporte
 A08,Continuidad de reporte,MENOR,165808,PLU.Nq.LJE-1032(h),GEOPARK ARGENTINA S.A.,LOMA JARILLOSA ESTE,Extracción Efectiva,2 mes(es) sin informar entre su primer y último reporte
 A09,Estado vs. mes informado,MENOR,136085,ROC.NQ.CAS.x-1,PAN AMERICAN ENERGY SL,COIRON AMARGO SUR ESTE,En Estudio,21 mes(es) en estado 'Parado Transitoriamente' con producción
+A09,Estado vs. mes informado,MENOR,137000,YPF.Md.NRG-26,VENOIL S.A.,RIO GRANDE,Parado Transitoriamente,1 mes(es) en estado 'Parado Transitoriamente' con producción
 A09,Estado vs. mes informado,MENOR,137416,PAE.Nq.LA.x-137,PAN AMERICAN ENERGY SL,LINDERO ATRAVESADO OCCIDENTAL,Extracción Efectiva,3 mes(es) en estado 'Parado Transitoriamente' con producción
 A09,Estado vs. mes informado,MENOR,137534,PAE.Nq.LA.x-138,PAN AMERICAN ENERGY SL,LINDERO ATRAVESADO ORIENTAL,Otras Situación Inactivo,4 mes(es) en estado 'Parado Transitoriamente' con producción
 A09,Estado vs. mes informado,MENOR,137592,TAU.Nq.AP.xp-1001,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,Extracción Efectiva,22 mes(es) en estado 'Parado Transitoriamente' con producción
@@ -722,4 +723,3 @@ A09,Estado vs. mes informado,MENOR,163295,TPT.Nq.FP-1427(h),TECPETROL S.A.,FORTI
 A09,Estado vs. mes informado,MENOR,163298,SHE.Nq.SB-1041(h),SHELL ARGENTINA S.A.,SIERRAS BLANCAS,Extracción Efectiva,1 mes(es) en estado 'Parado Transitoriamente' con producción
 A09,Estado vs. mes informado,MENOR,163371,TPT.Nq.FP-1442(h),TECPETROL S.A.,FORTIN DE PIEDRA,Parado Transitoriamente,19 mes(es) en estado 'Parado Transitoriamente' con producción
 A09,Estado vs. mes informado,MENOR,163399,TPT.Nq.FP-1441(h),TECPETROL S.A.,FORTIN DE PIEDRA,Parado Transitoriamente,11 mes(es) en estado 'Parado Transitoriamente' con producción
-A09,Estado vs. mes informado,MENOR,163400,TPT.Nq.FP-1443(h),TECPETROL S.A.,FORTIN DE PIEDRA,Parado Transitoriamente,19 mes(es) en estado 'Parado Transitoriamente' con producción

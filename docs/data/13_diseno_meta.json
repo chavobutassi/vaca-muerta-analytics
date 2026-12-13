@@ -1,0 +1,12 @@
+{
+  "pozos_petroleo_con_12_meses": 2342,
+  "pozos_comparables": 1751,
+  "cobertura_pct": 74.8,
+  "ventana_meses": 12,
+  "rama_valida_m": [
+    500,
+    6000
+  ],
+  "etapas_minimas": 5,
+  "pozos_minimos_por_grupo": 5
+}

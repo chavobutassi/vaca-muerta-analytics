@@ -6,5 +6,5 @@ A04,Coordenadas,MAYOR,3503,0,100.0,"Las entregas prod_2024, prod_2025, prod_2026
 A05,Abandonado con producción,MAYOR,3740,6,99.8,
 A06,Estabilidad de atributos,MENOR,3740,0,100.0,"Puede tener explicación operativa (reentrada, profundización, reasignación de área)."
 A07,Consistencia entre entregas,MAYOR,3493,0,100.0,"El pipeline conserva el primer valor leído; si difieren, cuál es el vigente queda sin trazabilidad."
-A08,Continuidad de reporte,MENOR,2914,193,93.4,"Meses sin datos para muchos pozos a la vez (posible carga incompleta de la fuente, excluidos de esta regla): 2024-09."
-A09,Estado vs. mes informado,MENOR,3740,772,79.4,"Suele reflejar un cambio de estado dentro del mes (el pozo produjo y luego paró, o viceversa): observación, no error."
+A08,Continuidad de reporte,MENOR,2915,193,93.4,"Meses sin datos para muchos pozos a la vez (posible carga incompleta de la fuente, excluidos de esta regla): 2024-09."
+A09,Estado vs. mes informado,MENOR,3740,776,79.3,"Suele reflejar un cambio de estado dentro del mes (el pozo produjo y luego paró, o viceversa): observación, no error."

@@ -1,160 +1,160 @@
 ﻿pozo_id,sigla,ultimo_reporte,empresa,yacimiento,formacion,tipoestado,tipopozo,tipoextraccion,clasificacion,profundidad,petroleo_m3,gas_mm3,agua_m3,tef,fuente,coordenadax,coordenaday,lat,lon,empresa_grupo
-109930,YPF.Md.NCLi.x-2,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO LIUPUCA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,2660.0,86.1614848334637,3.80464266524573,278.925,31.0,prod_2026,,,,,Quintana
-109951,YPF.Md.NCoNS.x-1,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO SUR,VACA MUERTA,Abandonado,Otro tipo,Surgencia Natural,EXPLORACION,2491.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
-113912,YPF.Md.NLA.a-15,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2850.0,62.61,89.6,668.09,29.85,prod_2026,,,,,YPF
-113935,YPF.Md.NLA-13,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2782.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-113941,YPF.Md.NLCa-147,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2446.0,28.19,47.7,158.36,30.0,prod_2026,,,,,YPF
-113958,YPF.Md.NRG-39,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,1433.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-113992,YPF.Md.NLA.xp-9,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLORACION,3220.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114032,YPF.Md.NCD-6,2026-09,YPF S.A.,CERRO DIVISADERO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2454.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114037,YPF.Md.NLCa.a-108,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2170.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114039,YPF.Md.NLCa.a-5,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2588.0,32.73,0.22,700.47,30.0,prod_2026,,,,,YPF
-114042,YPF.Md.NLCa.a-71,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2290.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114044,YPF.Md.NLCa-60,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2597.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114048,YPF.Md.NMDM-14,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2515.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114049,YPF.Md.NMDM-70,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2204.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114255,YPF.Md.NLCu.x-1,2026-08,VENOIL S.A.,LIU CULLIN,VACA MUERTA,En Espera de Reparación,Petrolífero,Cavidad Progresiva,EXPLORACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114257,YPF.Md.NMT.x-1,2026-08,VENOIL S.A.,MINA THEIS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2000.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114265,YPF.Md.NLCa.a-83,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2420.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114267,YPF.Md.NLCa-84,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2535.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114270,YPF.Md.NLCa-85,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2522.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114274,YPF.Md.NLCa-87,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2170.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114277,YPF.Md.NLCa-88,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,0.0,28.87,27.77,1153.76,30.0,prod_2026,,,,,YPF
-114280,YPF.Md.NLCa.a-90,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2125.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114287,YPF.Md.NLCa-94,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2322.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114288,YPF.Md.NLCa-95,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2540.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114291,YPF.Md.NLCa-98,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2525.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114293,YPF.Md.NLCa.a-100,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,,2246.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114296,YPF.Md.NLCa-102,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2203.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114299,YPF.Md.NLCa-103,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2160.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114302,YPF.Md.NLCa-104,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2370.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114305,YPF.Md.NLCa-105,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2325.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114307,YPF.Md.NLCa-106,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2335.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114311,YPF.Md.NLCa.a-110,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2295.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114314,YPF.Md.NLCa.a-112,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2307.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114320,YPF.Md.NLCa-115,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114321,YPF.Md.NLCa-116,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2157.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114323,YPF.Md.NLCa-117,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2283.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114326,YPF.Md.NLCa-118,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114330,YPF.Md.NLCa-121,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2189.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114331,YPF.Md.NLCa-122,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2326.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114334,YPF.Md.NLCa-123,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2210.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114338,YPF.Md.NLCa-124,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2461.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114339,YPF.Md.NLCa-125,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2185.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114340,YPF.Md.NLCa-126,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2273.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114342,YPF.Md.NLCa-127,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2210.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114343,YPF.Md.NLCa-128,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2234.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114349,YPF.Md.NLCa-131,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2632.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114351,YPF.Md.NLCa-132,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2499.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114354,YPF.Md.NLCa-133,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2760.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114359,YPF.Md.NLCa.a-136(I),2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114362,YPF.Md.NLCa.a-137,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2345.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114365,YPF.Md.NLCa.x-139,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2586.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114368,YPF.Md.NLCa-140,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2312.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114369,YPF.Md.NLCa-141,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2760.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114371,YPF.Md.NLCa-142,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2507.0,16.02,32.69,308.57,29.87,prod_2026,,,,,YPF
-114374,YPF.Md.NLCa-143,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2462.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114436,YPF.Md.NLCa.x-1,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2602.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114437,YPF.Md.NLCa.e-2,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,2560.0,8.26,2.55,27.78,12.5,prod_2026,,,,,YPF
-114439,YPF.Md.NLCa.e-4,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2640.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114440,YPF.Md.NLCa-6,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114441,YPF.Md.NLCa-7,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2537.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114443,YPF.Md.NLCa-8,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2581.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114447,YPF.Md.NLCa-10,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2574.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114448,YPF.Md.NLCa-11,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2509.0,0.0,0.0,0.0,30.0,prod_2026,,,,,YPF
-114451,YPF.Md.NLCa-12,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2593.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114453,YPF.Md.NLCa-14,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2574.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114455,YPF.Md.NLCa-15,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114458,YPF.Md.NLCa-16,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2560.0,0.0,0.0,0.0,30.0,prod_2026,,,,,YPF
-114460,YPF.Md.NLCa.a-17,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2682.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114461,YPF.Md.NLCa-18,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2570.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114462,YPF.Md.NLCa-19,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2532.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114464,YPF.Md.NLCa-20,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2670.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114467,YPF.Md.NLCa-22,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2700.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114468,YPF.Md.NLCa-23,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114469,YPF.Md.NLCa-24,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2662.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114471,YPF.Md.NLCa.a-25,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114475,YPF.Md.NLCa-28,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2737.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114477,YPF.Md.NLCa.a-30,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2777.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114481,YPF.Md.NLCa-36,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2503.0,0.0,0.0,0.0,30.0,prod_2026,,,,,YPF
-114483,YPF.Md.NLCa-38,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2699.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114487,YPF.Md.NLCa-40,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2548.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114490,YPF.Md.NLCa-41,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2667.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114496,YPF.Md.NLCa-45,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2632.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114502,YPF.Md.NLCa-48,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2765.0,33.45,15.72,738.8,27.83,prod_2026,,,,,YPF
-114504,YPF.Md.NLCa-49,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2702.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114511,YPF.Md.NLCa-54,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2763.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114515,YPF.Md.NLCa-56,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2605.0,2.08,0.64,58.64,29.46,prod_2026,,,,,YPF
-114517,YPF.Md.NLCa-57,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2636.0,85.93,4.2,582.64,29.71,prod_2026,,,,,YPF
-114528,YPF.Md.NLCa-67,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2550.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114534,YPF.Md.NLCa.a-70,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2681.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114536,YPF.Md.NLCa-72,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2360.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114539,YPF.Md.NLCa-73,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2545.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114540,YPF.Md.NLCa-74,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2700.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114543,YPF.Md.NLCa-75,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2580.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114546,YPF.Md.NLCa-76,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2651.0,19.63,86.33,244.46,30.0,prod_2026,,,,,YPF
-114550,YPF.Md.NLCa-78,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2601.0,5.3,10.33,119.81,30.0,prod_2026,,,,,YPF
-114557,YPF.Md.NRG-32,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2336.0,61.88,79.87,620.51,30.0,prod_2026,,,,,YPF
-114572,YPF.Md.NLVo.x-2,2026-08,VENOIL S.A.,LOS VOLCANES,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2215.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114582,YPF.Md.NALM.x-1,2026-08,VENOIL S.A.,ARROYO LOS MENUCOS,VACA MUERTA,Abandono Temporario,Otro tipo,Sin Sistema de Extracción,EXPLORACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114589,YPF.Md.NMDM.e-3,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2365.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114592,YPF.Md.NMDM.e-4,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2702.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114603,YPF.Md.NMDM-11,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2750.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114614,YPF.Md.NMDM.a-20,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,1148.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114616,YPF.Md.NMDM-21,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2548.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114621,YPF.Md.NMDM-25,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2552.0,41.15,15.56,316.99,29.9,prod_2026,,,,,YPF
-114622,YPF.Md.NMDM-26,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2599.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114630,YPF.Md.NMDM-32,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2450.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114635,YPF.Md.NMDM.a-36,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2220.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114638,YPF.Md.NMDM-37,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114640,YPF.Md.NMDM-39,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Electrosumergible,EXPLOTACION,2396.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114646,YPF.Md.NMDM.a-43,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114648,YPF.Md.NMDM.a-44,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2405.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114660,YPF.Md.NMDM-50,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2437.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114662,YPF.Md.NMDM-51,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2421.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114666,YPF.Md.NMDM.a-54,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2333.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114668,YPF.Md.NMDM.a-56,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2321.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114669,YPF.Md.NMDM-57,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2357.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114670,YPF.Md.NMDM-58,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2382.0,164.2,167.36,1404.97,30.0,prod_2026,,,,,YPF
-114673,YPF.Md.NMDM.a-63,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114682,YPF.Md.NMDM.a-69,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2128.0,49.83,1.38,113.25,28.5,prod_2026,,,,,YPF
-114684,YPF.Md.NMDM-72,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2309.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114690,YPF.Md.NMDM-75,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2095.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114691,YPF.Md.NMDM-76,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114694,YPF.Md.NMDM-77,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2212.0,29.17,61.8,11.69,30.0,prod_2026,,,,,YPF
-114711,YPF.Md.NRG-28,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2290.0,60.97,114.28,495.93,30.0,prod_2026,,,,,YPF
-114712,YPF.Md.NElPa.x-1,2026-08,VENOIL S.A.,EL PASILLO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114724,YPF.Md.NPP.a-11,2026-09,YPF S.A.,PAMPA PALAUCO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114788,YPF.Md.NRCo.x-7,2026-08,VENOIL S.A.,RANQUIL CO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2446.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
-114799,YPF.Md.NCD.x-2,2026-09,YPF S.A.,CERRO DIVISADERO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2580.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114833,YPF.Md.NRG-9,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2650.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114849,YPF.Md.NRG.a-19,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2452.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114851,YPF.Md.NRG.a-20,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Electrosumergible,EXPLOTACION,2299.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-114859,YPF.Md.NRG.a-27,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2197.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-119912,YPF.Nq.F.x-2,2026-10,BENTIA ENERGY S.A.,VOLCAN AUCA MAHUIDA,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,,3300.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Bentia
-120017,YPF.Md.NCoN.x-1,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Cavidad Progresiva,EXPLORACION,2543.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
-120018,YPF.Md.NCoN.a-2,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2403.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
-120022,YPF.Md.NCoN-4,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Extracción Efectiva,Petrolífero,Electrosumergible,EXPLOTACION,2270.0,532.243470892225,59.5752823617241,5607.978,31.0,prod_2026,,,,,Quintana
-124609,YPF.Md.NCLi.a-5,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO LIUPUCA,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Bombeo Mecánico,EXPLOTACION,2055.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
-124645,YPF.Md.NLA-14,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2800.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-125143,YPF.Md.NCoN-8,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2411.0,22.571020428691,6.71901099804208,9.0,31.0,prod_2026,,,,,Quintana
-125199,YPF.Md.NLCa.a-111,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2254.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-126237,YPF.Md.NCoN.a-9,2026-09,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2341.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
-126238,YPF.Md.NLCa-39,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Electrosumergible,EXPLOTACION,2719.0,82.65,55.83,1931.94,30.0,prod_2026,,,,,YPF
-126393,YPF.Md.NLCa.a-26,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2722.0,3.81,10.04,85.65,30.0,prod_2026,,,,,YPF
-126808,APS.Nq.ADC.x-1010,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Bombeo Mecánico,EXPLORACION,2292.0,9.06,0.06,1.9,2.33,prod_2026,-68.46654794,-38.85185014,-38.85185,-68.46655,Capex
-128021,YPF.Md.NLCa-69,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-128022,YPF.Md.NLCa.a-33,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2660.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-128023,YPF.Md.NLA-18,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2754.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-128164,YPF.Md.NLA-22,2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2700.0,0.39,0.23,62.61,29.85,prod_2026,,,,,YPF
+109930,YPF.Md.NCLi.x-2,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO LIUPUCA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,2660.0,77.7035882016464,15.0693455798662,301.68,31.0,prod_2026,,,,,Quintana
+109951,YPF.Md.NCoNS.x-1,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO SUR,VACA MUERTA,Abandonado,Otro tipo,Surgencia Natural,EXPLORACION,2491.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
+113912,YPF.Md.NLA.a-15,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2850.0,53.13,82.2,1299.04,30.87,prod_2026,,,,,Venoil
+113935,YPF.Md.NLA-13,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2782.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+113941,YPF.Md.NLCa-147,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2446.0,22.37,100.57,49.17,30.97,prod_2026,,,,,Venoil
+113958,YPF.Md.NRG-39,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,1433.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+113992,YPF.Md.NLA.xp-9,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLORACION,3220.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114032,YPF.Md.NCD-6,2026-10,VENOIL S.A.,CERRO DIVISADERO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2454.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114037,YPF.Md.NLCa.a-108,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2170.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114039,YPF.Md.NLCa.a-5,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2588.0,55.61,58.71,407.53,30.97,prod_2026,,,,,Venoil
+114042,YPF.Md.NLCa.a-71,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2290.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114044,YPF.Md.NLCa-60,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2597.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114048,YPF.Md.NMDM-14,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2515.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114049,YPF.Md.NMDM-70,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2204.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114255,YPF.Md.NLCu.x-1,2026-10,VENOIL S.A.,LIU CULLIN,VACA MUERTA,En Espera de Reparación,Petrolífero,Cavidad Progresiva,EXPLORACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114257,YPF.Md.NMT.x-1,2026-10,VENOIL S.A.,MINA THEIS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2000.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114265,YPF.Md.NLCa.a-83,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2420.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114267,YPF.Md.NLCa-84,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2535.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114270,YPF.Md.NLCa-85,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2522.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114274,YPF.Md.NLCa-87,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2170.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114277,YPF.Md.NLCa-88,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,0.0,18.95,37.68,411.49,21.97,prod_2026,,,,,Venoil
+114280,YPF.Md.NLCa.a-90,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2125.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114287,YPF.Md.NLCa-94,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2322.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114288,YPF.Md.NLCa-95,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2540.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114291,YPF.Md.NLCa-98,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2525.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114293,YPF.Md.NLCa.a-100,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,,2246.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114296,YPF.Md.NLCa-102,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2203.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114299,YPF.Md.NLCa-103,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2160.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114302,YPF.Md.NLCa-104,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2370.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114305,YPF.Md.NLCa-105,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2325.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114307,YPF.Md.NLCa-106,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2335.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114311,YPF.Md.NLCa.a-110,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2295.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114314,YPF.Md.NLCa.a-112,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2307.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114320,YPF.Md.NLCa-115,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114321,YPF.Md.NLCa-116,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2157.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114323,YPF.Md.NLCa-117,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2283.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114326,YPF.Md.NLCa-118,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114330,YPF.Md.NLCa-121,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2189.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114331,YPF.Md.NLCa-122,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2326.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114334,YPF.Md.NLCa-123,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2210.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114338,YPF.Md.NLCa-124,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2461.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114339,YPF.Md.NLCa-125,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2185.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114340,YPF.Md.NLCa-126,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2273.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114342,YPF.Md.NLCa-127,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2210.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114343,YPF.Md.NLCa-128,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2234.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114349,YPF.Md.NLCa-131,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2632.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114351,YPF.Md.NLCa-132,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2499.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114354,YPF.Md.NLCa-133,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2760.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114359,YPF.Md.NLCa.a-136(I),2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114362,YPF.Md.NLCa.a-137,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2345.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114365,YPF.Md.NLCa.x-139,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2586.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114368,YPF.Md.NLCa-140,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2312.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114369,YPF.Md.NLCa-141,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2760.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114371,YPF.Md.NLCa-142,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2507.0,19.69,61.44,164.3,30.97,prod_2026,,,,,Venoil
+114374,YPF.Md.NLCa-143,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2462.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114436,YPF.Md.NLCa.x-1,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2602.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114437,YPF.Md.NLCa.e-2,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,2560.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114439,YPF.Md.NLCa.e-4,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2640.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114440,YPF.Md.NLCa-6,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114441,YPF.Md.NLCa-7,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2537.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114443,YPF.Md.NLCa-8,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2581.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114447,YPF.Md.NLCa-10,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2574.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114448,YPF.Md.NLCa-11,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2509.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114451,YPF.Md.NLCa-12,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2593.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114453,YPF.Md.NLCa-14,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2574.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114455,YPF.Md.NLCa-15,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114458,YPF.Md.NLCa-16,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2560.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114460,YPF.Md.NLCa.a-17,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2682.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114461,YPF.Md.NLCa-18,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2570.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114462,YPF.Md.NLCa-19,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2532.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114464,YPF.Md.NLCa-20,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2670.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114467,YPF.Md.NLCa-22,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2700.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114468,YPF.Md.NLCa-23,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114469,YPF.Md.NLCa-24,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2662.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114471,YPF.Md.NLCa.a-25,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114475,YPF.Md.NLCa-28,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2737.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114477,YPF.Md.NLCa.a-30,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2777.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114481,YPF.Md.NLCa-36,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2503.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114483,YPF.Md.NLCa-38,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2699.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114487,YPF.Md.NLCa-40,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2548.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114490,YPF.Md.NLCa-41,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2667.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114496,YPF.Md.NLCa-45,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2632.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114502,YPF.Md.NLCa-48,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2765.0,43.47,44.84,365.84,30.88,prod_2026,,,,,Venoil
+114504,YPF.Md.NLCa-49,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2702.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114511,YPF.Md.NLCa-54,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2763.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114515,YPF.Md.NLCa-56,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2605.0,1.98,6.16,28.48,30.72,prod_2026,,,,,Venoil
+114517,YPF.Md.NLCa-57,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2636.0,63.52,9.02,235.57,28.68,prod_2026,,,,,Venoil
+114528,YPF.Md.NLCa-67,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2550.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114534,YPF.Md.NLCa.a-70,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2681.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114536,YPF.Md.NLCa-72,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2360.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114539,YPF.Md.NLCa-73,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2545.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114540,YPF.Md.NLCa-74,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2700.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114543,YPF.Md.NLCa-75,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2580.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114546,YPF.Md.NLCa-76,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2651.0,19.56,171.31,93.63,30.97,prod_2026,,,,,Venoil
+114550,YPF.Md.NLCa-78,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2601.0,3.54,16.55,51.13,30.97,prod_2026,,,,,Venoil
+114557,YPF.Md.NRG-32,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2336.0,59.14,99.56,367.64,28.44,prod_2026,,,,,Venoil
+114572,YPF.Md.NLVo.x-2,2026-10,VENOIL S.A.,LOS VOLCANES,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2215.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114582,YPF.Md.NALM.x-1,2026-10,VENOIL S.A.,ARROYO LOS MENUCOS,VACA MUERTA,Abandono Temporario,Otro tipo,Sin Sistema de Extracción,EXPLORACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114589,YPF.Md.NMDM.e-3,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2365.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114592,YPF.Md.NMDM.e-4,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2702.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114603,YPF.Md.NMDM-11,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2750.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114614,YPF.Md.NMDM.a-20,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,1148.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114616,YPF.Md.NMDM-21,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2548.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114621,YPF.Md.NMDM-25,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2552.0,49.93,1.35,227.44,30.97,prod_2026,,,,,Venoil
+114622,YPF.Md.NMDM-26,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2599.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114630,YPF.Md.NMDM-32,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2450.0,0.0,0.0,0.0,31.0,prod_2026,,,,,Venoil
+114635,YPF.Md.NMDM.a-36,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2220.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114638,YPF.Md.NMDM-37,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114640,YPF.Md.NMDM-39,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Electrosumergible,EXPLOTACION,2396.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114646,YPF.Md.NMDM.a-43,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114648,YPF.Md.NMDM.a-44,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2405.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114660,YPF.Md.NMDM-50,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2437.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114662,YPF.Md.NMDM-51,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2421.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114666,YPF.Md.NMDM.a-54,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2333.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114668,YPF.Md.NMDM.a-56,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2321.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114669,YPF.Md.NMDM-57,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2357.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114670,YPF.Md.NMDM-58,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2382.0,155.43,336.59,864.37,30.97,prod_2026,,,,,Venoil
+114673,YPF.Md.NMDM.a-63,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114682,YPF.Md.NMDM.a-69,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2128.0,30.31,18.09,46.03,30.97,prod_2026,,,,,Venoil
+114684,YPF.Md.NMDM-72,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2309.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114690,YPF.Md.NMDM-75,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2095.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114691,YPF.Md.NMDM-76,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114694,YPF.Md.NMDM-77,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2212.0,25.25,122.33,8.59,30.97,prod_2026,,,,,Venoil
+114711,YPF.Md.NRG-28,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2290.0,48.77,178.45,286.65,30.97,prod_2026,,,,,Venoil
+114712,YPF.Md.NElPa.x-1,2026-10,VENOIL S.A.,EL PASILLO,VACA MUERTA,En Reserva para Recup. Sec./Asist.,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114724,YPF.Md.NPP.a-11,2026-10,VENOIL S.A.,PAMPA PALAUCO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114788,YPF.Md.NRCo.x-7,2026-10,VENOIL S.A.,RANQUIL CO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2446.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114799,YPF.Md.NCD.x-2,2026-10,VENOIL S.A.,CERRO DIVISADERO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2580.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114833,YPF.Md.NRG-9,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2650.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114849,YPF.Md.NRG.a-19,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2452.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114851,YPF.Md.NRG.a-20,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Electrosumergible,EXPLOTACION,2299.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+114859,YPF.Md.NRG.a-27,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2197.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+119912,YPF.Nq.F.x-2,2026-11,BENTIA ENERGY S.A.,VOLCAN AUCA MAHUIDA,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,,3300.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Bentia
+120017,YPF.Md.NCoN.x-1,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Cavidad Progresiva,EXPLORACION,2543.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
+120018,YPF.Md.NCoN.a-2,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,2403.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
+120022,YPF.Md.NCoN-4,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Extracción Efectiva,Petrolífero,Electrosumergible,EXPLOTACION,2270.0,586.451544389982,25.9527618319918,5815.1,31.0,prod_2026,,,,,Quintana
+124609,YPF.Md.NCLi.a-5,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO LIUPUCA,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Bombeo Mecánico,EXPLOTACION,2055.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
+124645,YPF.Md.NLA-14,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2800.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+125143,YPF.Md.NCoN-8,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2411.0,24.6299717203583,25.9527618319918,9.3,31.0,prod_2026,,,,,Quintana
+125199,YPF.Md.NLCa.a-111,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2254.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+126237,YPF.Md.NCoN.a-9,2026-10,QUINTANA E&P ARGENTINA S.R.L.,CERRO NEGRO,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2341.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Quintana
+126238,YPF.Md.NLCa-39,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2719.0,84.92,83.02,876.25,30.97,prod_2026,,,,,Venoil
+126393,YPF.Md.NLCa.a-26,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2722.0,3.38,4.24,37.4,30.97,prod_2026,,,,,Venoil
+126808,APS.Nq.ADC.x-1010,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Parado Transitoriamente,Gasífero,Bombeo Mecánico,EXPLORACION,2292.0,0.0,0.0,0.0,0.0,prod_2026,-68.46654794,-38.85185014,-38.85185,-68.46655,Capex
+128021,YPF.Md.NLCa-69,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+128022,YPF.Md.NLCa.a-33,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2660.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+128023,YPF.Md.NLA-18,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2754.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+128164,YPF.Md.NLA-22,2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2700.0,0.33,0.03,152.12,30.95,prod_2026,,,,,Venoil
 129301,PEL.RN.PB-170,2026-10,TANGO ENERGY ARGENTINA S.A.,PIEDRAS BLANCAS,VACA MUERTA,En Estudio,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2460.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Tango
-129593,YPF.Md.NLCa-50,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2535.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+129593,YPF.Md.NLCa-50,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2535.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 130055,YPF. Md. NBEH x-2,2026-10,HATTRICK ENERGY SAS,LOMA EL DIVISADERO,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,1448.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Hattrick
 130195,YPF.Nq.OA.x-1,2026-10,ARGENTA ENERGIA S.A.,BAJO GUANACO,VACA MUERTA,Otras Situación Inactivo,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2719.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Argenta
-130332,YPF.Md.NMDM.a-18,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2550.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-131098,YPF.Md.NMDM-78,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,2197.0,2.49,0.0,29.83,30.0,prod_2026,,,,,YPF
-131099,YPF.Md.NMDM-68,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2655.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-132824,YPF.Md.NMDM-45,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2423.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+130332,YPF.Md.NMDM.a-18,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2550.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+131098,YPF.Md.NMDM-78,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,2197.0,3.34,0.0,17.97,30.97,prod_2026,,,,,Venoil
+131099,YPF.Md.NMDM-68,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLOTACION,2655.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+132824,YPF.Md.NMDM-45,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Parado Alta Relación Agua/Petróleo,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2423.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 134528,YPF.Nq.LLLK.x-1,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLORACION,2776.0,0.0,0.0,0.0,0.0,prod_2026,-68.9110334798,-38.4059113819,-38.40591,-68.91103,YPF
 135147,YPF.Nq.LLL-479,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Abandonado,Otro tipo,Bombeo Mecánico,EXPLOTACION,3072.0,0.0,0.0,0.0,0.0,prod_2026,-68.7989263902,-38.3028233323,-38.30282,-68.79893,YPF
 135480,YPF.Nq.LLL.x-475,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLORACION,3246.0,9.01,2.79,3.47,30.75,prod_2026,-68.8690281375,-38.2987507545,-38.29875,-68.86903,YPF
@@ -163,7 +163,7 @@
 135803,YPF.Nq.LLL.x-485,2026-10,YPF S.A.,LOMA LA LATA,VACA MUERTA,Extracción Efectiva,Gasífero,Plunger Lift,EXPLORACION,2800.0,101.11,57.01,22.48,31.0,prod_2026,-68.7889,-38.4565,-38.4565,-68.7889,YPF
 135925,YPF.Nq.LLL-147,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,3150.0,0.0,0.0,0.0,0.0,prod_2026,-68.631,-38.4113,-38.4113,-68.631,YPF
 136044,YPF.Nq.BAñ.x-2,2026-10,SHELL ARGENTINA S.A.,BAJADA DE AÑELO,VACA MUERTA,En Estudio,Otro tipo,Surgencia Natural,EXPLORACION,2922.0,0.0,0.0,0.0,0.0,prod_2026,-68.9166,-38.2234,-38.2234,-68.9166,Shell
-136057,YPF.Md.NMDM-59,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2358.0,19.91,46.02,1540.74,28.9,prod_2026,,,,,YPF
+136057,YPF.Md.NMDM-59,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2358.0,19.38,247.96,964.78,31.0,prod_2026,,,,,Venoil
 136060,YPF.Nq.LGus.x-1,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLORACION,3042.0,8.91,15.69,6.66,31.0,prod_2026,-68.9156,-38.3339,-38.3339,-68.9156,YPF
 136085,ROC.NQ.CAS.x-1,2026-10,PAN AMERICAN ENERGY SL,COIRON AMARGO SUR ESTE,VACA MUERTA,En Estudio,Petrolífero,Surgencia Natural,EXPLORACION,3608.0,0.0,0.0,0.0,0.0,prod_2026,-68.41230278,-38.38335556,-38.38336,-68.4123,Pan American Energy
 136203,YPF.Nq.LGus.x-2,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLORACION,3035.0,14.09,21.66,3.51,31.0,prod_2026,-68.9026,-38.3217,-38.3217,-68.9026,YPF
@@ -182,19 +182,19 @@
 136917,YPF.Nq.MMo.x-1,2026-10,PHOENIX GLOBAL RESOURCES S.A.,MATA MORA NORTE,VACA MUERTA,En Reparación,Otro tipo,Surgencia Natural,EXPLORACION,3151.0,0.0,0.0,0.0,0.0,prod_2026,-68.3088,-38.4735,-38.4735,-68.3088,Phoenix
 136996,YPF.Nq.LLL.a-579,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,3112.0,0.0,0.0,0.0,0.0,prod_2026,-68.7684,-38.3061,-38.3061,-68.7684,YPF
 136997,YPF.Nq.LLL-537,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Plunger Lift,EXPLOTACION,3020.0,0.0,0.0,0.0,0.0,prod_2026,-68.8173,-38.3305,-38.3305,-68.8173,YPF
-136999,YPF.Md.NMDM-93,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2354.0,7.68,3.56,72.57,30.0,prod_2026,,,,,YPF
-137000,YPF.Md.NRG-26,2026-09,YPF S.A.,RIO GRANDE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2417.0,22.08,95.56,80.35,30.0,prod_2026,,,,,YPF
+136999,YPF.Md.NMDM-93,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2354.0,6.17,1.62,49.55,30.97,prod_2026,,,,,Venoil
+137000,YPF.Md.NRG-26,2026-10,VENOIL S.A.,RIO GRANDE,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2417.0,4.12,21.17,14.36,30.97,prod_2026,,,,,Venoil
 137007,YPF.Nq.LoAm.x-2,2019-11,YPF S.A.,LOMA AMARILLA,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,3044.0,0.0,0.0,0.0,0.0,no_conv_historico,-68.7597,-37.793,-37.793,-68.7597,YPF
 137008,YPF.Nq.SOil.x-2h,2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,4314.0,127.86,15.25,3.64,26.83,prod_2026,-68.6232,-38.3516,-38.3516,-68.6232,YPF
 137082,PLU.Nq.LJE.x-1011,2026-10,GEOPARK ARGENTINA S.A.,LOMA JARILLOSA ESTE,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3185.0,0.0,0.0,0.0,0.0,prod_2026,-68.404795,-38.252301,-38.2523,-68.40479,Geopark
 137229,YPF.Md.NLaFi.x-1,2026-10,TANGO ENERGY ARGENTINA S.A.,PAYUN OESTE,VACA MUERTA,En Estudio,Petrolífero,Sin Sistema de Extracción,EXPLORACION,2365.0,0.0,0.0,0.0,0.0,prod_2026,-69.4631,-36.8512,-36.8512,-69.4631,Tango
-137233,YPF.MdN.MDM-94,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2352.0,0.0,0.0,0.0,0.0,prod_2026,-69.6204,-36.206,-36.206,-69.6204,YPF
+137233,YPF.MdN.MDM-94,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2352.0,0.0,0.0,0.0,0.0,prod_2026,-69.6204,-36.206,-36.206,-69.6204,Venoil
 137237,YPF.Nq.EOr.x-2,2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLORACION,2844.0,0.0,0.0,0.0,0.0,prod_2026,-69.2178,-37.9863,-37.9863,-69.2178,YPF
 137238,YPF.Nq.LLL-541,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2686.0,47.57,36.39,32.95,31.0,prod_2026,-68.8883,-38.3191,-38.3191,-68.8883,YPF
 137239,YPF.Nq.LLL-560(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Estudio,Otro tipo,Surgencia Natural,EXPLOTACION,3050.0,0.0,0.0,0.0,0.0,prod_2026,-68.8884,-38.3191,-38.3191,-68.8884,YPF
 137240,YPF.Nq.LLL.a-514h,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,4263.0,0.0,0.0,0.0,0.0,prod_2026,-68.8514,-38.2981,-38.2981,-68.8514,YPF
 137242,YPF.Nq.NG-132,2026-10,YPF S.A.,SIERRA BARROSA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2050.0,0.0,0.0,0.0,0.0,prod_2026,-68.9213,-38.7268,-38.7268,-68.9213,YPF
-137338,PLU.Rn.PRo.x-1,2026-10,CAPEX S.A.,CINCO SALTOS NORTE,VACA MUERTA,En Estudio,Petrolífero,Sin Sistema de Extracción,EXPLORACION,3244.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Capex
+137338,PLU.Rn.PRo.x-1,2026-11,CAPEX S.A.,CINCO SALTOS NORTE,VACA MUERTA,En Estudio,Petrolífero,Sin Sistema de Extracción,EXPLORACION,3244.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Capex
 137388,YPF.Nq.Corr.x-1,2026-10,PHOENIX GLOBAL RESOURCES S.A.,CORRALERA NORESTE,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2450.0,0.0,0.0,0.0,0.0,prod_2026,-69.3284,-37.2161,-37.2161,-69.3284,Phoenix
 137389,YPF.Nq.LDMo.x-1,2026-10,YPF S.A.,LOMA DEL MOLLE,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLORACION,3567.0,0.0,0.0,0.0,0.0,prod_2026,-69.6269,-37.5975,-37.5975,-69.6269,YPF
 137390,YPF.Nq.LLL-523(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,4176.0,0.0,0.0,0.0,0.0,prod_2026,-68.8514,-38.2979,-38.2979,-68.8514,YPF
@@ -204,29 +204,29 @@
 137475,YPF.Nq.LLL-562,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3060.0,24.21,19.41,3.51,31.0,prod_2026,-68.8882,-38.3183,-38.3183,-68.8882,YPF
 137534,PAE.Nq.LA.x-138,2026-10,PAN AMERICAN ENERGY SL,LINDERO ATRAVESADO ORIENTAL,VACA MUERTA,Otras Situación Inactivo,Petrolífero,Gas Lift,EXPLORACION,2960.0,0.0,0.0,0.0,0.0,prod_2026,-68.29158,-38.77324,-38.77324,-68.29158,Pan American Energy
 137564,PLU.Nq.PSO.x-1005,2026-10,GEOPARK ARGENTINA S.A.,PUESTO SILVA OESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,3120.0,33.16,0.0,0.0,31.0,prod_2026,-68.258495,-38.419926,-38.41993,-68.2585,Geopark
-137565,PLU.Nq.Ce.x-1484,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLORACION,2669.0,0.0,0.0,0.0,0.0,prod_2026,-68.241883,-38.874141,-38.87414,-68.24188,Flxs
+137565,PLU.Nq.Ce.x-1484,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLORACION,2669.0,0.0,0.0,0.0,0.0,prod_2026,-68.241883,-38.874141,-38.87414,-68.24188,Flxs
 137592,TAU.Nq.AP.xp-1001,2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Sin Sistema de Extracción,EXPLORACION,2846.0,0.0,50.78722,14.52368,30.57083,prod_2026,-69.21581,-38.40882,-38.40882,-69.21581,TotalEnergies
 137609,YPF.Nq.LLL-534(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,4413.0,0.0,0.0,0.0,0.0,prod_2026,-68.8527,-38.2941,-38.2941,-68.8527,YPF
 137610,YPF.Nq.LLL-554(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3060.0,5.75,9.3,0.35,31.0,prod_2026,-68.9062,-38.3314,-38.3314,-68.9062,YPF
-137680,MED.Nq.ACh.x-1026 (h),2026-10,PATAGONIA ENERGY S.A.,AGUADA DEL CHIVATO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLORACION,3982.0,0.0,0.0,0.0,0.0,prod_2026,-69.009682,-37.474275,-37.47428,-69.00968,Patagonia
+137680,MED.Nq.ACh.x-1026 (h),2026-11,PATAGONIA ENERGY S.A.,AGUADA DEL CHIVATO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLORACION,3982.0,0.0,0.0,0.0,0.0,prod_2026,-69.009682,-37.474275,-37.47428,-69.00968,Patagonia
 137712,YPF.Nq.SBO.x-1,2026-10,SHELL ARGENTINA S.A.,SIERRAS BLANCAS,VACA MUERTA,Abandonado,Petrolífero,Surgencia Natural,EXPLORACION,3470.3,0.0,0.0,0.0,0.0,prod_2026,,,,,Shell
 137741,YPF.Nq.LLL-480,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,3130.0,0.0,0.0,0.0,0.0,prod_2026,-68.8059,-38.2981,-38.2981,-68.8059,YPF
 137742,YPF.Nq.LLL-536,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3000.0,11.04,11.65,11.92,31.0,prod_2026,-68.857,-38.3366,-38.3366,-68.857,YPF
 137745,YPF.Nq.LLL-566(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3070.0,8.67,4.48,0.02,16.17,prod_2026,-68.8084,-38.3278,-38.3278,-68.8084,YPF
-137789,PLU.Nq.Ce.x-1485,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,En Espera de Reparación,Petrolífero,Bombeo Mecánico,EXPLORACION,2660.0,0.0,0.0,0.0,0.0,prod_2026,-68.199672,-38.900663,-38.90066,-68.19967,Flxs
-143866,YPF.MdN.MDM-97,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2178.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+137789,PLU.Nq.Ce.x-1485,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,En Espera de Reparación,Petrolífero,Bombeo Mecánico,EXPLORACION,2660.0,0.0,0.0,0.0,0.0,prod_2026,-68.199672,-38.900663,-38.90066,-68.19967,Flxs
+143866,YPF.MdN.MDM-97,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2178.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 143869,YPF.Nq.LLL-563(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,2884.0,0.0,0.0,0.0,0.0,prod_2026,-68.8084,-38.3286,-38.3286,-68.8084,YPF
 143870,YPF.Nq.LLL-564(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3094.0,0.0,0.0,0.0,0.0,prod_2026,-68.8085,-38.3289,-38.3289,-68.8085,YPF
 143875,YPF.Nq.LoAm.x-3,2026-10,YPF S.A.,LOMA AMARILLA SUR,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3078.0,0.0,0.0,0.0,0.0,prod_2026,-68.7437,-37.848,-37.848,-68.7437,YPF
 143959,PLU.Nq.PSO.x-1007,2026-10,GEOPARK ARGENTINA S.A.,PUESTO SILVA OESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,3106.0,33.16,0.0,0.0,31.0,prod_2026,-68.283832,-38.420763,-38.42076,-68.28383,Geopark
 143963,AME.Nq.LTE. x-1,2026-10,TECPETROL S.A.,LOS TOLDOS ESTE,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3260.0,0.0,0.0,0.0,0.0,prod_2026,-69.131281,-37.480148,-37.48015,-69.13128,Tecpetrol
-144007,APA.Nq.BBG-59(h),2026-10,BENTIA ENERGY S.A.,BAJO BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Otro tipo,Bombeo Mecánico,EXPLOTACION,2424.0,68.404,3.502,54.205,30.708,prod_2026,,,,,Bentia
+144007,APA.Nq.BBG-59(h),2026-11,BENTIA ENERGY S.A.,BAJO BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Otro tipo,Bombeo Mecánico,EXPLOTACION,2424.0,70.432,0.0,44.798,29.75,prod_2026,,,,,Bentia
 144020,YPF.Nq.CLMi.x-1,2026-10,YPF S.A.,CERRO LAS MINAS,VACA MUERTA,En Estudio,Otro tipo,Surgencia Natural,EXPLORACION,3105.0,0.0,0.0,0.0,0.0,prod_2026,-69.6089,-37.657,-37.657,-69.6089,YPF
 144107,TAU.Nq.SR.xp-1001,2026-10,TOTAL AUSTRAL S.A.,SAN ROQUE VACA MUERTA,VACA MUERTA,Otras Situación Activo,Petrolífero,Surgencia Natural,EXPLORACION,2719.0,0.0,0.0,0.0,0.0,prod_2026,-69.0275,-38.00016,-38.00016,-69.0275,TotalEnergies
 144136,YPF.Nq.LLL-570(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,3088.0,0.0,0.0,0.0,0.0,prod_2026,-68.8052,-38.3225,-38.3225,-68.8052,YPF
 144263,YPF.Nq.LLL-567(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3081.0,3.67,1.23,0.7,31.0,prod_2026,-68.8051,-38.3233,-38.3233,-68.8051,YPF
 144264,YPF.Nq.LLL-568(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3092.0,25.78,27.61,15.78,31.0,prod_2026,-68.8052,-38.3233,-38.3233,-68.8052,YPF
-144266,APA.Nq.BG-1070(h),2026-10,BENTIA ENERGY S.A.,BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2435.0,29.345,17.413,18.488,30.958,prod_2026,,,,,Bentia
+144266,APA.Nq.BG-1070(h),2026-11,BENTIA ENERGY S.A.,BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2435.0,27.908,1.273,16.381,30.0,prod_2026,,,,,Bentia
 144272,PLU.Nq.LJE.x-1014,2026-10,GEOPARK ARGENTINA S.A.,LOMA JARILLOSA ESTE,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3243.0,0.0,0.0,0.0,0.0,prod_2026,-68.416787,-38.263846,-38.26385,-68.41679,Geopark
 144287,PEL.Nq.APo-1004,2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA DEL PONCHO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2946.0,0.0,0.0,0.0,0.0,prod_2026,-68.65566,-38.15165,-38.15165,-68.65566,Vista Energy
 144344,AME.Nq.LHo.x-1,2018-06,ENERGICON S.A.,TOTORAL,VACA MUERTA,Otras Situación Inactivo,Petrolífero,Bombeo Mecánico,EXPLORACION,1970.0,0.0,0.0,0.0,0.0,no_conv_historico,-69.80366,-39.35832,-39.35832,-69.80366,Energicon
@@ -236,7 +236,7 @@
 144386,YPF.Nq.LLL-539,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3035.0,0.0,0.0,0.0,0.0,prod_2026,-68.9061,-38.3314,-38.3314,-68.9061,YPF
 144387,YPF.Nq.LLL-565(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3141.0,9.54,2.61,1241.26,17.25,prod_2026,-68.8083,-38.3278,-38.3278,-68.8083,YPF
 144388,YPF.Nq.LLL.a-481,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3058.0,29.01,9.13,12.27,31.0,prod_2026,-68.8933,-38.3055,-38.3055,-68.8933,YPF
-144416,YPF.Md.NMDM-47,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2335.0,2.71,0.23,150.81,29.9,prod_2026,,,,,YPF
+144416,YPF.Md.NMDM-47,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2335.0,2.4,0.51,91.06,30.97,prod_2026,,,,,Venoil
 144520,YPF.Nq.LLL-571(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Abandonado,Otro tipo,Plunger Lift,EXPLOTACION,3123.0,0.0,0.0,0.0,0.0,prod_2026,-68.797,-38.3321,-38.3321,-68.797,YPF
 144521,YPF.Nq.LLL-573(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3111.0,6.98,2.69,17.63,2.58,prod_2026,-68.797,-38.3313,-38.3313,-68.797,YPF
 144522,YPF.Nq.LLL-578(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3129.0,160.65,69.44,274.89,25.0,prod_2026,-68.7971,-38.3313,-38.3313,-68.7971,YPF
@@ -249,13 +249,13 @@
 144656,YPF.Nq.LLL-558(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,3051.0,0.0,0.0,0.0,0.0,prod_2026,-68.8939,-38.3306,-38.3306,-68.8939,YPF
 144657,YPF.Nq.LLL-559(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,3059.0,0.0,0.0,0.0,0.0,prod_2026,-68.894,-38.3306,-38.3306,-68.894,YPF
 144658,YPF.Nq.LTac.x-1,2026-10,YPF S.A.,LAS TACANAS I,VACA MUERTA,En Estudio,Otro tipo,Surgencia Natural,EXPLORACION,2745.0,0.0,0.0,0.0,0.0,prod_2026,-69.4682,-38.6713,-38.6713,-69.4682,YPF
-144689,MED.Nq.ACh.x-1025 (h),2026-10,PATAGONIA ENERGY S.A.,AGUADA DEL CHIVATO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLORACION,2812.5,0.0,0.0,0.0,0.0,prod_2026,-69.010056,-37.482825,-37.48282,-69.01006,Patagonia
+144689,MED.Nq.ACh.x-1025 (h),2026-11,PATAGONIA ENERGY S.A.,AGUADA DEL CHIVATO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLORACION,2812.5,0.0,0.0,0.0,0.0,prod_2026,-69.010056,-37.482825,-37.48282,-69.01006,Patagonia
 144701,TAU.Nq.RCza.x-1,2026-10,VACA MUERTA INVERSIONES S.A.,RINCON LA CENIZA,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLORACION,3367.74,0.0,0.0,0.0,0.0,prod_2026,-69.1898,-37.839,-37.839,-69.1898,Vaca
 144702,TAU.Nq.ACas.x-1,2026-10,PAN AMERICAN ENERGY SL,AGUADA DE CASTRO,VACA MUERTA,En Estudio,Petrolífero,Sin Sistema de Extracción,EXPLORACION,3354.0,0.0,0.0,0.0,0.0,prod_2026,-69.58819,-38.26354,-38.26354,-69.58819,Pan American Energy
-144710,Pp.Nq.Ce-1143,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2962.0,1.853471,40.48754,3.5805,31.0,prod_2026,,,,,Flxs
-144712,YPF.Nq.Ce.a-29,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,2418.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-144713,YPF.Nq.Ce.a-26,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Abandonado,Gasífero,Surgencia Natural,EXPLORACION,2545.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-144796,YPF.Md.NLCa-138,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2774.0,111.34,39.94,2620.54,30.0,prod_2026,,,,,YPF
+144710,Pp.Nq.Ce-1143,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2962.0,1.460684,38.98812,3.465,30.0,prod_2026,,,,,Flxs
+144712,YPF.Nq.Ce.a-29,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,2418.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+144713,YPF.Nq.Ce.a-26,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Abandonado,Gasífero,Surgencia Natural,EXPLORACION,2545.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+144796,YPF.Md.NLCa-138,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2774.0,57.79,95.09,1152.08,30.65,prod_2026,,,,,Venoil
 144850,YPF.Nq.LCav.e-6,2026-10,YPF S.A.,BANDURRIA SUR,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,3126.0,62.36,19.16,24.54,31.0,prod_2026,-68.8414,-38.2673,-38.2673,-68.8414,YPF
 144852,YPF.Nq.LLL-598,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3064.0,41.75,36.33,3.51,31.0,prod_2026,-68.9116,-38.3138,-38.3138,-68.9116,YPF
 144853,YPF.Nq.LLL-600,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,2990.0,18.41,19.6,17.53,31.0,prod_2026,-68.8415,-38.3407,-38.3407,-68.8415,YPF
@@ -283,10 +283,10 @@
 145091,YPF.Nq.LLL-636,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3072.0,51.72,6.92,0.7,31.0,prod_2026,-68.825,-38.3193,-38.3193,-68.825,YPF
 145092,YPF.Nq.LLL-637(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3064.0,51.33,6.01,0.04,31.0,prod_2026,-68.8253,-38.3193,-38.3193,-68.8253,YPF
 145093,YPF.Nq.LLL-656(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,3165.0,0.0,0.0,0.0,0.0,prod_2026,-68.7184,-38.3217,-38.3217,-68.7184,YPF
-145136,APA.Nq.Gu-1210(h),2026-10,BENTIA ENERGY S.A.,GUANACO,VACA MUERTA,Extracción Efectiva,Gasífero,Plunger Lift,EXPLOTACION,3162.0,9.125,106.879,25.965,28.75,prod_2026,,,,,Bentia
+145136,APA.Nq.Gu-1210(h),2026-11,BENTIA ENERGY S.A.,GUANACO,VACA MUERTA,Extracción Efectiva,Gasífero,Plunger Lift,EXPLOTACION,3162.0,7.118,133.1,21.468,25.5,prod_2026,,,,,Bentia
 145199,TAU.Nq.SR.xp-1010,2026-10,TOTAL AUSTRAL S.A.,SAN ROQUE VACA MUERTA,VACA MUERTA,Otras Situación Activo,Gasífero,Surgencia Natural,EXPLORACION,2805.0,0.0,0.0,0.0,0.0,prod_2026,-68.7792702,-37.9960948,-37.99609,-68.77927,TotalEnergies
 145200,TAU.Nq.LEsc.x-1,2026-10,VACA MUERTA INVERSIONES S.A.,LA ESCALONADA,VACA MUERTA,En Reserva de Gas,Gasífero,Sin Sistema de Extracción,EXPLORACION,3524.0,0.0,0.0,0.0,0.0,prod_2026,-69.2050092,-37.6214168,-37.62142,-69.20501,Vaca
-145244,YPF.Md.NLCa-68,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,0.0,183.35,68.1,670.07,29.92,prod_2026,,,,,YPF
+145244,YPF.Md.NLCa-68,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,0.0,141.14,139.89,361.27,30.97,prod_2026,,,,,Venoil
 145256,YPF.Nq.LLL-586,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2945.0,67.21,43.58,80.28,31.0,prod_2026,-68.9029,-38.357,-38.357,-68.9029,YPF
 145260,YPF.Nq.LLL-622(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,3012.0,0.0,0.0,0.0,0.0,prod_2026,-68.8728,-38.3499,-38.3499,-68.8728,YPF
 145261,YPF.Nq.LLL-623(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,2997.0,0.0,0.0,0.0,0.0,prod_2026,-68.8725,-38.3499,-38.3499,-68.8725,YPF
@@ -303,7 +303,7 @@
 145458,SHE.Nq.AM.x-1(h),2026-10,VISTA ENERGY ARGENTINA SAU,AGUILA MORA,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,4404.0,141.107,33.258,63.57,30.944,prod_2026,-69.092815,-37.67672,-37.67672,-69.09282,Vista Energy
 145475,CHA.Nq.ET.xp-2002,2026-10,CHEVRON ARGENTINA S.R.L.,EL TRAPIAL,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,2056.0,0.0,0.0,0.0,0.0,prod_2026,-69.43494,-37.46091,-37.46091,-69.43494,Chevron
 145491,GYP.Nq.Bch-3,2026-10,YPF S.A.,BOSQUE CHAÑAR,VACA MUERTA,Parado Transitoriamente,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,3007.95,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-145536,YPF.MdN.MDM-114,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2242.0,16.56,0.22,233.47,29.9,prod_2026,,,,,YPF
+145536,YPF.MdN.MDM-114,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2242.0,14.69,0.5,141.79,30.97,prod_2026,,,,,Venoil
 145542,YPF.Nq.LLL-572(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Abandonado,Otro tipo,Plunger Lift,EXPLOTACION,3131.0,0.0,0.0,0.0,0.0,prod_2026,-68.7971,-38.3321,-38.3321,-68.7971,YPF
 145543,YPF.Nq.LLL-606(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3120.0,5.54,0.94,3.51,31.0,prod_2026,-68.8683,-38.3271,-38.3271,-68.8683,YPF
 145544,YPF.Nq.LLL-607(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Plunger Lift,EXPLOTACION,3142.0,0.0,0.0,0.0,0.0,prod_2026,-68.8679,-38.3271,-38.3271,-68.8679,YPF
@@ -333,7 +333,7 @@
 145738,YPF.Nq.SOil-67(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,3235.0,0.0,0.0,0.0,0.0,prod_2026,-68.59728741,-38.34573378,-38.34573,-68.59729,YPF
 145739,YPF.Nq.SOil-69(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3233.0,27.21,3.94,5.58,31.0,prod_2026,-68.59693952,-38.34654336,-38.34654,-68.59694,YPF
 145740,YPF.Nq.SOil-70(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,3225.0,0.0,0.0,0.0,0.0,prod_2026,-68.59694435,-38.34573368,-38.34573,-68.59694,YPF
-145752,AME.Nq.ADA.x-1,2026-10,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3448.0,0.0,0.0,0.0,0.0,prod_2026,-69.14057694,-37.28061716,-37.28062,-69.14058,Continental
+145752,AME.Nq.ADA.x-1,2026-11,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3448.0,0.0,0.0,0.0,0.0,prod_2026,-69.14057694,-37.28061716,-37.28062,-69.14058,Continental
 145808,GYP.Nq.ACOc.x-1,2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA FEDERAL,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,2903.0,0.0,0.0,0.0,0.0,prod_2026,-68.753829,-38.124883,-38.12488,-68.75383,Vista Energy
 145869,YPF.Nq.LLL-643(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3182.0,32.38,15.89,175.28,31.0,prod_2026,-68.75112311,-38.30838388,-38.30838,-68.75112,YPF
 145870,YPF.Nq.LLL-644,2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3134.0,18.52,6.69,70.11,31.0,prod_2026,-68.75077919,-38.30838351,-38.30838,-68.75078,YPF
@@ -356,7 +356,7 @@
 145974,SHE.Nq.AM.x-2(h),2023-06,VISTA ENERGY ARGENTINA SAU,POZOS SIN YACIMIENTO,VACA MUERTA,A Abandonar,Petrolífero,Surgencia Natural,EXPLORACION,4078.0,0.0,0.0,0.0,0.0,no_conv_historico,-68.980495278,-37.601639722,-37.60164,-68.9805,Vista Energy
 145976,TAU.Nq.SR.xp-1008,2026-10,TOTAL AUSTRAL S.A.,SAN ROQUE VACA MUERTA,VACA MUERTA,Otras Situación Activo,Gasífero,Surgencia Natural,EXPLORACION,2872.0,0.0,0.0,0.0,0.0,prod_2026,-69.0834588,-38.0188664,-38.01887,-69.08346,TotalEnergies
 145984,TAU.Nq.AP.x-1007,2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLORACION,4000.0,1.600548,95.60597,12.7605,24.32778,prod_2026,-69.1120169,-38.3090299,-38.30903,-69.11202,TotalEnergies
-146029,YPF.MdN.LCaE.a-3(d),2026-09,YPF S.A.,LOS CAVAOS ESTE,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2950.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+146029,YPF.MdN.LCaE.a-3(d),2026-10,VENOIL S.A.,LOS CAVAOS ESTE,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2950.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 146039,YPF.Nq.LLL-642(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3164.0,68.72,16.99,2804.42,31.0,prod_2026,-68.75112496,-38.30757309,-38.30757,-68.75112,YPF
 146040,YPF.Nq.LLL-645(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,3166.0,0.0,0.0,0.0,0.0,prod_2026,-68.75078128,-38.30757254,-38.30757,-68.75078,YPF
 146046,YPF.Nq.SOil-11(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,En Espera de Reparación,Otro tipo,Bombeo Mecánico,EXPLOTACION,350.0,0.0,0.0,0.0,0.0,prod_2026,-68.57211769,-38.33912756,-38.33913,-68.57212,YPF
@@ -381,19 +381,19 @@
 146274,TAU.Nq.AP.e-1002(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLORACION,3636.0,0.0,209.7595,33.35292,30.57083,prod_2026,-69.2149841,-38.3973506,-38.39735,-69.21498,TotalEnergies
 146275,ARG.Nq.Cvo.x-2,2026-10,ARGENTA ENERGIA S.A.,BAJO GUANACO,VACA MUERTA,En Estudio,Petrolífero,Surgencia Natural,EXPLORACION,2190.0,0.0,0.0,0.0,0.0,prod_2026,-69.75156111836,-38.796328819075,-38.79633,-69.75156,Argenta
 146278,CHA.Nq.ET.xp-2003,2026-10,CHEVRON ARGENTINA S.R.L.,EL TRAPIAL,VACA MUERTA,En Estudio,Petrolífero,Surgencia Natural,EXPLORACION,1967.5,0.0,0.0,0.0,0.0,prod_2026,-69.347066,-37.470908,-37.47091,-69.34707,Chevron
-146457,YPF.Md.NLCa-37,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2663.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146458,YPF.Md.NLCa-53,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2720.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146460,YPF.Md.NLCa-55,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2658.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146461,YPF.Md.NLCa-62,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2360.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146462,YPF.Md.NLCa-64,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146463,YPF.Md.NLCa-77,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2553.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146464,YPF.Md.NLCa-79,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2330.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146468,YPF.Md.NLCa-93,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2540.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146470,YPF.Md.NLCa-97,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146472,YPF.Md.NLCa-99(I),2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2463.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146473,YPF.Md.NLCa-9,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2622.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146484,YPF.Md.NMDM-48,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
-146494,YPF.Md.NPP-32,2026-09,YPF S.A.,PAMPA PALAUCO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2000.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+146457,YPF.Md.NLCa-37,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Bombeo Mecánico,EXPLOTACION,2663.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146458,YPF.Md.NLCa-53,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2720.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146460,YPF.Md.NLCa-55,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2658.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146461,YPF.Md.NLCa-62,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2360.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146462,YPF.Md.NLCa-64,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2583.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146463,YPF.Md.NLCa-77,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2553.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146464,YPF.Md.NLCa-79,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2330.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146468,YPF.Md.NLCa-93,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Espera de Reparación,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2540.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146470,YPF.Md.NLCa-97,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,0.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146472,YPF.Md.NLCa-99(I),2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2463.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146473,YPF.Md.NLCa-9,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2622.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146484,YPF.Md.NMDM-48,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,A Abandonar,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2600.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+146494,YPF.Md.NPP-32,2026-10,VENOIL S.A.,PAMPA PALAUCO,VACA MUERTA,En Estudio,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2000.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 146712,TAU.Nq.RCza.e-2(h),2026-10,VACA MUERTA INVERSIONES S.A.,RINCON LA CENIZA,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,4270.0,0.0,0.0,0.0,0.0,prod_2026,-69.19025,-37.8258839,-37.82588,-69.19025,Vaca
 146773,YPF.Nq.LLL-671(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3124.0,69.07,9.68,1889.18,31.0,prod_2026,-68.77392447,-38.31737667,-38.31738,-68.77392,YPF
 146774,YPF.Nq.LLL-672(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3126.0,22.73,14.38,10.17,31.0,prod_2026,-68.7735812,-38.31737547,-38.31738,-68.77358,YPF
@@ -507,10 +507,10 @@
 152863,YPF.Nq.LLL-840(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,2856.0,0.0,0.0,0.0,0.0,prod_2026,-68.91465609,-38.33128164,-38.33128,-68.91466,YPF
 152876,YPF.Nq.SOil-48(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,3145.0,0.0,0.0,0.0,0.0,prod_2026,-68.66095321,-38.33506682,-38.33507,-68.66095,YPF
 152877,YPF.Nq.SOil-50(d),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,3192.0,0.0,0.0,0.0,0.0,prod_2026,-68.66097743,-38.33573597,-38.33574,-68.66098,YPF
-152937,YPF.Nq.ADC.x-0003,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,2821.0,0.0,0.0,0.0,0.0,prod_2026,-68.43201831,-38.82537101,-38.82537,-68.43202,Capex
-152938,YPF.Nq.ADC-0015,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Gas Lift,EXPLOTACION,2750.0,44.51,5.1,33.67,31.0,prod_2026,-68.41167108,-38.82922118,-38.82922,-68.41167,Capex
-152939,YPF.Nq.ADC-0033,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Gas Lift,EXPLOTACION,2676.0,35.33,7.01,91.77,29.38,prod_2026,-68.4130313,-38.83354642,-38.83355,-68.41303,Capex
-152940,YPF.Nq.ADC-0042,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2643.0,12.78,1.91,9.36,31.0,prod_2026,-68.40428969,-38.8405013,-38.8405,-68.40429,Capex
+152937,YPF.Nq.ADC.x-0003,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,2821.0,0.0,0.0,0.0,0.0,prod_2026,-68.43201831,-38.82537101,-38.82537,-68.43202,Capex
+152938,YPF.Nq.ADC-0015,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Gas Lift,EXPLOTACION,2750.0,28.24,5.76,17.76,30.0,prod_2026,-68.41167108,-38.82922118,-38.82922,-68.41167,Capex
+152939,YPF.Nq.ADC-0033,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Gas Lift,EXPLOTACION,2676.0,33.47,10.02,60.66,27.42,prod_2026,-68.4130313,-38.83354642,-38.83355,-68.41303,Capex
+152940,YPF.Nq.ADC-0042,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2643.0,11.64,2.63,4.93,28.67,prod_2026,-68.40428969,-38.8405013,-38.8405,-68.40429,Capex
 152986,YPF.Nq.LLL-755(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3089.0,51.42,11.72,15.07,31.0,prod_2026,-68.9044891,-38.29824634,-38.29825,-68.90449,YPF
 152987,YPF.Nq.LLL-756(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3088.0,20.21,21.07,1.75,31.0,prod_2026,-68.90448933,-38.29841742,-38.29842,-68.90449,YPF
 152988,YPF.Nq.LLL-834(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3035.0,20.01,7.6,2.45,31.0,prod_2026,-68.9205591,-38.32515062,-38.32515,-68.92056,YPF
@@ -566,7 +566,7 @@
 153474,YPF.Nq.LLL-988(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,3220.0,119.9,17.43,38.37,30.96,prod_2026,-68.66871506,-38.34598822,-38.34599,-68.66872,YPF
 153540,TAU.Nq.APGe-112(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,3945.0,0.0,278.048,19.46998,29.08125,prod_2026,-69.22211,-38.39859,-38.39859,-69.22211,TotalEnergies
 153541,TAU.Nq.APGe-113(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Otras Situación Activo,Gasífero,Surgencia Natural,EXPLOTACION,4070.0,0.0,0.0,0.0,0.0,prod_2026,-69.22222,-38.398598,-38.3986,-69.22222,TotalEnergies
-153588,YPF.MdN.LaVa.x-1,2026-08,VENOIL S.A.,MIRADOR DEL VALLE,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLORACION,2390.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
+153588,YPF.MdN.LaVa.x-1,2026-10,VENOIL S.A.,MIRADOR DEL VALLE,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLORACION,2390.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 153594,YPF.Nq.LLL-826(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3112.0,13.43,27.21,0.35,31.0,prod_2026,-68.91770716,-38.31840755,-38.31841,-68.91771,YPF
 153595,YPF.Nq.LLL-827(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3155.0,8.55,15.5,4.56,31.0,prod_2026,-68.91770708,-38.31867835,-38.31868,-68.91771,YPF
 153596,YPF.Nq.LLL-828(d),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Plunger Lift,EXPLOTACION,3069.0,12.06,16.82,4.56,31.0,prod_2026,-68.91770704,-38.31881646,-38.31882,-68.91771,YPF
@@ -761,7 +761,7 @@
 155712,SHE.Nq.CdL.x-3(d),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,3460.0,0.0,0.0,0.0,0.0,prod_2026,-68.5275,-38.40047,-38.40047,-68.5275,Shell
 155713,SHE.Nq.CdL.e-4(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,4930.0,0.0,0.0,0.0,0.0,prod_2026,-68.52694,-38.40047,-38.40047,-68.52694,Shell
 155721,TAU.Nq.APFe-112h,2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLOTACION,4278.0,0.0,0.0,0.0,0.0,prod_2026,-69.2427084,-38.3985479,-38.39855,-69.24271,TotalEnergies
-155785,APS.Nq.ADC-1026,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,2750.0,26.13,13.02,17.0,29.17,prod_2026,-68.33793444,-38.85176694,-38.85177,-68.33793,Capex
+155785,APS.Nq.ADC-1026,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,2750.0,20.82,11.07,15.22,25.25,prod_2026,-68.33793444,-38.85176694,-38.85177,-68.33793,Capex
 155821,YPF.Nq.BAñ.x-8(d),2026-10,SHELL ARGENTINA S.A.,BAJADA DE AÑELO,VACA MUERTA,En Reserva de Gas,Gasífero,Surgencia Natural,EXPLORACION,0.0,0.0,0.0,0.0,0.0,prod_2026,-69.06779314,-38.10954669,-38.10955,-69.06779,Shell
 155826,YPF.Nq.EOr-31,2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,2870.0,0.0,0.0,0.0,0.0,prod_2026,-69.20069682,-37.95876476,-37.95876,-69.2007,YPF
 155827,YPF.Nq.EOr-32(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Abandonado,Otro tipo,Surgencia Natural,EXPLOTACION,4092.0,0.0,0.0,0.0,0.0,prod_2026,-69.20035909,-37.95876489,-37.95876,-69.20036,YPF
@@ -779,8 +779,8 @@
 156338,YPF.Nq.SOil-257(h),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,A Abandonar,Otro tipo,Bombeo Mecánico,EXPLOTACION,4794.0,0.0,0.0,0.0,0.0,prod_2026,-68.629541,-38.33628842,-38.33629,-68.62954,YPF
 156339,YPF.Nq.SOil-258(h),2026-10,YPF S.A.,LOMA CAMPANA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,4827.0,72.18,8.47,10.15,30.94,prod_2026,-68.62920314,-38.33547774,-38.33548,-68.6292,YPF
 156379,SHE.Nq.CdL.e-7(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,4825.0,421.61,12.04,80.63,30.63,prod_2026,-68.54027,-38.32166,-38.32166,-68.54027,Shell
-156426,Pp.Nq.Ce-1154,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,3169.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-156427,PLU.Nq.Ce-1200-d,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2858.1,0.291229,4.967005,0.295746,11.82986,prod_2026,,,,,Flxs
+156426,Pp.Nq.Ce-1154,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,3169.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+156427,PLU.Nq.Ce-1200-d,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2858.1,0.551652,10.61038,0.63507,25.40278,prod_2026,,,,,Flxs
 156469,YPF.Nq.EOr-35(d),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLOTACION,2879.0,0.0,0.0,0.0,0.0,prod_2026,-69.22442701,-38.01736601,-38.01737,-69.22443,YPF
 156470,YPF.Nq.EOr-36(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Espera de Reparación,Otro tipo,Surgencia Natural,EXPLOTACION,4231.0,0.0,0.0,0.0,0.0,prod_2026,-69.22408538,-38.01736621,-38.01737,-69.22409,YPF
 156471,YPF.Nq.EOr-37(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4881.0,0.0,571.97,9.74,26.63,prod_2026,-69.22408154,-38.0165553,-38.01656,-69.22408,YPF
@@ -832,7 +832,7 @@
 156873,YPF.Nq.LLL-1393(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Parado Transitoriamente,Petrolífero,Bombeo Mecánico,EXPLOTACION,2313.0,0.0,0.0,0.0,0.0,prod_2026,-68.65533951,-38.37159502,-38.3716,-68.65534,YPF
 156874,YPF.Nq.LLL-1395(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4843.0,292.09,122.41,87.64,31.0,prod_2026,-68.65534035,-38.37168484,-38.37168,-68.65534,YPF
 156875,YPF.Nq.LLL-1396(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,4836.0,333.62,89.32,17.48,30.92,prod_2026,-68.65534064,-38.37186375,-38.37186,-68.65534,YPF
-156951,YPF.Md.NLCa.a-82,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2420.0,0.0,0.0,0.0,30.0,prod_2026,,,,,YPF
+156951,YPF.Md.NLCa.a-82,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Inyección Efectiva,Sumidero,Sin Sistema de Extracción,EXPLOTACION,2420.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 156965,YPF.Nq.EOr-43(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4528.0,0.0,49.77,14.66,0.58,prod_2026,-69.20690293,-38.00293098,-38.00293,-69.2069,YPF
 156966,YPF.Nq.EOr-44(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4522.0,0.0,302.34,14.37,10.29,prod_2026,-69.20724325,-38.00293219,-38.00293,-69.20724,YPF
 156967,YPF.Nq.LACh-21(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,4475.0,0.98,0.0,515.27,31.0,prod_2026,-68.66222085,-38.09899288,-38.09899,-68.66222,YPF
@@ -881,7 +881,7 @@
 157537,PAE.Nq.BCeCf-102(h),2026-10,PAN AMERICAN ENERGY SL,BANDURRIA CENTRO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLOTACION,4462.0,0.933134,1.379501,0.96218,14.77778,prod_2026,-68.87232,-38.19051,-38.19051,-68.87232,Pan American Energy
 157552,AME.Nq.LTE.x-2(h),2026-10,TECPETROL S.A.,LOS TOLDOS ESTE,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLORACION,2827.0,242.6766,90.9744,177.8431,8.45,prod_2026,-69.1312844,-37.4799236,-37.47992,-69.13128,Tecpetrol
 157567,WIN.Nq.AF-4(h),2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA FEDERAL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,3905.0,271.303,40.89,31.212,30.396,prod_2026,-68.74700437,-38.09833869,-38.09834,-68.747,Vista Energy
-157570,Pi.Nq.BBG-39ST,2026-10,BENTIA ENERGY S.A.,BAJO BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,1750.0,15.796,0.148,7.623,30.708,prod_2026,,,,,Bentia
+157570,Pi.Nq.BBG-39ST,2026-11,BENTIA ENERGY S.A.,BAJO BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,1750.0,14.706,0.0,8.06,29.75,prod_2026,,,,,Bentia
 157679,Pi.Nq.BE-7,2026-10,OILSTONE ENERGIA S.A.,BORDE ESPINOSO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,1480.0,5.869447,0.0,12.50599,30.04166,prod_2026,,,,,Oilstone
 157733,WIN.Nq.AF-9(h),2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA FEDERAL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4055.0,272.915,41.605,31.347,31.0,prod_2026,-68.747,-38.0980555555556,-38.09806,-68.747,Vista Energy
 157790,YPF.Nq.EOr-62(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Estudio,Otro tipo,Surgencia Natural,EXPLOTACION,4560.0,0.0,0.0,0.0,0.0,prod_2026,-69.22679244,-37.95887285,-37.95887,-69.22679,YPF
@@ -923,7 +923,7 @@
 158080,SHE.Nq.CdL.e-5(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5005.0,367.77,4.5,2.24,30.54,prod_2026,-68.5260089,-38.40048,-38.40048,-68.52601,Shell
 158086,AME.Nq.ALL.x-2(h),2026-10,PLUSPETROL CUENCA NEUQUINA S.R.L.,AGUADA LOS LOROS,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,2764.05,0.0,0.0,0.0,0.0,prod_2026,-69.42423,-37.729379,-37.72938,-69.42423,Pluspetrol
 158087,AME.Nq.ALL.x-3(h),2026-10,PLUSPETROL CUENCA NEUQUINA S.R.L.,AGUADA LOS LOROS,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,2671.09,0.0,0.0,0.0,0.0,prod_2026,-69.425066,-37.72893,-37.72893,-69.42507,Pluspetrol
-158143,YPF.MdN.LA.a-25(d),2026-09,YPF S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2968.0,5.33,0.24,1.09,24.29,prod_2026,,,,,YPF
+158143,YPF.MdN.LA.a-25(d),2026-10,VENOIL S.A.,LOMA ALTA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2968.0,4.82,0.32,17.8,31.0,prod_2026,,,,,Venoil
 158145,YPF.Nq.EOr-52(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Espera de Reparación,Otro tipo,Surgencia Natural,EXPLOTACION,4794.0,0.0,0.0,0.0,0.0,prod_2026,-69.22753222,-37.97632754,-37.97633,-69.22753,YPF
 158146,YPF.Nq.EOr-55(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Espera de Reparación,Otro tipo,Surgencia Natural,EXPLOTACION,4907.0,0.0,0.0,0.0,0.0,prod_2026,-69.22719068,-37.97633486,-37.97633,-69.22719,YPF
 158148,YPF.Nq.LLL-1280(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,4707.0,840.34,394.41,148.96,31.0,prod_2026,-68.69826232,-38.36711188,-38.36711,-68.69826,YPF
@@ -934,7 +934,7 @@
 158171,PAE.Nq.CAS.x-15(r)(h),2026-10,PAN AMERICAN ENERGY SL,COIRON AMARGO SUR ESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,4280.0,101.4138,2.981041,0.0,31.0,prod_2026,-68.34669,-38.35917,-38.35917,-68.34669,Pan American Energy
 158177,WIN.Nq.AF-3(h),2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA FEDERAL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4063.0,0.0,0.0,0.0,0.0,prod_2026,-68.747,-38.09847222,-38.09847,-68.747,Vista Energy
 158178,WIN.Nq.AF-7(h),2026-10,VISTA ENERGY ARGENTINA SAU,AGUADA FEDERAL,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4063.0,0.0,0.0,0.0,0.0,prod_2026,-68.747,-38.09819444,-38.09819,-68.747,Vista Energy
-158179,APS.Nq.ADC-1030,2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2500.0,0.0,0.0,0.0,5.58,prod_2026,-68.40555555,-38.86227777,-38.86228,-68.40556,Capex
+158179,APS.Nq.ADC-1030,2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2500.0,0.0,0.0,0.0,1.96,prod_2026,-68.40555555,-38.86227777,-38.86228,-68.40556,Capex
 158236,YPF.Nq.EOr-53(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Espera de Reparación,Otro tipo,Surgencia Natural,EXPLOTACION,5473.0,0.0,0.0,0.0,0.0,prod_2026,-69.22754258,-37.97714025,-37.97714,-69.22754,YPF
 158237,YPF.Nq.EOr-54(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5943.0,0.0,138.11,1.86,8.92,prod_2026,-69.22720208,-37.97715532,-37.97716,-69.2272,YPF
 158238,YPF.Nq.LACh-33(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4530.0,406.54,32.24,219.07,30.67,prod_2026,-68.70021254,-38.15433578,-38.15434,-68.70021,YPF
@@ -988,7 +988,7 @@
 158806,PBE.Nq.PNE x-1001st (h),2026-10,PAMPA ENERGIA S.A.,PARVA NEGRA ESTE,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLORACION,5572.0,0.0,0.0,0.0,0.0,prod_2026,-69.28531167,-37.95425425,-37.95425,-69.28531,Pampa Energía
 158807,TAU.Nq.APGe-711(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4842.0,0.0,783.4007,148.7881,30.23056,prod_2026,-69.2100716,-38.4032609,-38.40326,-69.21007,TotalEnergies
 158833,PAE.Nq.BCeCg-111(h),2026-10,PAN AMERICAN ENERGY SL,BANDURRIA CENTRO,VACA MUERTA,Parado Transitoriamente,Petrolífero,Gas Lift,EXPLOTACION,5101.0,35.71888,16.64472,100.3005,15.31875,prod_2026,-68.84951,-38.17599,-38.17599,-68.84951,Pan American Energy
-158889,YPF.MdN.MDM-100,2026-09,YPF S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2132.0,0.29,71.13,24.52,29.9,prod_2026,,,,,YPF
+158889,YPF.MdN.MDM-100,2026-10,VENOIL S.A.,MALAL DEL MEDIO,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,2132.0,0.33,156.87,14.66,30.35,prod_2026,,,,,Venoil
 158890,YPF.Nq.EOr-104(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5640.0,0.0,2543.59,51.01,20.15,prod_2026,-69.216074,-38.021075,-38.02108,-69.21607,YPF
 158891,YPF.Nq.EOr-105(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5489.0,0.0,2758.87,318.08,26.63,prod_2026,-69.21596047,-38.02107674,-38.02108,-69.21596,YPF
 158892,YPF.Nq.LCav-12(h),2026-10,YPF S.A.,BANDURRIA SUR,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5065.0,421.64,64.21,105.06,31.0,prod_2026,-68.68567928,-38.32730709,-38.32731,-68.68568,YPF
@@ -1042,7 +1042,7 @@
 159225,YPF.Nq.LLL-1471(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5405.0,25.74,4.85,1.76,2.58,prod_2026,-68.64978039,-38.39575708,-38.39576,-68.64978,YPF
 159226,YPF.Nq.LLL-1472(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5545.0,327.85,58.19,66.05,30.57,prod_2026,-68.64966535,-38.39575638,-38.39576,-68.64967,YPF
 159227,YPF.Nq.LLL-1473(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5641.0,691.66,101.33,71.37,30.77,prod_2026,-68.64955065,-38.39575541,-38.39576,-68.64955,YPF
-159238,YPF.Md.NLCa.a-34,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2738.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+159238,YPF.Md.NLCa.a-34,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,En Reserva de Gas,Gasífero,Bombeo Mecánico,EXPLOTACION,2738.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 159239,TAU.Nq.APGe-511(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4877.76,0.0,906.8335,32.30362,29.86597,prod_2026,-69.19997847,-38.39878656,-38.39879,-69.19998,TotalEnergies
 159240,TAU.Nq.APGe-512(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4856.8,0.0,520.5093,90.03876,30.11597,prod_2026,-69.2002074,-38.3987873,-38.39879,-69.20021,TotalEnergies
 159280,YPF.Nq.LACh-61(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,4745.0,166.61,10.06,644.01,15.58,prod_2026,-68.60472026,-38.26744922,-38.26745,-68.60472,YPF
@@ -1116,7 +1116,7 @@
 159673,TPT.Nq.FP-1111(h),2026-10,TECPETROL S.A.,FORTIN DE PIEDRA,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLOTACION,6005.0,0.0,0.0,0.0,0.0,prod_2026,-69.0466,-38.4990277,-38.49903,-69.0466,Tecpetrol
 159674,TPT.Nq.FP-1112(h),2026-10,TECPETROL S.A.,FORTIN DE PIEDRA,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLOTACION,5800.0,0.0,0.0,0.0,0.0,prod_2026,-69.04862595,-38.4984455,-38.49845,-69.04863,Tecpetrol
 159675,TPT.Nq.FP-1113(h),2026-10,TECPETROL S.A.,FORTIN DE PIEDRA,VACA MUERTA,Parado Transitoriamente,Gasífero,Surgencia Natural,EXPLOTACION,5565.0,0.0,0.0,0.0,0.0,prod_2026,-69.04636944,-38.4990277,-38.49903,-69.04637,Tecpetrol
-159699,YPF.Md.NLCa-52,2026-09,YPF S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2865.0,0.0,0.0,0.0,0.0,prod_2026,,,,,YPF
+159699,YPF.Md.NLCa-52,2026-10,VENOIL S.A.,LOS CAVAOS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLOTACION,2865.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Venoil
 159705,YPF.Nq.EOr-161(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4950.0,0.0,1042.11,59.98,16.19,prod_2026,-69.20794983,-38.02255284,-38.02255,-69.20795,YPF
 159706,YPF.Nq.EOr-162(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,En Espera de Reparación,Otro tipo,Surgencia Natural,EXPLOTACION,4752.0,0.0,0.0,0.0,0.0,prod_2026,-69.20784756,-38.02255338,-38.02255,-69.20785,YPF
 159707,YPF.Nq.EOr-163(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4805.0,0.0,530.1,0.0,5.35,prod_2026,-69.20774404,-38.02255419,-38.02255,-69.20774,YPF
@@ -1273,9 +1273,9 @@
 160694,YPF.Nq.LLL-1577(h),2026-10,YPF S.A.,LOMA CAMPANA-LLL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5864.0,884.67,130.37,79.74,30.96,prod_2026,-68.65027624,-38.36952226,-38.36952,-68.65028,YPF
 160696,YPF.Nq.LLLO.x-1(h),2026-10,YPF S.A.,LOMA LA LATA,VACA MUERTA,Abandono Temporario,Gasífero,Surgencia Natural,EXPLORACION,5054.0,0.0,0.0,0.0,0.0,prod_2026,-68.97186304,-38.55727014,-38.55727,-68.97186,YPF
 160697,YPF.Nq.LLLO.x-2(h),2026-10,YPF S.A.,LOMA LA LATA,VACA MUERTA,A Abandonar,Otro tipo,Surgencia Natural,EXPLORACION,4823.0,0.0,0.0,0.0,0.0,prod_2026,-68.97175096,-38.55724849,-38.55725,-68.97175,YPF
-160698,YPF.Nq.LaMa.x-7(h),2026-10,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,4990.0,0.0,0.0,0.0,0.0,prod_2026,-69.09388317,-37.78200975,-37.78201,-69.09388,Bentia
-160699,YPF.Nq.LaMa.x-8(h),2026-10,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,5240.0,0.0,0.0,0.0,0.0,prod_2026,-69.09371154,-37.78201529,-37.78202,-69.09371,Bentia
-160700,YPF.Nq.LaMa.x-9(h),2026-10,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,5005.0,0.0,0.0,0.0,0.0,prod_2026,-69.09348041,-37.78201475,-37.78201,-69.09348,Bentia
+160698,YPF.Nq.LaMa.x-7(h),2026-11,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,4990.0,0.0,0.0,0.0,0.0,prod_2026,-69.09388317,-37.78200975,-37.78201,-69.09388,Bentia
+160699,YPF.Nq.LaMa.x-8(h),2026-11,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,5240.0,0.0,0.0,0.0,0.0,prod_2026,-69.09371154,-37.78201529,-37.78202,-69.09371,Bentia
+160700,YPF.Nq.LaMa.x-9(h),2026-11,BENTIA ENERGY S.A.,LAS MANADAS,VACA MUERTA,Abandonado,Otro tipo,Sin Sistema de Extracción,EXPLORACION,5005.0,0.0,0.0,0.0,0.0,prod_2026,-69.09348041,-37.78201475,-37.78201,-69.09348,Bentia
 160742,KILW.NqN.MMo.x-1002(h),2026-10,PHOENIX GLOBAL RESOURCES S.A.,MATA MORA NORTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,5379.0,208.0113,6.319697,3.346438,24.9875,prod_2026,-68.38218,-38.49247,-38.49247,-68.38218,Phoenix
 160752,SHE.Nq.BAñ-1004(h),2026-10,SHELL ARGENTINA S.A.,BAJADA DE AÑELO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4725.0,744.46,700.01,697.9,30.67,prod_2026,-69.024722222,-38.2651944,-38.26519,-69.02472,Shell
 160753,SHE.Nq.BAñ-1006(h),2026-10,SHELL ARGENTINA S.A.,BAJADA DE AÑELO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5040.0,1024.93,3461.68,584.66,30.67,prod_2026,-69.04979111111,-38.1875511,-38.18755,-69.04979,Shell
@@ -1291,7 +1291,7 @@
 160815,PLU.Nq.LCa-3013(h),2026-10,PLUSPETROL S.A.,LA CALERA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5124.0,0.0,0.0,0.0,0.0,prod_2026,-69.05113516,-38.35396076,-38.35396,-69.05114,Pluspetrol
 160817,TAU.Nq.RCza-24(h).T1,2026-10,VACA MUERTA INVERSIONES S.A.,RINCON LA CENIZA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4852.0,63.11,103.56,27.93,29.75,prod_2026,-69.1898325277778,-37.83918025,-37.83918,-69.18983,Vaca
 160818,TAU.Nq.RCza-25(h),2026-10,VACA MUERTA INVERSIONES S.A.,RINCON LA CENIZA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5440.0,310.39,305.3,86.5,31.0,prod_2026,-69.19006108,-37.83917964,-37.83918,-69.19006,Vaca
-160846,YPF.Nq.BGM.x-1(h),2026-10,BENTIA ENERGY S.A.,BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,4026.0,208.08,61.942,48.572,30.458,prod_2026,-69.11856935,-38.83327244,-38.83327,-69.11857,Bentia
+160846,YPF.Nq.BGM.x-1(h),2026-11,BENTIA ENERGY S.A.,BARDA GONZALEZ,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,4026.0,216.069,4.831,43.156,30.0,prod_2026,-69.11856935,-38.83327244,-38.83327,-69.11857,Bentia
 160847,YPF.Nq.EOr-159(h),2026-10,YPF S.A.,EL OREJANO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4515.0,0.0,899.04,33.73,30.83,prod_2026,-69.21296906,-37.98624567,-37.98625,-69.21297,YPF
 160848,YPF.Nq.LLLO.x-6(h),2026-10,YPF S.A.,LOMA LA LATA,VACA MUERTA,Abandono Temporario,Petrolífero,Surgencia Natural,EXPLORACION,4865.0,0.0,0.0,0.0,0.0,prod_2026,-68.97496836,-38.60353394,-38.60353,-68.97497,YPF
 160849,YPF.Nq.LRi-9(h),2026-10,YPF S.A.,LA RIBERA BLOQUE I,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5436.0,7.91,42.09,1.18,28.3,prod_2026,-69.04882992,-38.44375125,-38.44375,-69.04883,YPF
@@ -1323,7 +1323,7 @@
 160941,XOM.Nq.BdC-5(h),2026-10,PLUSPETROL CUENCA NEUQUINA S.R.L.,BAJO DEL CHOIQUE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,3284.0,0.0,0.0,0.0,0.0,prod_2026,-69.14778,-37.71102,-37.71102,-69.14778,Pluspetrol
 160942,XOM.Nq.BdC-6(h),2026-10,PLUSPETROL CUENCA NEUQUINA S.R.L.,BAJO DEL CHOIQUE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,3350.0,0.0,0.0,0.0,0.0,prod_2026,-69.14769,-37.71102,-37.71102,-69.14769,Pluspetrol
 160943,XOM.Nq.BdC-7(h),2026-10,PLUSPETROL CUENCA NEUQUINA S.R.L.,BAJO DEL CHOIQUE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,3272.0,0.0,0.0,0.0,0.000694,prod_2026,-69.147597,-37.71102,-37.71102,-69.1476,Pluspetrol
-160944,XOM.Nq.LTIIO.x-1001(h),2026-10,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,3090.0,0.0,0.0,0.0,0.0,prod_2026,-69.250425,-37.4686806,-37.46868,-69.25043,Continental
+160944,XOM.Nq.LTIIO.x-1001(h),2026-11,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,3090.0,0.0,0.0,0.0,0.0,prod_2026,-69.250425,-37.4686806,-37.46868,-69.25043,Continental
 160945,TPT.Nq.FP-1335(h),2026-10,TECPETROL S.A.,FORTIN DE PIEDRA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5600.0,88.60049,646.4001,105.9333,14.74167,prod_2026,-68.978843814805,-38.445607902789,-38.44561,-68.97884,Tecpetrol
 160947,TAU.Nq.APGe-811(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5364.15,0.0,1198.433,141.5164,29.44792,prod_2026,-69.21581667,-38.39728419,-38.39728,-69.21582,TotalEnergies
 160949,TAU.Nq.APGe-812(h),2026-10,TOTAL AUSTRAL S.A.,AGUADA PICHANA ESTE VACA MUERTA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5451.4,0.0,1262.952,218.6704,29.68403,prod_2026,-69.21604464,-38.39728386,-38.39728,-69.21604,TotalEnergies
@@ -1799,7 +1799,7 @@
 163104,SHE.Nq.SB-1017(h),2026-10,SHELL ARGENTINA S.A.,SIERRAS BLANCAS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5432.0,683.92,89.14,2.23,30.6,prod_2026,-68.502702,-38.46634,-38.46634,-68.5027,Shell
 163105,SHE.Nq.SB-1018(h),2026-10,SHELL ARGENTINA S.A.,SIERRAS BLANCAS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5530.0,573.93,102.96,25.56,25.02,prod_2026,-68.502528,-38.466338,-38.46634,-68.50253,Shell
 163106,SHE.Nq.SB-1019(h),2026-10,SHELL ARGENTINA S.A.,SIERRAS BLANCAS,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5628.0,597.53,39.73,22.09,29.44,prod_2026,-68.502356,-38.466338,-38.46634,-68.50236,Shell
-163111,APS.Nq.PNO.x-3,2026-10,CAPEX S.A.,PARVA NEGRA OESTE,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,2970.0,0.0,0.0,0.0,0.0,prod_2026,-69.53492777,-37.81773055,-37.81773,-69.53493,Capex
+163111,APS.Nq.PNO.x-3,2026-11,CAPEX S.A.,PARVA NEGRA OESTE,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,2970.0,0.0,0.0,0.0,0.0,prod_2026,-69.53492777,-37.81773055,-37.81773,-69.53493,Capex
 163122,TPT.Nq.PVe.x-1,2026-10,TECPETROL S.A.,PUESTO VERA,VACA MUERTA,En Espera de Reparación,Petrolífero,Bombeo Mecánico,EXPLORACION,2204.0,0.0,0.0,0.0,0.0,prod_2026,-68.6305057059,-38.834815061,-38.83482,-68.63051,Tecpetrol
 163134,PLU.Nq.LCa-3002(h),2026-10,PLUSPETROL S.A.,LA CALERA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5753.0,1.762,8.506,0.508,0.125,prod_2026,-68.98948132,-38.36919737,-38.3692,-68.98948,Pluspetrol
 163135,PLU.Nq.LCa-3003(h),2026-10,PLUSPETROL S.A.,LA CALERA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5624.0,553.778,2690.359,338.209,21.20833,prod_2026,-68.98961681,-38.36919738,-38.3692,-68.98962,Pluspetrol
@@ -2073,7 +2073,7 @@
 164008,SHE.Nq.CdL-56(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6108.0,601.84,63.76,99.56,18.44,prod_2026,-68.5423056338627,-38.321526630955,-38.32153,-68.54231,Shell
 164009,SHE.Nq.CdL-57(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6385.0,608.98,69.46,134.37,20.71,prod_2026,-68.5421334191077,-38.3215264092319,-38.32153,-68.54213,Shell
 164010,SHE.Nq.CdL-58(h),2026-10,SHELL ARGENTINA S.A.,CRUZ DE LORENA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6735.0,890.83,102.33,192.66,30.17,prod_2026,-68.5419628075313,-38.3215258331674,-38.32153,-68.54196,Shell
-164011,APS.Nq.ADC-1045(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,4460.0,275.28,18.15,14.2,31.0,prod_2026,-68.45876,-38.81938,-38.81938,-68.45876,Capex
+164011,APS.Nq.ADC-1045(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,4460.0,276.57,19.03,13.0,30.0,prod_2026,-68.45876,-38.81938,-38.81938,-68.45876,Capex
 164021,YPF.Nq.AdlA-1027(h),2026-10,YPF S.A.,AGUADA DE LA ARENA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,0.0,0.0,914.11,0.0,6.42,prod_2026,-69.1534621,-38.20662875,-38.20663,-69.15346,YPF
 164022,YPF.Nq.AdlA-1028(h),2026-10,YPF S.A.,AGUADA DE LA ARENA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5000.0,0.0,1007.37,9.63,7.25,prod_2026,-69.15334736,-38.20662899,-38.20663,-69.15335,YPF
 164023,YPF.Nq.AdlA-1029(h),2026-10,YPF S.A.,AGUADA DE LA ARENA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,4890.0,0.0,838.27,67.44,7.25,prod_2026,-69.1532349,-38.20662932,-38.20663,-69.15323,YPF
@@ -2137,7 +2137,7 @@
 164251,PAM.Nq.M-2303(h),2026-10,PAMPA ENERGIA S.A.,EL MANGRULLO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5489.0,0.0,0.0,0.0,0.0,prod_2026,-69.44164,-38.53277,-38.53277,-69.44164,Pampa Energía
 164257,PAM.Nq.M-2304(h),2026-10,PAMPA ENERGIA S.A.,EL MANGRULLO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5455.0,0.0,2535.391,103.2668,27.18403,prod_2026,-69.44152,-38.53277,-38.53277,-69.44152,Pampa Energía
 164258,PAM.Nq.M-2305(h),2026-10,PAMPA ENERGIA S.A.,EL MANGRULLO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5475.0,0.0,3787.828,445.708,27.60764,prod_2026,-69.44141,-38.53277,-38.53277,-69.44141,Pampa Energía
-164259,APS.Nq.PNO.x-2(h),2026-10,CAPEX S.A.,PARVA NEGRA OESTE,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,5085.0,0.0,0.0,0.0,0.0,prod_2026,-69.54027,-37.79722,-37.79722,-69.54027,Capex
+164259,APS.Nq.PNO.x-2(h),2026-11,CAPEX S.A.,PARVA NEGRA OESTE,VACA MUERTA,En Estudio,Gasífero,Surgencia Natural,EXPLORACION,5085.0,0.0,0.0,0.0,0.0,prod_2026,-69.54027,-37.79722,-37.79722,-69.54027,Capex
 164269,YPF.Nq.LACh-468(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6134.0,918.31,156.87,177.78,29.5,prod_2026,-68.53541263,-38.2723558,-38.27236,-68.53541,YPF
 164270,YPF.Nq.LACh-469(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6085.0,1078.74,125.29,19.88,31.0,prod_2026,-68.5352995,-38.27235517,-38.27236,-68.5353,YPF
 164271,YPF.Nq.LACh-470(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,5871.0,938.58,139.07,39.99,30.73,prod_2026,-68.53518557,-38.27235445,-38.27235,-68.53519,YPF
@@ -2416,10 +2416,10 @@
 165029,VIS.Nq.BPO-2053(h),2026-10,VISTA ENERGY ARGENTINA SAU,BAJADA DEL PALO OESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5790.0,1637.986,318.537,196.592,30.913,prod_2026,-68.65877101,-38.22128763,-38.22129,-68.65877,Vista Energy
 165030,VIS.Nq.BPO-2054(h),2026-10,VISTA ENERGY ARGENTINA SAU,BAJADA DEL PALO OESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5924.0,1451.208,217.741,319.124,31.0,prod_2026,-68.65865773,-38.22128748,-38.22129,-68.65866,Vista Energy
 165031,VIS.Nq.BPO-2055(h),2026-10,VISTA ENERGY ARGENTINA SAU,BAJADA DEL PALO OESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5846.0,1048.839,199.287,165.364,30.926,prod_2026,-68.65854319,-38.22128733,-38.22129,-68.65854,Vista Energy
-165032,APS.Nq.ADC-1050(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5290.0,1233.36,72.86,72.5,31.0,prod_2026,-68.44762638889,-38.82194166667,-38.82194,-68.44763,Capex
-165033,APS.Nq.ADC-1051(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,5280.0,1450.07,128.08,68.4,31.0,prod_2026,-68.44774138889,-38.82194222222,-38.82194,-68.44774,Capex
-165034,APS.Nq.ADC-1052(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5615.0,6.78,1.38,1.4,21.08,prod_2026,-68.44785666667,-38.82194277778,-38.82194,-68.44786,Capex
-165035,APS.Nq.ADC-1053(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5669.0,448.55,38.15,40.3,31.0,prod_2026,-68.44797166667,-38.82194333333,-38.82194,-68.44797,Capex
+165032,APS.Nq.ADC-1050(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5290.0,1011.63,123.67,71.02,28.25,prod_2026,-68.44762638889,-38.82194166667,-38.82194,-68.44763,Capex
+165033,APS.Nq.ADC-1051(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,5280.0,1597.04,141.4,101.93,30.0,prod_2026,-68.44774138889,-38.82194222222,-38.82194,-68.44774,Capex
+165034,APS.Nq.ADC-1052(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5615.0,4.92,0.91,0.5,11.0,prod_2026,-68.44785666667,-38.82194277778,-38.82194,-68.44786,Capex
+165035,APS.Nq.ADC-1053(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5669.0,452.69,41.07,38.72,30.0,prod_2026,-68.44797166667,-38.82194333333,-38.82194,-68.44797,Capex
 165042,YPF.MdN.AN.x-101(h),2026-10,YPF S.A.,CN VII A,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,3706.0,663.0,1583.09,9.61,26.79,prod_2026,-69.47660985,-37.08545683,-37.08546,-69.47661,YPF
 165043,YPF.MdN.PBN.x-101(h),2026-10,YPF S.A.,PASO DE LAS BARDAS NORTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLORACION,0.0,291.34,83.13,136.74,26.56,prod_2026,-69.47661277,-37.08581598,-37.08582,-69.47661,YPF
 165044,YPF.Nq.AdlA-1049(h),2026-10,YPF S.A.,AGUADA DE LA ARENA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,5015.0,0.0,2204.61,770.73,7.25,prod_2026,-69.16796764,-38.25591612,-38.25592,-69.16797,YPF
@@ -2590,8 +2590,8 @@
 165451,PAE.Nq.ACas-107(h),2026-10,PAN AMERICAN ENERGY SL,AGUADA DE CASTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,0.0,0.0,1052.841,0.0,31.0,prod_2026,-69.570716,-38.269304,-38.2693,-69.57072,Pan American Energy
 165452,PAE.Nq.ACas-109(h),2026-10,PAN AMERICAN ENERGY SL,AGUADA DE CASTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,0.0,0.0,742.123,0.0,31.0,prod_2026,-69.570442,-38.269306,-38.26931,-69.57044,Pan American Energy
 165455,PAE.Nq.ACas-108(h),2026-10,PAN AMERICAN ENERGY SL,AGUADA DE CASTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,0.0,0.0,4584.375,0.0,30.25625,prod_2026,-69.570579,-38.269305,-38.26931,-69.57058,Pan American Energy
-165462,XOM.Nq.LTIIO-1002(h),2026-10,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,4558.0,0.0,0.0,0.0,0.0,prod_2026,-69.2048481,-37.4794731,-37.47947,-69.20485,Continental
-165463,XOM.Nq.LTIIO-1003(h),2026-10,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,4403.0,0.0,0.0,0.0,0.0,prod_2026,-69.2047379,-37.4794741,-37.47947,-69.20474,Continental
+165462,XOM.Nq.LTIIO-1002(h),2026-11,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,4558.0,0.0,0.0,0.0,0.0,prod_2026,-69.2048481,-37.4794731,-37.47947,-69.20485,Continental
+165463,XOM.Nq.LTIIO-1003(h),2026-11,CONTINENTAL RESOURCES ARGENTINA SAU.,AGUA DE AFUERA,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,4403.0,0.0,0.0,0.0,0.0,prod_2026,-69.2047379,-37.4794741,-37.47947,-69.20474,Continental
 165464,PLU.Nq.LJE-1025(h),2026-10,GEOPARK ARGENTINA S.A.,LOMA JARILLOSA ESTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6055.0,1028.283,40.81371,1374.204,30.26042,prod_2026,-68.43147852,-38.23798058,-38.23798,-68.43148,Geopark
 165471,PLU.Nq.LCa-3293(h),2026-10,PLUSPETROL S.A.,LA CALERA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,6308.0,953.324,3524.072,585.233,25.91667,prod_2026,-69.02033006,-38.34735773,-38.34736,-69.02033,Pluspetrol
 165472,PLU.Nq.LCa-3046(h),2026-10,PLUSPETROL S.A.,LA CALERA,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,6166.0,1183.638,1422.354,575.019,30.71875,prod_2026,-68.97075978,-38.32428452,-38.32428,-68.97076,Pluspetrol
@@ -2967,10 +2967,10 @@
 166525,PET.Nq.MMo-2124(h),2026-10,PHOENIX GLOBAL RESOURCES S.A.,MATA MORA NORTE,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLOTACION,6489.0,1173.521,61.275,56.99549,26.95833,prod_2026,-68.31925,-38.47526,-38.47526,-68.31925,Phoenix
 166531,PAE.Nq.LA-424(h),2026-10,PAN AMERICAN ENERGY SL,LINDERO ATRAVESADO OCCIDENTAL,VACA MUERTA,Parado Transitoriamente,Petrolífero,Surgencia Natural,EXPLOTACION,6719.0,1921.665,148.5276,45.01672,23.08889,prod_2026,-68.55453,-38.66363,-38.66363,-68.55453,Pan American Energy
 166534,PAE.Nq.LA-428(h),2026-10,PAN AMERICAN ENERGY SL,LINDERO ATRAVESADO OCCIDENTAL,VACA MUERTA,Extracción Efectiva,Petrolífero,Bombeo Mecánico,EXPLOTACION,6085.0,1331.665,138.9261,2.176211,30.51667,prod_2026,-68.55467,-38.66363,-38.66363,-68.55467,Pan American Energy
-166538,APS.Nq.ADC-1060(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5530.0,1213.03,99.09,47.5,31.0,prod_2026,-68.4661486111111,-38.84850277778,-38.8485,-68.46615,Capex
-166539,APS.Nq.ADC-1061(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5631.0,1021.47,115.43,98.0,31.0,prod_2026,-68.4663113888889,-38.84850333333,-38.8485,-68.46631,Capex
-166540,APS.Nq.ADC-1062(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5854.0,1005.42,105.51,79.2,31.0,prod_2026,-68.46654166667,-38.84850388889,-38.8485,-68.46654,Capex
-166541,APS.Nq.ADC-1063(h),2026-10,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5905.0,1279.67,86.06,40.2,31.0,prod_2026,-68.46665694444,-38.84850444444,-38.8485,-68.46666,Capex
+166538,APS.Nq.ADC-1060(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5530.0,1011.76,81.79,103.65,30.0,prod_2026,-68.4661486111111,-38.84850277778,-38.8485,-68.46615,Capex
+166539,APS.Nq.ADC-1061(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5631.0,800.31,50.03,85.98,30.0,prod_2026,-68.4663113888889,-38.84850333333,-38.8485,-68.46631,Capex
+166540,APS.Nq.ADC-1062(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5854.0,565.47,21.76,48.35,29.25,prod_2026,-68.46654166667,-38.84850388889,-38.8485,-68.46654,Capex
+166541,APS.Nq.ADC-1063(h),2026-11,CAPEX S.A.,AGUA DEL CAJON,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5905.0,1084.12,40.18,65.52,30.0,prod_2026,-68.46665694444,-38.84850444444,-38.8485,-68.46666,Capex
 166545,YPF.Nq.ChG.x-1(h),2026-10,YPF S.A.,RIO NEUQUEN,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,5072.0,1300.57,93.1,0.0,28.38,prod_2026,-68.33723963,-38.65713998,-38.65714,-68.33724,YPF
 166546,YPF.Nq.ChG.x-2(h),2026-10,YPF S.A.,RIO NEUQUEN,VACA MUERTA,Extracción Efectiva,Petrolífero,Surgencia Natural,EXPLORACION,5096.0,1946.43,137.8,0.0,30.77,prod_2026,-68.33706673,-38.65714035,-38.65714,-68.33707,YPF
 166549,YPF.Nq.LACh-113(h),2026-10,YPF S.A.,LA AMARGA CHICA,VACA MUERTA,Extracción Efectiva,Petrolífero,Gas Lift,EXPLOTACION,5732.0,2070.0,604.36,1741.95,30.5,prod_2026,-68.64046218,-38.27222112,-38.27222,-68.64046,YPF
@@ -3729,13 +3729,13 @@
 528,YPF.Nq.SD.x-1,2026-10,ARGENTA ENERGIA S.A.,BAJO GUANACO,VACA MUERTA,Otras Situación Inactivo,Otro tipo,Sin Sistema de Extracción,EXPLORACION,2364.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Argenta
 78106,YPF.Nq.LB-28,2026-10,OILSTONE ENERGIA S.A.,AGUADA BAGUALES,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,1850.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Oilstone
 78111,YPF.Nq.NX-6,2026-10,OILSTONE ENERGIA S.A.,AGUADA BAGUALES,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,1250.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Oilstone
-78125,Pp.Nq.Ce.a-1185(d),2026-10,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,3900.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-78404,Pp.Nq.Ce-1183,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,3152.0,1.985862,47.09479,4.092,31.0,prod_2026,,,,,Flxs
-78485,YPF.Nq.Ce.a-38,2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2604.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-78495,YPF.Nq.Ce.a-64,2026-10,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2642.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-78577,YPF.Nq.Ce-76,2026-10,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,2761.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
-78578,YPF.Nq.Ce-78,2026-10,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,2563.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+78125,Pp.Nq.Ce.a-1185(d),2026-11,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,3900.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+78404,Pp.Nq.Ce-1183,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,3152.0,1.565019,45.35067,3.96,30.0,prod_2026,,,,,Flxs
+78485,YPF.Nq.Ce.a-38,2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2604.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+78495,YPF.Nq.Ce.a-64,2026-11,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLOTACION,2642.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+78577,YPF.Nq.Ce-76,2026-11,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,2761.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
+78578,YPF.Nq.Ce-78,2026-11,FLXS OGE S.A,CENTENARIO BLOQUE II,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,2563.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Flxs
 78805,YPF.Nq.NA-104,2026-10,OILSTONE ENERGIA S.A.,CHALLACO,VACA MUERTA,En Estudio,Inyección de Agua,Sin Sistema de Extracción,,1410.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Oilstone
 78885,YPF.Nq.NA-167,2026-10,OILSTONE ENERGIA S.A.,CHALLACO,VACA MUERTA,Abandonado,Petrolífero,Sin Sistema de Extracción,EXPLORACION,1012.0,0.0,0.0,0.0,0.0,prod_2026,,,,,Oilstone
-79250,Pp.Nq.Ce-1198(d),2026-10,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2762.0,0.556041,33.04917,0.558,31.0,prod_2026,,,,,Flxs
+79250,Pp.Nq.Ce-1198(d),2026-11,FLXS OGE S.A,CENTENARIO CENTRO,VACA MUERTA,Extracción Efectiva,Gasífero,Surgencia Natural,EXPLOTACION,2762.0,0.438205,31.82522,0.54,30.0,prod_2026,,,,,Flxs
 8043,YPF.Nq.FP.x-2,2026-10,TECPETROL S.A.,FORTIN DE PIEDRA,VACA MUERTA,Parado Transitoriamente,Gasífero,Sin Sistema de Extracción,EXPLORACION,3243.0,0.0,0.0,0.0,0.0,prod_2026,-69.0388854,-38.5081976,-38.5082,-69.03889,Tecpetrol
