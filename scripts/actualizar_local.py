@@ -72,6 +72,9 @@ def main() -> int:
         if run([sys.executable, "validacion_activos.py"], check=False).returncode != 0:
             log("AVISO: falló la validación del registro de activos (validacion_activos.py).")
 
+        if run([sys.executable, "diseno_pozos.py"], check=False).returncode != 0:
+            log("AVISO: falló la productividad por diseño (diseno_pozos.py).")
+
         run(["git", "add", "docs/data/"])
         if run(["git", "diff", "--staged", "--quiet"], check=False).returncode == 0:
             log("No hay cambios en docs/data/; nada que subir.")
