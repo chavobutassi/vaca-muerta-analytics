@@ -6,7 +6,8 @@ import diseno_pozos as d
 def _prod(pozo, inicio, meses, petroleo=100.0, gas=10.0, empresa="A"):
     fechas = pd.date_range(inicio, periods=meses, freq="MS")
     return pd.DataFrame({"pozo_id": pozo, "fecha": fechas.strftime("%Y-%m-%d"),
-                         "petroleo_m3": petroleo, "gas_mm3": gas, "empresa_grupo": empresa})
+                         "petroleo_m3": petroleo, "gas_mm3": gas, "empresa_grupo": empresa,
+                         "yacimiento": "Z"})
 
 
 def _frac(pozo, rama=2000, etapas=30, arena=6000):
@@ -38,3 +39,17 @@ def test_ventana_cobertura_y_normalizacion():
 def test_pozo_que_ya_producia_al_empezar_los_datos_no_entra():
     prod = _prod(1, "2020-01-01", 24)
     assert d.primeros_meses(prod).empty
+
+
+def test_descarta_disenos_implausibles():
+    frac = pd.DataFrame([_frac(1), _frac(2, arena=77000), _frac(3, etapas=5, rama=3000)])
+    assert list(d.preparar_fractura(frac)["pozo_id"]) == [1]
+
+
+def test_comparacion_por_zona():
+    pozos = pd.DataFrame({"yacimiento": ["Z"] * 16 + ["CHICA"] * 2,
+                          "anio_inicio": [2020] * 8 + [2025] * 8 + [2020, 2025],
+                          "bbl_por_1000m": [100.0] * 8 + [80.0] * 8 + [1.0, 1.0]})
+    z = d.comparar_zonas(pozos)
+    assert list(z["yacimiento"]) == ["Z"]
+    assert z.iloc[0]["variacion_pct"] == -20.0

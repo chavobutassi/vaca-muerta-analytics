@@ -9,6 +9,7 @@ Cruza la producción mensual (salida del pipeline) con los datos de fractura
 Salidas:
     13_diseno_pozos.csv        un renglón por pozo comparable
     13_diseno_operadoras.csv   medianas por operadora y año de inicio
+    13_diseno_zonas.csv        cambio de productividad dentro de cada yacimiento
     13_diseno_meta.json        cobertura y criterios de la corrida
 
 Uso: correr vaca_muerta_pipeline.py y después python diseno_pozos.py
@@ -32,6 +33,13 @@ MESES = 12
 RAMA_MIN_M, RAMA_MAX_M = 500, 6000   # fuera de este rango se trata como error de carga
 ETAPAS_MIN = 5
 POZOS_MIN_GRUPO = 5                  # con menos pozos la mediana no dice nada
+# Valores físicamente implausibles: se descartan como errores de carga. No se
+# filtra la productividad baja, porque un mal pozo es un resultado real.
+ARENA_TN_M = (0.5, 8)                # toneladas de arena por metro de rama
+ESPACIADO_ETAPAS_M = (30, 250)       # metros de rama por etapa
+BBL_1000M_MAX = 300_000
+PERIODO_BASE, PERIODO_RECIENTE = (2019, 2021), (2024, 2025)
+POZOS_MIN_ZONA = 8                   # en cada período
 
 
 def preparar_fractura(frac: pd.DataFrame) -> pd.DataFrame:
@@ -48,6 +56,8 @@ def preparar_fractura(frac: pd.DataFrame) -> pd.DataFrame:
           & f["longitud_rama_horizontal_m"].between(RAMA_MIN_M, RAMA_MAX_M)
           & (f["cantidad_fracturas"] >= ETAPAS_MIN)
           & (f["arena_tn"] > 0)]
+    f = f[(f["arena_tn"] / f["longitud_rama_horizontal_m"]).between(*ARENA_TN_M)
+          & (f["longitud_rama_horizontal_m"] / f["cantidad_fracturas"]).between(*ESPACIADO_ETAPAS_M)]
     # Si un pozo tiene varias declaraciones se toma la de más etapas: sumarlas
     # podría contar dos veces una misma fractura.
     f = (f.sort_values(["pozo_id", "cantidad_fracturas", "arena_tn"])
@@ -74,14 +84,29 @@ def primeros_meses(prod: pd.DataFrame, meses: int = MESES) -> pd.DataFrame:
     p = p.join(inicio, on="pozo_id", how="inner")
     p = p[(p["n"] >= p["inicio"]) & (p["n"] < p["inicio"] + meses)]
 
-    operadora = (p.sort_values("n").drop_duplicates("pozo_id", keep="last")
-                  .set_index("pozo_id")["empresa_grupo"])
+    ultimos = (p.sort_values("n").drop_duplicates("pozo_id", keep="last")
+                .set_index("pozo_id"))
     acum = p.groupby("pozo_id").agg(petroleo_m3=("petroleo_m3", "sum"),
                                     gas_mm3=("gas_mm3", "sum"),
                                     inicio=("inicio", "first"))
-    acum["empresa_grupo"] = operadora
+    acum["empresa_grupo"] = ultimos["empresa_grupo"]
+    acum["yacimiento"] = ultimos["yacimiento"]
     acum["anio_inicio"] = (acum.pop("inicio") // 12).astype(int)
     return acum.reset_index()
+
+
+def comparar_zonas(pozos: pd.DataFrame) -> pd.DataFrame:
+    """Mediana por yacimiento en dos períodos, para separar el efecto de la zona."""
+    partes = []
+    for nombre, (desde, hasta) in (("base", PERIODO_BASE), ("reciente", PERIODO_RECIENTE)):
+        sel = pozos[pozos["anio_inicio"].between(desde, hasta)]
+        partes.append(sel.groupby("yacimiento")["bbl_por_1000m"]
+                         .agg(["median", "size"])
+                         .rename(columns={"median": f"bbl_1000m_{nombre}", "size": f"pozos_{nombre}"}))
+    z = partes[0].join(partes[1], how="inner")
+    z = z[(z["pozos_base"] >= POZOS_MIN_ZONA) & (z["pozos_reciente"] >= POZOS_MIN_ZONA)]
+    z["variacion_pct"] = ((z["bbl_1000m_reciente"] / z["bbl_1000m_base"] - 1) * 100).round(1)
+    return z.sort_values("pozos_reciente", ascending=False).reset_index()
 
 
 def construir(prod: pd.DataFrame, frac: pd.DataFrame):
@@ -94,6 +119,7 @@ def construir(prod: pd.DataFrame, frac: pd.DataFrame):
     pozos["petroleo_bbl_12m"] = (pozos["petroleo_m3"] * M3_A_BBL).round(0)
     pozos["bbl_por_1000m"] = (pozos["petroleo_bbl_12m"] / pozos["rama_m"] * 1000).round(0)
     pozos["arena_tn_por_m"] = (pozos["arena_tn"] / pozos["rama_m"]).round(2)
+    pozos = pozos[pozos["bbl_por_1000m"] <= BBL_1000M_MAX]
 
     grupos = (pozos.groupby(["anio_inicio", "empresa_grupo"])
                    .agg(pozos=("pozo_id", "size"),
@@ -117,7 +143,7 @@ def construir(prod: pd.DataFrame, frac: pd.DataFrame):
         "etapas_minimas": ETAPAS_MIN,
         "pozos_minimos_por_grupo": POZOS_MIN_GRUPO,
     }
-    columnas = ["pozo_id", "empresa_grupo", "anio_inicio", "rama_m", "etapas", "arena_tn",
+    columnas = ["pozo_id", "empresa_grupo", "yacimiento", "anio_inicio", "rama_m", "etapas", "arena_tn",
                 "arena_tn_por_m", "petroleo_bbl_12m", "bbl_por_1000m"]
     return pozos[columnas].sort_values("pozo_id"), grupos, cobertura
 
@@ -137,10 +163,12 @@ def main() -> None:
 
     vm.guardar(pozos, "13_diseno_pozos.csv")
     vm.guardar(grupos, "13_diseno_operadoras.csv")
+    vm.guardar(comparar_zonas(pozos), "13_diseno_zonas.csv")
     meta = vm.CARPETA_OUTPUT / "13_diseno_meta.json"
     meta.write_text(json.dumps(cobertura, ensure_ascii=False, indent=2), encoding="utf-8")
     vm.CARPETA_DOCS.mkdir(parents=True, exist_ok=True)
-    for nombre in ("13_diseno_pozos.csv", "13_diseno_operadoras.csv", "13_diseno_meta.json"):
+    for nombre in ("13_diseno_pozos.csv", "13_diseno_operadoras.csv",
+                   "13_diseno_zonas.csv", "13_diseno_meta.json"):
         shutil.copy2(vm.CARPETA_OUTPUT / nombre, vm.CARPETA_DOCS / nombre)
     vm.log.info("Cobertura: %s de %s pozos (%s%%)", cobertura["pozos_comparables"],
                 cobertura["pozos_petroleo_con_12_meses"], cobertura["cobertura_pct"])
