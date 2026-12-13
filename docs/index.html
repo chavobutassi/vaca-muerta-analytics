@@ -2497,9 +2497,9 @@ function renderSITREP() {
         <div style="font-size:12px;color:#586474;margin-top:2px">${creciente.crecYoY>=0?'+':''}${creciente.crecYoY.toFixed(1)}% vs igual período año anterior</div>
       </div>
       <div style="padding:12px;background:#b4231810;border:1px solid #b4231830;border-radius:6px">
-        <div style="font-size:11px;color:#b42318;margin-bottom:4px">Mayor riesgo operativo</div>
+        <div style="font-size:11px;color:#b42318;margin-bottom:4px">Mayor corte de agua (operadoras con 1% o más)</div>
         <div style="font-size:13px;color:#14202e;font-weight:500">${riesgosa.e}</div>
-        <div style="font-size:12px;color:#586474;margin-top:2px">Water cut ${riesgosa.wcProm.toFixed(1)}% — requiere intervención</div>
+        <div style="font-size:12px;color:#586474;margin-top:2px">Water cut ${riesgosa.wcProm.toFixed(1)}% — el más alto del grupo</div>
       </div>
     </div>`;
 
