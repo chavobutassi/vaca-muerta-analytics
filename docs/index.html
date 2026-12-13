@@ -1446,7 +1446,7 @@ function renderDeclinacion() {
   const yacF = document.getElementById('sel-dec-yac').value;
   const curves = _decData.filter(c => (empF==='all'||c.empresa===empF) && (yacF==='all'||c.yac===yacF));
   const hay = curves.length > 0;
-  const pctTxt = v => hay ? v.toFixed(1).replace('.', ',') + '%' : '—';
+  const pctTxt = v => hay ? v.toFixed(1) + '%' : '—';
 
   const MESES = 25;   // pico + 24 meses
   const porMes = Array.from({length:MESES}, (_,i) => curves.map(c => retencion(c, i) * 100));
