@@ -454,7 +454,7 @@ canvas{display:block;max-width:100%}
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
       <div class="card">
         <h3>Ranking operadoras — score integrado</h3>
-        <div style="font-size:11px;color:#8792a2;margin-bottom:12px">Producción × eficiencia × crecimiento × water cut</div>
+        <div style="font-size:11px;color:#8792a2;margin-bottom:12px">Producción × eficiencia × crecimiento × water cut · operadoras con 1% o más del mercado</div>
         <div id="sitrep-ranking"></div>
       </div>
       <div class="card">
@@ -2407,7 +2407,7 @@ function renderSITREP() {
     const scoreCrec = Math.max(0,Math.min(30,(crecYoY+20)/40*30));
     const score = Math.round(scoreProd+scoreEfic+scoreCrec);
     return {e,petRef,petAnt,pozRef,wcProm,crecYoY,m3Pozo,share,score};
-  }).filter(e=>e.petRef>0).sort((a,b)=>b.score-a.score);
+  }).filter(e=>e.petRef>0 && e.share>=1).sort((a,b)=>b.score-a.score);   // sin operadoras marginales
 
   const totalPetRef = byEmp.reduce((s,e)=>s+e.petRef,0);
   const totalPetAnt = byEmp.reduce((s,e)=>s+e.petAnt,0);
@@ -2429,9 +2429,9 @@ function renderSITREP() {
     {label:'Eficiencia promedio',valor:wcTotal.toFixed(1)+'% WC',
      estado:wcTotal<30?'ok':wcTotal<50?'warn':'danger',
      desc:wcTotal<30?'Water cut controlado':wcTotal<50?'WC moderado':'WC elevado en la cuenca'},
-    {label:'Actividad perforación',valor:byEmp.filter(e=>e.crecYoY>0).length+'/'+byEmp.length+' emp.',
+    {label:'Operadoras en crecimiento',valor:byEmp.filter(e=>e.crecYoY>0).length+'/'+byEmp.length+' emp.',
      estado:byEmp.filter(e=>e.crecYoY>0).length/byEmp.length>0.6?'ok':'warn',
-     desc:byEmp.filter(e=>e.crecYoY>0).length+' empresas con crecimiento interanual'},
+     desc:'con 1% o más del mercado, contra igual período anterior'},
   ];
 
   const colorSem={ok:'#067647',warn:'#b54708',danger:'#b42318'};
@@ -2474,9 +2474,9 @@ function renderSITREP() {
   }).join('');
 
   const lider=byEmp[0];
-  const conAgua=byEmp.filter(e=>e.wcProm!==null&&e.share>=1);
+  const conAgua=byEmp.filter(e=>e.wcProm!==null);
   const eficiente=[...conAgua].sort((a,b)=>a.wcProm-b.wcProm)[0]||byEmp[0];
-  const creciente=[...byEmp].filter(e=>e.share>=1).sort((a,b)=>b.crecYoY-a.crecYoY)[0]||byEmp[0];  // sin operadoras marginales
+  const creciente=[...byEmp].sort((a,b)=>b.crecYoY-a.crecYoY)[0]||byEmp[0];
   const riesgosa=[...conAgua].sort((a,b)=>b.wcProm-a.wcProm)[0]||byEmp[0];
 
   document.getElementById('sitrep-recomendacion').innerHTML=`

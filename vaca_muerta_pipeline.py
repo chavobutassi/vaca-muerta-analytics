@@ -146,6 +146,9 @@ GRUPOS: dict[str, list[str]] = {
     "Argenta":             ["ARGENTA"],
     "Bentia":              ["BENTIA"],
     "Gas y Petróleo Nqn":  ["GAS Y PETROLEO", "G Y P "],
+    "Vaca Muerta Inversiones": ["VACA MUERTA INVERSIONES"],
+    "G y G Oil Service":   ["G Y G OIL"],
+    "Petroquímica Comodoro Rivadavia": ["PETROQUIMICA COMODORO"],
 }
 
 # Mapeo canónico de nombres de columna
@@ -322,7 +325,12 @@ def _clasificar_empresa(nombre: str) -> str:
         if any(c in nombre for c in claves):
             return grupo
     partes = nombre.split()
-    return partes[0].capitalize() if partes else "Otra"
+    if not partes:
+        return "Otra"
+    # Una primera palabra genérica no identifica a la empresa: se usan las tres primeras
+    if partes[0] in ("PETROLERA", "PETROQUIMICA", "COMPAÑIA", "COMPANIA", "VACA", "GAS", "OIL", "G"):
+        return " ".join(partes[:3]).title()
+    return partes[0].capitalize()
 
 def enriquecer(df: pd.DataFrame) -> pd.DataFrame:
     """
