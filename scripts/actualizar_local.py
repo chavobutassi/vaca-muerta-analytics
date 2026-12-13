@@ -18,6 +18,7 @@ Requisitos: git con credenciales para hacer push, y `pip install -r requirements
 """
 import argparse
 import datetime as dt
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -64,6 +65,10 @@ def main() -> int:
             log(f"Ya hay una actualización de los últimos {DIAS_FRESCO} días; no hago nada.")
             return 0
 
+        # El pipeline reutiliza lo que haya en cache_csv/: sin borrarlo, una PC
+        # que ya corrió una vez no volvería a bajar datos nuevos.
+        shutil.rmtree(REPO / "cache_csv", ignore_errors=True)
+
         log("Corriendo pipeline…")
         if run([sys.executable, "vaca_muerta_pipeline.py"], check=False).returncode != 0:
             log("ERROR: el pipeline falló (¿la fuente no respondió?). Se reintenta en la próxima corrida.")
@@ -74,6 +79,12 @@ def main() -> int:
 
         if run([sys.executable, "diseno_pozos.py"], check=False).returncode != 0:
             log("AVISO: falló la productividad por diseño (diseno_pozos.py).")
+
+        if run([sys.executable, "control_fuentes.py"], check=False).returncode != 0:
+            log("ERROR: el control de fuentes no dio curso; no se publica.")
+            run(["git", "checkout", "--", "docs/data"])
+            run(["git", "clean", "-fdq", "docs/data"])
+            return 1
 
         run(["git", "add", "docs/data/"])
         if run(["git", "diff", "--staged", "--quiet"], check=False).returncode == 0:
